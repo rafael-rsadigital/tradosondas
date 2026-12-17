@@ -1,70 +1,153 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="https://www.sitemaps.org/schemas/sitemap/0.9">
-
-  <!-- Página principal -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://tradosondas.com.br/</loc>
-    <lastmod>2026-02-21</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
-
-  <!-- Portfólios -->
   <url>
     <loc>https://tradosondas.com.br/portifolio-grande-sp.html</loc>
-    <lastmod>2026-02-21</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
-
   <url>
     <loc>https://tradosondas.com.br/portifolio-outras-regioes.html</loc>
-    <lastmod>2026-02-21</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
-
   <url>
     <loc>https://tradosondas.com.br/portifolio-vale-do-paraiba.html</loc>
-    <lastmod>2026-02-21</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
-
-  <!-- Sondagens -->
   <url>
     <loc>https://tradosondas.com.br/sondagens/sondagem-de-solo-em-cacapava.html</loc>
-    <lastmod>2026-02-21</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
-
+  <url>
+    <loc>https://tradosondas.com.br/sondagens/sondagem-de-solo-em-guarulhos.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
   <url>
     <loc>https://tradosondas.com.br/sondagens/sondagem-de-solo-em-jacarei.html</loc>
-    <lastmod>2026-02-21</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
-
   <url>
     <loc>https://tradosondas.com.br/sondagens/sondagem-de-solo-em-pindamonhangaba.html</loc>
-    <lastmod>2026-02-21</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
-
   <url>
     <loc>https://tradosondas.com.br/sondagens/sondagem-de-solo-em-sao-jose-dos-campos.html</loc>
-    <lastmod>2026-02-21</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
-
   <url>
     <loc>https://tradosondas.com.br/sondagens/sondagem-de-solo-em-taubate.html</loc>
-    <lastmod>2026-02-21</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
-
+  <url>
+    <loc>https://tradosondas.com.br/sondagens/sondagem-de-solo-em-caraguatatuba.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://tradosondas.com.br/sondagens/sondagem-de-solo-em-cruzeiro.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://tradosondas.com.br/sondagens/sondagem-de-solo-em-guaratingueta.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://tradosondas.com.br/sondagens/sondagem-de-solo-em-ilhabela.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://tradosondas.com.br/sondagens/sondagem-de-solo-em-itajuba.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://tradosondas.com.br/sondagens/sondagem-de-solo-em-lorena.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://tradosondas.com.br/sondagens/sondagem-de-solo-em-osasco.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://tradosondas.com.br/sondagens/sondagem-de-solo-em-pouso-alegre.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://tradosondas.com.br/sondagens/sondagem-de-solo-em-resende.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://tradosondas.com.br/sondagens/sondagem-de-solo-em-santo-andre.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://tradosondas.com.br/sondagens/sondagem-de-solo-em-sao-bernardo-do-campo.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://tradosondas.com.br/sondagens/sondagem-de-solo-em-sao-paulo.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://tradosondas.com.br/sondagens/sondagem-de-solo-em-sao-sebastiao.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://tradosondas.com.br/sondagens/sondagem-de-solo-em-ubatuba.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://tradosondas.com.br/sondagens/sondagem-de-solo-em-volta-redonda.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
 </urlset>
