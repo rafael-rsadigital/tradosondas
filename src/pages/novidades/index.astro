@@ -1,0 +1,25 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import { novidades } from "../../data/novidades";
+import { fotosAprovadas } from "../../data/fotos";
+const fmt = (d: string) => new Date(d + "T12:00:00").toLocaleDateString("pt-BR", { day: "2-digit", month: "long", year: "numeric" });
+---
+<Layout title="Novidades e Atualizações | Tradosondas Sondagens" description="Atualizações da Tradosondas publicadas no Perfil da Empresa no Google: sondagem de solo SPT, rotativa, poço de monitoramento e geotecnia no Vale do Paraíba e Sudeste." canonical="https://www.tradosondas.com.br/novidades/">
+<main class="artigo">
+<p class="kicker">Tradosondas no Google</p>
+<h1>Novidades: sondagem de solo e geotecnia em campo</h1>
+<p>Atualizações publicadas pela Tradosondas no Perfil da Empresa no Google, com fotos reais de campo e orientações sobre sondagem de solo no Vale do Paraíba, litoral norte, Serra da Mantiqueira e todo o Sudeste.</p>
+<div class="novidades-grade">
+{novidades.map((n, i) => (
+<article class="card">
+<img loading="lazy" src={fotosAprovadas[i % fotosAprovadas.length].src} alt={fotosAprovadas[i % fotosAprovadas.length].alt}>
+<p class="kicker">{fmt(n.date)}</p>
+<h2 style="font-size:20px;margin:6px 0"><a href={`/novidades/${n.slug}/`}>{n.title}</a></h2>
+<p>{n.text.slice(0, 160)}...</p>
+<p><a href={`/novidades/${n.slug}/`}>Ler atualização</a></p>
+</article>
+))}
+</div>
+</main>
+<style>.novidades-grade{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:28px}.novidades-grade img{width:100%;height:180px;object-fit:cover;border-radius:14px}@media(max-width:900px){.novidades-grade{grid-template-columns:1fr}}</style>
+</Layout>

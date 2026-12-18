@@ -1,0 +1,56 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import { novidades } from "../../data/novidades";
+import { fotosAprovadas } from "../../data/fotos";
+export function getStaticPaths() {
+  return novidades.map((n, i) => ({ params: { slug: n.slug }, props: { n, i } }));
+}
+const { n, i } = Astro.props;
+const foto = fotosAprovadas[i % fotosAprovadas.length];
+const fmt = (d: string) => new Date(d + "T12:00:00").toLocaleDateString("pt-BR", { day: "2-digit", month: "long", year: "numeric" });
+const paragrafos = n.text.split(/\n+/).filter(Boolean);
+const servicos = [
+  { termo: /poço de monitoramento/i, nome: "Poço de monitoramento", url: "/servicos/poco-de-monitoramento/" },
+  { termo: /piezômetro/i, nome: "Piezômetro", url: "/servicos/piezometro/" },
+  { termo: /rotativa/i, nome: "Sondagem rotativa", url: "/servicos/sondagem-rotativa/" },
+  { termo: /mista/i, nome: "Sondagem mista", url: "/servicos/sondagem-mista/" },
+  { termo: /trado/i, nome: "Sondagem a trado", url: "/servicos/sondagem-a-trado/" },
+  { termo: /\bSPT\b/, nome: "Sondagem SPT", url: "/servicos/sondagem-spt/" },
+].filter((s) => s.termo.test(n.text));
+const cidades = [
+  { termo: /São José dos Campos/i, nome: "São José dos Campos", slug: "sao-jose-dos-campos" },
+  { termo: /Taubaté/i, nome: "Taubaté", slug: "taubate" },
+  { termo: /Jacareí/i, nome: "Jacareí", slug: "jacarei" },
+  { termo: /Pindamonhangaba/i, nome: "Pindamonhangaba", slug: "pindamonhangaba" },
+  { termo: /Guaratinguetá/i, nome: "Guaratinguetá", slug: "guaratingueta" },
+  { termo: /Caraguatatuba/i, nome: "Caraguatatuba", slug: "caraguatatuba" },
+  { termo: /Ubatuba/i, nome: "Ubatuba", slug: "ubatuba" },
+  { termo: /São Sebastião/i, nome: "São Sebastião", slug: "sao-sebastiao" },
+].filter((c) => c.termo.test(n.text));
+const schema = {"@context":"https://schema.org","@type":"BlogPosting","headline":n.title,"datePublished":n.date,"image":`https://www.tradosondas.com.br${foto.src}`,"publisher":{"@id":"https://www.tradosondas.com.br/#empresa"},"mainEntityOfPage":`https://www.tradosondas.com.br/novidades/${n.slug}/`};
+---
+<Layout title={`${n.title} | Tradosondas`} description={n.text.slice(0, 150)} canonical={`https://www.tradosondas.com.br/novidades/${n.slug}/`}>
+<script type="application/ld+json" slot="head" set:html={JSON.stringify(schema)} />
+<main class="artigo">
+<p class="kicker">Novidades · {fmt(n.date)}</p>
+<h1>{n.title}</h1>
+<img loading="lazy" src={foto.src} alt={foto.alt}>
+{paragrafos.map((p) => <p>{p}</p>)}
+<p><a href={n.searchUrl} target="_blank" rel="noopener">Ver esta atualização no Google</a></p>
+{(servicos.length > 0 || cidades.length > 0) && (
+<>
+<h2>Relacionado</h2>
+<ul>
+{servicos.map((s) => <li><a href={s.url}>{s.nome}</a></li>)}
+{cidades.map((c) => <li><a href={`/sondagens/sondagem-de-solo-em-${c.slug}/`}>Sondagem de solo em {c.nome}</a></li>)}
+</ul>
+</>
+)}
+<div class="cta-artigo">
+<h2>Precisa de sondagem de solo?</h2>
+<p>Envie a localização do terreno e o tipo de obra para receber a avaliação da Tradosondas.</p>
+<p><a class="btn laranja" href="https://wa.me/5512997107670?text=Ol%C3%A1%2C%20Tradosondas!%20Preciso%20de%20or%C3%A7amento%20para%20sondagem%20de%20solo.">Solicitar orçamento</a></p>
+</div>
+<p><a href="/novidades/">Todas as novidades</a></p>
+</main>
+</Layout>
