@@ -330,3 +330,4 @@ a.btn.amarelo{color:#12202e!important}
 .carrossel.rolando .card,.novidades-rolagem.rolando .card{box-shadow:none}
 .carrossel .reveal,.novidades-rolagem .reveal{opacity:1;transform:none;transition:none}
 .novidades-rolagem img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.faixa-orcamento,.card .faixa-verde{background:#1faa55 !important;color:#fff !important}
