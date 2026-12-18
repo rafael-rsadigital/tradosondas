@@ -144,7 +144,7 @@ footer{padding-top:28px}
 .reveal.visivel{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
 
-.top{background:#000;border-bottom:0}
+.top{background:#2b3138;border-bottom:0}
 .top nav a{color:#fff}
 .top nav a:hover{border-color:#f26a1b;color:#f26a1b}
 .lead{font-size:17px}
@@ -156,3 +156,7 @@ footer{padding-top:28px}
 
 .hero-bg .hero{padding-bottom:110px}
 @media(max-width:900px){.hero-bg .hero{padding-bottom:76px}}
+
+.whats-flutuante{opacity:0;pointer-events:none;transform:translateY(14px);transition:opacity .35s ease,transform .35s ease}
+.whats-flutuante.visivel{opacity:1;pointer-events:auto;transform:none}
+@media(max-width:900px){.menu-faixa{background:#22282f}}
