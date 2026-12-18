@@ -253,3 +253,13 @@ a.btn.amarelo{color:#12202e!important}
 .story-seta{position:absolute;bottom:64px;z-index:3;width:42px;height:42px;border-radius:50%;border:0;background:rgba(0,0,0,.55);color:#fff;font-size:24px;cursor:pointer}
 .story-seta.esquerda{left:14px}.story-seta.direita{right:14px}
 }
+
+.fotos img{aspect-ratio:9/16;height:auto;object-fit:cover}
+@media(max-width:900px){
+.story-player{max-width:304px}
+.rodape-colunas{grid-template-columns:1fr;gap:26px}
+.rodape-col{justify-items:center;text-align:center;width:100%}
+.rodape-col.marca{grid-column:auto}
+.rodape-col:nth-child(3){display:grid;grid-template-columns:repeat(3,1fr);justify-items:center}
+.rodape-col:nth-child(3) h3{grid-column:1/-1}
+}
