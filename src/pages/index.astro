@@ -1,0 +1,83 @@
+---
+import Layout from "../layouts/Layout.astro";
+import { cidades } from "../data/cidades";
+const servicos = [
+  ["Sondagem SPT", "O ensaio mais exigido na construção civil: resistência do solo metro a metro, perfil das camadas e posição do lençol freático.", "sondagem SPT"],
+  ["Sondagem rotativa e mista", "Para obras que atingem rocha, com extração de testemunhos e análise do maciço rochoso em projetos de maior porte.", "sondagem rotativa ou mista"],
+  ["Sondagem a trado", "Coleta de amostras e investigação inicial em terrenos com acesso restrito, lotes pequenos e áreas já construídas.", "sondagem a trado"],
+  ["Poço de monitoramento e piezômetro", "Instalação para controle ambiental, monitoramento de águas subterrâneas e acompanhamento de nível em obras e indústrias.", "poço de monitoramento ou piezômetro"],
+  ["Ensaio de solo", "Ensaios e caracterização do solo para subsidiar projeto de fundação, contenção, pavimentação e terraplenagem.", "ensaio de solo"],
+  ["Relatório de sondagem", "Laudo técnico com perfil geológico, índices de resistência e nível de água, pronto para o cálculo estrutural e para aprovação.", "relatório de sondagem"]
+];
+const schema = {"@context":"https://schema.org","@type":"LocalBusiness","name":"Tradosondas Sondagens","description":"Sondagem de solo SPT, rotativa, mista e a trado, poço de monitoramento, piezômetro e ensaios de solo.","url":"https://tradosondas.com.br/","telephone":"+55 12 99710-7670","areaServed":["Vale do Paraíba","Litoral Norte de São Paulo","Grande São Paulo","Sul de Minas Gerais","Rio de Janeiro"],"priceRange":"R$ 1.500 - R$ 15.000"};
+---
+<Layout title="Sondagem de Solo SPT, Rotativa e a Trado | Tradosondas Geotecnia" description="Sondagem de solo SPT, rotativa, mista e a trado, poço de monitoramento e piezômetro no Vale do Paraíba, Litoral Norte, Grande São Paulo, sul de Minas, Rio de Janeiro e todo o Sudeste. Laudos conforme a ABNT NBR 6484." canonical="https://tradosondas.com.br/">
+<script type="application/ld+json" slot="head" set:html={JSON.stringify(schema)} />
+<main class="wrap">
+<div class="hero">
+<div>
+<p class="kicker">Geotecnia · Sondagem · Investigação do subsolo</p>
+<h1>Sondagem de solo no <span>Vale do Paraíba</span> e em todo o Sudeste</h1>
+<p class="lead">Sondagem SPT, rotativa, mista e a trado, poço de monitoramento, piezômetro e ensaios de solo com equipe própria e laudo técnico conforme a ABNT NBR 6484, para você projetar a fundação com dados reais do terreno.</p>
+<p><a class="btn laranja" href="#orcamento">Pedir orçamento da sondagem</a></p>
+<div class="provas"><span class="prova">Equipe e equipamentos próprios</span><span class="prova">Laudo conforme a NBR 6484</span><span class="prova">Mobilização para todo o Sudeste</span></div>
+</div>
+<img src="https://www.tradosondas.com.br/sondagem-de-solo-sao-jose-dos-campos-1.jpg" alt="Equipe da Tradosondas executando sondagem de solo SPT em campo">
+</div>
+<section id="servicos" class="bloco azul">
+<p class="kicker">Serviços</p><h2>Tipos de sondagem e investigação geotécnica</h2>
+<p class="sub">Cada terreno e cada projeto pedem um método. A Tradosondas executa a investigação completa e entrega o relatório que o projetista de fundações precisa.</p>
+<div class="grid">
+{servicos.map(([nome, texto, busca]) => (
+<article class="card"><h3>{nome}</h3><p>{texto}</p><a href={`https://wa.me/5512997107670?text=${encodeURIComponent("Olá! Preciso de orçamento para " + busca + ".")}`}>Pedir orçamento ›</a></article>
+))}
+</div>
+</section>
+</main>
+<section class="cinza" id="projetos"><div class="wrap">
+<p class="kicker">Projetos</p><h2>Sondagem na prática, em campo</h2>
+<p class="sub">Registros reais de serviços executados pela equipe em obras residenciais, loteamentos, indústrias e monitoramento ambiental.</p>
+<div class="fotos">
+<figure><img src="https://www.tradosondas.com.br/queluz.jpg" alt="Sondagem SPT em terreno residencial em Queluz, SP"><figcaption>SPT em área residencial · Queluz, SP</figcaption></figure>
+<figure><img src="https://www.tradosondas.com.br/urbanova-sjc.jpg" alt="Sondagem de solo em condomínio no Urbanova, São José dos Campos"><figcaption>Sondagem em condomínio · São José dos Campos, SP</figcaption></figure>
+<figure><img src="https://www.tradosondas.com.br/santoandre.jpg" alt="Instalação de poço de monitoramento em Santo André, ABC Paulista"><figcaption>Monitoramento ambiental · Santo André, SP</figcaption></figure>
+<figure><img src="https://www.tradosondas.com.br/paraty-rio-de-janeiro.jpg" alt="Sondagem de solo executada em Paraty, Rio de Janeiro"><figcaption>Sondagem de solo · Paraty, RJ</figcaption></figure>
+</div>
+<p style="margin-top:24px"><a class="btn laranja" href="/portfolio-vale-do-paraiba">Ver portfólio completo</a></p>
+</div></section>
+<main class="wrap">
+<section id="atendimento" class="bloco quente">
+<p class="kicker">Áreas de atendimento</p><h2>Encontre a Tradosondas na sua cidade</h2>
+<p class="sub">Base no Vale do Paraíba e mobilização para Litoral Norte, Grande São Paulo e ABC, sul de Minas Gerais, Rio de Janeiro e todo o Sudeste. Selecione sua cidade:</p>
+<div class="cidades">
+{cidades.map((c) => <a href={`/sondagens/sondagem-de-solo-em-${c.slug}`}>{c.name}</a>)}
+</div>
+</section>
+<section id="duvidas" class="bloco azul">
+<p class="kicker">Dúvidas frequentes</p><h2>Perguntas sobre sondagem de solo</h2>
+<details><summary>O que é sondagem SPT e por que ela é exigida?</summary><p>O SPT é o método de investigação do solo mais comum e exigido pela ABNT para projetos estruturais. Ele mede a resistência do terreno metro a metro, identifica as camadas do subsolo e a posição do lençol freático, informações que definem o tipo de fundação.</p></details>
+<details><summary>Quando preciso de sondagem rotativa ou mista?</summary><p>Quando a investigação atinge rocha ou quando o projeto é de maior porte, como edifícios, pontes e contenções. A sondagem rotativa extrai testemunhos da rocha para análise, e a mista combina SPT e rotativa no mesmo furo.</p></details>
+<details><summary>A Tradosondas atende fora do Vale do Paraíba?</summary><p>Sim. A base é o Vale do Paraíba, com mobilização para Litoral Norte, Grande São Paulo e ABC, sul de Minas Gerais, Rio de Janeiro, incluindo Paraty e região, e todo o Sudeste.</p></details>
+<details><summary>O que o relatório de sondagem entrega?</summary><p>Perfil geológico do terreno, índices de resistência por profundidade, nível do lençol freático e as informações que o projetista usa para dimensionar a fundação, conforme a ABNT NBR 6484.</p></details>
+</section>
+<section id="orcamento">
+<div class="cta">
+<div><p class="kicker">Orçamento</p><h2>O primeiro passo da obra é conhecer o solo</h2><p>Envie a cidade, o tipo de obra e o serviço que você procura. A equipe avalia a necessidade e responde pelo WhatsApp.</p></div>
+<form id="formOrcamento">
+<input id="cidade" placeholder="Cidade do terreno" required>
+<select id="obra"><option>Residência</option><option>Edifício</option><option>Galpão ou indústria</option><option>Loteamento</option><option>Monitoramento ambiental</option><option>Outro</option></select>
+<select id="servico"><option>Sondagem SPT</option><option>Sondagem rotativa ou mista</option><option>Sondagem a trado</option><option>Poço de monitoramento ou piezômetro</option><option>Ensaio de solo</option><option>Não sei qual preciso</option></select>
+<button class="btn" type="submit">Enviar pelo WhatsApp</button>
+</form>
+</div>
+</section>
+</main>
+<script>
+document.getElementById("formOrcamento")?.addEventListener("submit", function (e) { e.preventDefault();
+const cidade = document.getElementById("cidade").value;
+const obra = document.getElementById("obra").value;
+const servico = document.getElementById("servico").value;
+const msg = "Olá, Tradosondas! Preciso de orçamento para " + servico + " em " + cidade + ". Tipo de obra: " + obra + ".";
+window.open("https://wa.me/5512997107670?text=" + encodeURIComponent(msg), "_blank"); });
+</script>
+</Layout>

@@ -1,0 +1,12 @@
+{
+  "redirects": [
+    { "source": "/index.html", "destination": "/", "permanent": true },
+    { "source": "/portfolio-grande-sp.html", "destination": "/portfolio-grande-sp", "permanent": true },
+    { "source": "/portfolio-outras-regioes.html", "destination": "/portfolio-outras-regioes", "permanent": true },
+    { "source": "/portfolio-vale-do-paraiba.html", "destination": "/portfolio-vale-do-paraiba", "permanent": true },
+    { "source": "/portifolio-grande-sp.html", "destination": "/portfolio-grande-sp", "permanent": true },
+    { "source": "/portifolio-outras-regioes.html", "destination": "/portfolio-outras-regioes", "permanent": true },
+    { "source": "/portifolio-vale-do-paraiba.html", "destination": "/portfolio-vale-do-paraiba", "permanent": true },
+    { "source": "/sondagens/:slug.html", "destination": "/sondagens/:slug", "permanent": true }
+  ]
+}
