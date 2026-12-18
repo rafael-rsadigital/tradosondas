@@ -1,0 +1,46 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import { servicos } from "../../data/servicos";
+import { cidades } from "../../data/cidades";
+import { fotos } from "../../data/fotos";
+export function getStaticPaths() {
+  return servicos.map((servico) => ({ params: { slug: servico.slug }, props: { servico } }));
+}
+const { servico } = Astro.props;
+const foto = fotos[servico.foto];
+const prioritarias = ["sao-jose-dos-campos", "taubate", "jacarei", "cacapava", "pindamonhangaba", "guaratingueta", "lorena"]
+  .map((slug) => cidades.find((c) => c.slug === slug))
+  .filter(Boolean);
+const outros = servicos.filter((s) => s.slug !== servico.slug);
+const url = `https://www.tradosondas.com.br/servicos/${servico.slug}/`;
+const schema = {"@context":"https://schema.org","@graph":[
+{"@type":"Service","name":servico.nome,"serviceType":servico.nome,"description":servico.description,"url":url,"provider":{"@type":"Organization","@id":"https://www.tradosondas.com.br/#empresa","name":"Tradosondas Sondagens","url":"https://www.tradosondas.com.br/"},"areaServed":[{"@type":"AdministrativeArea","name":"Vale do Paraíba"},{"@type":"AdministrativeArea","name":"Litoral Norte de São Paulo"},{"@type":"AdministrativeArea","name":"Grande São Paulo"},{"@type":"AdministrativeArea","name":"Sul de Minas Gerais"},{"@type":"AdministrativeArea","name":"Rio de Janeiro"}]},
+{"@type":"FAQPage","mainEntity":servico.faq.map((f) => ({"@type":"Question","name":f.pergunta,"acceptedAnswer":{"@type":"Answer","text":f.resposta}}))}]};
+---
+<Layout title={servico.title} description={servico.description} canonical={url} ogImage={`https://www.tradosondas.com.br${foto.src}`}>
+<script type="application/ld+json" slot="head" set:html={JSON.stringify(schema)} />
+<main class="artigo">
+<p class="kicker">Serviços · Geotecnia</p>
+<h1>{servico.h1}</h1>
+<p>{servico.resumo} A <strong>Tradosondas</strong> executa o serviço com equipe e equipamentos próprios no Vale do Paraíba, Litoral Norte, Grande São Paulo, sul de Minas, Rio de Janeiro e em todo o Sudeste.</p>
+<img loading="lazy" src={foto.src} alt={foto.alt}>
+<h2>O que é {servico.nome.toLowerCase()}</h2>
+{servico.oQueE.map((p) => <p>{p}</p>)}
+<h2>Quando contratar</h2>
+<ul>{servico.quando.map((item) => <li>{item}</li>)}</ul>
+<h2>Como é executado</h2>
+{servico.como.map((p) => <p>{p}</p>)}
+<h2>O que é entregue</h2>
+<ul>{servico.entregue.map((item) => <li>{item}</li>)}</ul>
+<p><a class="btn laranja" href={`https://wa.me/5512997107670?text=${encodeURIComponent("Olá, Tradosondas! Preciso de orçamento para " + servico.nome.toLowerCase() + ".")}`}>Solicitar orçamento de {servico.nome.toLowerCase()}</a></p>
+<h2>{servico.nome} nas cidades do Vale do Paraíba</h2>
+<p>Atendemos {servico.nome.toLowerCase()} e os demais serviços de sondagem de solo nas principais cidades da região:</p>
+<div class="cidades">{prioritarias.map((c) => <a href={`/sondagens/sondagem-de-solo-em-${c.slug}/`}>{servico.nome} em {c.name}</a>)}</div>
+<p>Veja todas as cidades atendidas em <a href="/areas-de-atendimento/">áreas de atendimento</a>.</p>
+<h2>Outros serviços de sondagem</h2>
+<div class="cidades">{outros.map((s) => <a href={`/servicos/${s.slug}/`}>{s.nome}</a>)}</div>
+{servico.blog.length > 0 && (<><h2>Leia também no blog</h2><ul>{servico.blog.map((b) => <li><a href={b.href}>{b.titulo}</a></li>)}</ul></>)}
+<h2>Perguntas frequentes</h2>
+{servico.faq.map((f) => <details><summary>{f.pergunta}</summary><p>{f.resposta}</p></details>)}
+</main>
+</Layout>
