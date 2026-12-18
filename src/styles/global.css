@@ -164,3 +164,8 @@ footer{padding-top:28px}
 @media(max-width:900px){.menu-faixa{background:#fff;color:#12202e;border-top:1px solid #e6ebf0}}
 
 .lightbox-fechar{top:18px;right:18px;width:48px;height:48px;background:#fff;color:#12202e;font-size:22px;font-weight:800;box-shadow:0 4px 16px rgba(0,0,0,.35)}
+
+section.escura,.bloco.escura{background:#12202e;color:#dbe5ef}
+section.escura h2,.bloco.escura h2{color:#fff}
+section.escura .sub,.bloco.escura .sub{color:#b9c7d6}
+section.escura figcaption{color:#b9c7d6}

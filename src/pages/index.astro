@@ -34,7 +34,7 @@ const schema = {"@context":"https://schema.org","@type":"LocalBusiness","name":"
 </div>
 </section>
 </main>
-<section class="cinza" id="projetos"><div class="wrap">
+<section class="escura" id="projetos"><div class="wrap">
 <p class="kicker">Projetos</p><h2>Sondagem na prática, em campo</h2>
 <p class="sub">Registros reais de serviços executados pela equipe em obras residenciais, loteamentos, indústrias e monitoramento ambiental.</p>
 <div class="fotos">
@@ -53,7 +53,7 @@ const schema = {"@context":"https://schema.org","@type":"LocalBusiness","name":"
 {cidades.map((c) => <a href={`/sondagens/sondagem-de-solo-em-${c.slug}`}>{c.name}</a>)}
 </div>
 </section>
-<section id="depoimentos" class="bloco azul">
+<section id="depoimentos" class="bloco escura">
 <p class="kicker">Depoimentos</p><h2>Clientes que avaliaram no Google</h2>
 <div class="carrossel-wrap"><button class="car-btn" data-dir="-1" aria-label="Anterior">‹</button><div class="carrossel">
 {depoimentos.slice(0,9).map((d) => (
