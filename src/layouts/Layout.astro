@@ -125,7 +125,21 @@ window.open("https://wa.me/5512997107670?text="+encodeURIComponent(msg),"_blank"
 <script>
 var fotosProj=document.querySelector("#projetos .fotos");
 if(fotosProj&&window.matchMedia("(max-width:900px)").matches){
-setInterval(function(){var fim=fotosProj.scrollLeft+fotosProj.clientWidth>=fotosProj.scrollWidth-10;fotosProj.scrollTo({left:fim?0:fotosProj.scrollLeft+fotosProj.clientWidth*0.82,behavior:"smooth"});},3800);
+var figs=[].slice.call(fotosProj.querySelectorAll("figure")),atual=0;
+var player=document.createElement("div");player.className="story-player";
+var barras=document.createElement("div");barras.className="story-barras";
+figs.forEach(function(){barras.appendChild(document.createElement("span"));});
+player.appendChild(barras);
+figs.forEach(function(f){player.appendChild(f);});
+var ant=document.createElement("button");ant.className="story-seta esquerda";ant.textContent="‹";ant.setAttribute("aria-label","Foto anterior");
+var prox=document.createElement("button");prox.className="story-seta direita";prox.textContent="›";prox.setAttribute("aria-label","Próxima foto");
+player.appendChild(ant);player.appendChild(prox);
+fotosProj.replaceWith(player);
+function mostrar(i){atual=(i+figs.length)%figs.length;figs.forEach(function(f,j){f.classList.toggle("ativa",j===atual);});[].slice.call(barras.children).forEach(function(b,j){b.classList.toggle("cheia",j<=atual);});}
+ant.addEventListener("click",function(){mostrar(atual-1);reiniciar();});
+prox.addEventListener("click",function(){mostrar(atual+1);reiniciar();});
+var timer;function reiniciar(){clearInterval(timer);timer=setInterval(function(){mostrar(atual+1);},4000);}
+mostrar(0);reiniciar();
 }
 </script>
 </body>
