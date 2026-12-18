@@ -12,7 +12,7 @@ const fmt = (d: string) => new Date(d + "T12:00:00").toLocaleDateString("pt-BR",
 <div class="novidades-grade">
 {novidades.map((n, i) => (
 <article class="card card-com-faixas">
-<img loading="lazy" src={fotosAprovadas[i % fotosAprovadas.length].src} alt={fotosAprovadas[i % fotosAprovadas.length].alt}>
+<img loading="lazy" src={n.photo || fotosAprovadas[i % fotosAprovadas.length].src} alt={n.title}>
 <p class="kicker">{fmt(n.date)}</p>
 <h2 style="font-size:20px;margin:6px 0"><a href={`/novidades/${n.slug}/`}>{n.title}</a></h2>
 <p>{n.text.slice(0, 160)}...</p>

@@ -352,3 +352,13 @@ a.btn.amarelo{color:#12202e!important}
 .dep-secao .dep-avatar{width:52px;height:52px;font-size:22px}
 .dep-secao .estrelas{color:#FBBC04;font-size:20px;letter-spacing:3px}
 @media(max-width:900px){.dep-titulo{font-size:27px}.dep-excelente{font-size:25px}.dep-estrelas-grandes{font-size:36px}}
+
+.dep-google-card{background:#f8f9fa;border:1px solid #e8eaed;border-radius:24px;box-shadow:none}
+.dep-google-card .dep-avatar{width:48px;height:48px;font-size:22px}
+.dep-quem{flex:1;min-width:0}
+.dep-quem strong{color:#202124;font-size:17px}
+.dep-quem small{color:#5f6368;font-size:14px}
+.dep-g{font-size:26px;font-weight:700;line-height:1}
+.dep-google-card .estrelas{color:#FBBC04;font-size:20px;letter-spacing:2px;margin:10px 0 8px}
+.dep-verificado{display:inline-flex;align-items:center;justify-content:center;width:18px;height:18px;border-radius:50%;background:#1a73e8;color:#fff;font-size:11px;letter-spacing:0;vertical-align:2px}
+.dep-texto{color:#202124;font-size:16px;line-height:1.55;white-space:pre-line}

@@ -6,7 +6,7 @@ export function getStaticPaths() {
   return novidades.map((n, i) => ({ params: { slug: n.slug }, props: { n, i } }));
 }
 const { n, i } = Astro.props;
-const foto = fotosAprovadas[i % fotosAprovadas.length];
+const foto = n.photo ? { src: n.photo, alt: n.title } : fotosAprovadas[i % fotosAprovadas.length];
 const fmt = (d: string) => new Date(d + "T12:00:00").toLocaleDateString("pt-BR", { day: "2-digit", month: "long", year: "numeric" });
 const paragrafos = n.text.split(/\n+/).filter(Boolean);
 const servicos = [
@@ -27,7 +27,7 @@ const cidades = [
   { termo: /Ubatuba/i, nome: "Ubatuba", slug: "ubatuba" },
   { termo: /São Sebastião/i, nome: "São Sebastião", slug: "sao-sebastiao" },
 ].filter((c) => c.termo.test(n.text));
-const schema = {"@context":"https://schema.org","@type":"BlogPosting","headline":n.title,"datePublished":n.date,"image":`https://www.tradosondas.com.br${foto.src}`,"publisher":{"@id":"https://www.tradosondas.com.br/#empresa"},"mainEntityOfPage":`https://www.tradosondas.com.br/novidades/${n.slug}/`};
+const schema = {"@context":"https://schema.org","@type":"BlogPosting","headline":n.title,"datePublished":n.date,"image":foto.src.startsWith("http") ? foto.src : `https://www.tradosondas.com.br${foto.src}`,"publisher":{"@id":"https://www.tradosondas.com.br/#empresa"},"mainEntityOfPage":`https://www.tradosondas.com.br/novidades/${n.slug}/`};
 ---
 <Layout title={`${n.title} | Tradosondas`} description={n.text.slice(0, 150)} canonical={`https://www.tradosondas.com.br/novidades/${n.slug}/`}>
 <script type="application/ld+json" slot="head" set:html={JSON.stringify(schema)} />

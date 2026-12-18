@@ -59,10 +59,10 @@ const schema = {"@context":"https://schema.org","@type":"LocalBusiness","@id":"h
 <h2 class="dep-titulo">Depoimentos de quem confiou na Tradosondas</h2>
 <div class="dep-selo"><p class="dep-excelente">EXCELENTE</p><p class="dep-estrelas-grandes" aria-label="5 estrelas">★★★★★</p><p class="dep-base">Com base em 67 avaliações</p><p class="dep-google" aria-label="Google"><span style="color:#4285F4">G</span><span style="color:#EA4335">o</span><span style="color:#FBBC05">o</span><span style="color:#4285F4">g</span><span style="color:#34A853">l</span><span style="color:#EA4335">e</span></p></div>
 <div class="carrossel-wrap"><button class="car-btn" data-dir="-1" aria-label="Anterior">‹</button><div class="carrossel">
-{depoimentos.slice(0,9).map((d) => (
-<article class="card depoimento">
-<div class="dep-topo"><span class="dep-avatar">{d.nome.charAt(0)}</span><span><strong>{d.nome}</strong><small>Avaliação no Google · {new Date(d.data + "T12:00:00").toLocaleDateString("pt-BR", { month: "short", year: "numeric" })}</small></span></div>
-<p class="estrelas">★★★★★</p><p>“{d.texto}”</p>
+{depoimentos.slice(0,9).map((d, i) => (
+<article class="card depoimento dep-google-card">
+<div class="dep-topo"><span class="dep-avatar" style={`background:${["#7B1FA2","#00897B","#5E35B1","#C2185B","#1976D2","#E64A19","#388E3C","#F57C00","#455A64"][i % 9]}`}>{d.nome.charAt(0)}</span><span class="dep-quem"><strong>{d.nome}</strong><small>{new Date(d.data + "T12:00:00").toLocaleDateString("pt-BR", { month: "short", year: "numeric" })}</small></span><span class="dep-g" aria-label="Google"><span style="color:#4285F4">G</span></span></div>
+<p class="estrelas">★★★★★ <span class="dep-verificado" title="Avaliação no Google">✓</span></p><p class="dep-texto">{d.texto}</p>
 </article>
 ))}
 </div><button class="car-btn" data-dir="1" aria-label="Próximo">›</button></div>
@@ -74,7 +74,7 @@ const schema = {"@context":"https://schema.org","@type":"LocalBusiness","@id":"h
 <div class="novidades-rolagem">
 {ultimasNovidades.map((n, i) => (
 <article class="card card-com-faixas">
-<a href={`/novidades/${n.slug}/`}><img loading="lazy" width="640" height="360" decoding="async" src={fotosAprovadas[i % fotosAprovadas.length].src} alt={fotosAprovadas[i % fotosAprovadas.length].alt} style="width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px;margin-bottom:14px"></a>
+<a href={`/novidades/${n.slug}/`}><img loading="lazy" width="640" height="360" decoding="async" src={n.photo || fotosAprovadas[i % fotosAprovadas.length].src} alt={n.title} style="width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px;margin-bottom:14px"></a>
 <p class="kicker">{fmtData(n.date)}</p>
 <h3><a href={`/novidades/${n.slug}/`}>{n.title}</a></h3>
 <p>{n.text.slice(0, 160)}...</p>
