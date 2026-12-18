@@ -138,3 +138,8 @@ footer{padding-top:28px}
 .rodape-contato{justify-content:center;text-align:center;gap:14px;margin-top:20px;padding-top:18px}
 .rodape-base{text-align:center;margin-top:18px}
 }
+
+.top{position:sticky;top:0;z-index:60;box-shadow:0 2px 14px rgba(18,32,46,.08)}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s ease}
+.reveal.visivel{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
