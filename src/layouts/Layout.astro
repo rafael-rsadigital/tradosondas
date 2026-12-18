@@ -101,7 +101,7 @@ wrap.querySelectorAll(".car-btn").forEach(function(btn){btn.addEventListener("cl
 ["touchstart","pointerdown"].forEach(function(ev){car.addEventListener(ev,function(){tocando=true;pausar();},{passive:true});});
 ["touchend","touchcancel","pointerup","pointercancel"].forEach(function(ev){car.addEventListener(ev,function(){tocando=false;pausar();},{passive:true});});
 car.addEventListener("wheel",pausar,{passive:true});
-setInterval(function(){if(tocando||Date.now()<pausadoAte||car.matches(":hover")||document.hidden)return;var fim=car.scrollLeft+car.clientWidth>=car.scrollWidth-10;car.scrollTo({left:fim?0:car.scrollLeft+car.clientWidth*0.85,behavior:"smooth"});},4500);
+setInterval(function(){if(tocando||Date.now()<pausadoAte||car.matches(":hover")||document.hidden||car.querySelector(".depoimento.expandido"))return;var fim=car.scrollLeft+car.clientWidth>=car.scrollWidth-10;car.scrollTo({left:fim?0:car.scrollLeft+car.clientWidth*0.85,behavior:"smooth"});},4500);
 });
 document.querySelectorAll(".carrossel,.novidades-rolagem").forEach(function(trilho){
 var fimRolagem;
@@ -171,6 +171,20 @@ prox.addEventListener("click",function(){mostrar(atual+1);reiniciar();});
 var timer;function reiniciar(){clearInterval(timer);timer=setInterval(function(){mostrar(atual+1);},4000);}
 mostrar(0);reiniciar();
 }
+</script>
+<script>
+document.querySelectorAll(".dep-google-card").forEach(function(card){
+var texto=card.querySelector(".dep-texto"),btn=card.querySelector(".dep-ver-mais");
+if(!texto||!btn)return;
+function avaliar(){if(card.classList.contains("expandido"))return;btn.hidden=!(texto.scrollHeight>texto.clientHeight+2);}
+avaliar();window.addEventListener("resize",avaliar);
+btn.addEventListener("click",function(){
+var aberto=card.classList.toggle("expandido");
+btn.textContent=aberto?"Ver menos":"Ver mais";
+btn.setAttribute("aria-expanded",aberto);
+if(!aberto)avaliar();
+});
+});
 </script>
 </body>
 </html>

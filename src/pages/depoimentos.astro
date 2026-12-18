@@ -12,7 +12,7 @@ import { depoimentos } from "../data/depoimentos";
 {depoimentos.map((d, i) => (
 <article class="card depoimento dep-google-card">
 <div class="dep-topo"><span class="dep-avatar" style={`background:${["#7B1FA2","#00897B","#5E35B1","#C2185B","#1976D2","#E64A19","#388E3C","#F57C00","#455A64"][i % 9]}`}>{d.nome.charAt(0)}</span><span class="dep-quem"><strong>{d.nome}</strong><small>{new Date(d.data + "T12:00:00").toLocaleDateString("pt-BR", { month: "short", year: "numeric" })}</small></span><span class="dep-g" aria-label="Google"><span style="color:#4285F4">G</span></span></div>
-<p class="estrelas">★★★★★ <span class="dep-verificado" title="Avaliação no Google">✓</span></p><p class="dep-texto">{d.texto}</p>
+<p class="estrelas">★★★★★ <span class="dep-verificado" title="Avaliação no Google">✓</span></p><p class="dep-texto">{d.texto}</p><button type="button" class="dep-ver-mais" hidden aria-expanded="false">Ver mais</button>
 </article>
 ))}
 </div><button class="car-btn" data-dir="1" aria-label="Próximo">›</button></div>
