@@ -1,6 +1,6 @@
 ---
 import "../styles/global.css";
-import { logoClaro } from "../data/logo";
+import { logoClaro, logoRodape } from "../data/logo";
 interface Props { title: string; description: string; canonical?: string; ogImage?: string; }
 const { title, description, canonical, ogImage = "https://www.tradosondas.com.br/sondagem-de-solo-sao-jose-dos-campos-1.jpg" } = Astro.props;
 const url = canonical ?? new URL(Astro.url.pathname, "https://tradosondas.com.br").href;
@@ -31,7 +31,7 @@ const url = canonical ?? new URL(Astro.url.pathname, "https://tradosondas.com.br
 <slot />
 <footer><div class="wrap">
 <div class="rodape-topo">
-<a class="logo" href="/"><img src={logoClaro} alt="Tradosondas Sondagem"></a>
+<a class="logo" href="/"><img src={logoRodape} alt="Tradosondas Sondagem"></a>
 <nav class="rodape-menu">
 <a href="/">Página inicial</a><a href="/#servicos">Serviços</a><a href="/portfolio-vale-do-paraiba">Portfólio</a><a href="/areas-de-atendimento">Áreas de atendimento</a><a href="/#duvidas">Dúvidas</a>
 </nav>

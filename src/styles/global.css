@@ -64,3 +64,10 @@ nav a{padding:12px 4px;border-bottom:1px solid #e6ebf0}
 .rodape-contato a:hover{color:#f26a1b}
 .rodape-base{border-top:1px solid #26313d;margin-top:26px;padding:18px 0 22px;font-size:14px;color:#8fa1b3}
 @media(max-width:900px){.rodape-topo{flex-direction:column;align-items:flex-start}.rodape-menu{margin:0}}
+
+.hero-bg{background:linear-gradient(90deg,rgba(10,16,22,.88) 0%,rgba(10,16,22,.72) 52%,rgba(10,16,22,.28) 100%),url("https://www.tradosondas.com.br/sondagem-de-solo-sao-jose-dos-campos-1.jpg") center/cover no-repeat;color:#fff}
+.hero-bg .hero{display:block;padding:84px 0 76px;max-width:760px}
+.hero-bg h1{color:#fff}
+.hero-bg .lead{color:#dbe5ef}
+.hero-bg .provas{color:#dbe5ef}
+@media(max-width:900px){.hero-bg .hero{padding:52px 0 48px}}
