@@ -231,3 +231,12 @@ section{padding:44px 0}
 
 a.btn{color:#fff!important}
 a.btn.amarelo{color:#12202e!important}
+
+@media(max-width:900px){
+#projetos .fotos{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;padding-bottom:12px;scrollbar-width:none}
+#projetos .fotos::-webkit-scrollbar{display:none}
+#projetos .fotos figure{position:relative;flex:0 0 78%;scroll-snap-align:center;border-radius:22px;overflow:hidden;background:#000}
+#projetos .fotos img{width:100%;height:auto;aspect-ratio:9/16;object-fit:cover;display:block}
+#projetos .fotos figcaption{position:absolute;left:0;right:0;bottom:0;margin:0;padding:34px 16px 16px;color:#fff;font-weight:700;background:linear-gradient(transparent,rgba(0,0,0,.78))}
+#projetos .fotos figure::before{content:"";position:absolute;top:12px;left:12px;right:12px;height:3px;border-radius:99px;background:rgba(255,255,255,.85);z-index:2}
+}

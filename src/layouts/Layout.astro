@@ -122,5 +122,11 @@ document.getElementById("formModal").addEventListener("submit",function(e){e.pre
 var msg="Olá, Tradosondas! Preciso de orçamento para "+document.getElementById("mServico").value+" em "+document.getElementById("mCidade").value+". Tipo de obra: "+document.getElementById("mObra").value+".";
 window.open("https://wa.me/5512997107670?text="+encodeURIComponent(msg),"_blank");});
 </script>
+<script>
+var fotosProj=document.querySelector("#projetos .fotos");
+if(fotosProj&&window.matchMedia("(max-width:900px)").matches){
+setInterval(function(){var fim=fotosProj.scrollLeft+fotosProj.clientWidth>=fotosProj.scrollWidth-10;fotosProj.scrollTo({left:fim?0:fotosProj.scrollLeft+fotosProj.clientWidth*0.82,behavior:"smooth"});},3800);
+}
+</script>
 </body>
 </html>
