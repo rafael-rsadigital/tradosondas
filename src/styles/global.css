@@ -33,8 +33,13 @@ summary{font-weight:800;cursor:pointer}
 .cta{background:#12202e;color:#fff;border-radius:24px;padding:40px;display:grid;grid-template-columns:1.1fr .9fr;gap:32px;align-items:center}
 .cta h2{color:#fff}.cta p{color:#c7d2df}
 form{display:grid;gap:12px}input,select{padding:13px 14px;border-radius:11px;border:1px solid #dbe3ec;font:inherit;width:100%}
-footer{border-top:1px solid #e6ebf0;padding:34px 0;color:#43536a}
-footer .wrap{display:flex;gap:24px;align-items:center;flex-wrap:wrap}
+footer{background:#eef1f5;border-top:1px solid #dde4ec;padding:44px 0 0;color:#43536a;margin-top:20px}
+.rodape{display:grid;grid-template-columns:1.2fr .8fr;gap:36px;align-items:start}
+.rodape-marca p{margin:14px 0 0;max-width:420px}
+.rodape-links{display:grid;gap:10px;justify-items:start;font-weight:700}
+.rodape-links a:hover{color:#f26a1b}
+.rodape-base{border-top:1px solid #dde4ec;margin-top:34px;padding-top:18px;padding-bottom:22px;font-size:14px}
+@media(max-width:900px){.rodape{grid-template-columns:1fr}}
 .artigo{max-width:860px;margin:0 auto;padding:48px 20px}
 .artigo h1{font-size:40px}.artigo h2{font-size:28px;margin-top:36px}
 .artigo p,.artigo li{color:#33465c;font-size:17px}

@@ -29,11 +29,21 @@ const url = canonical ?? new URL(Astro.url.pathname, "https://tradosondas.com.br
 <a class="btn" href="https://wa.me/5512997107670?text=Ol%C3%A1%2C%20Tradosondas!%20Preciso%20de%20or%C3%A7amento%20para%20sondagem%20de%20solo.">Solicitar orçamento</a>
 </div></header>
 <slot />
-<footer><div class="wrap">
+<footer><div class="wrap rodape">
+<div class="rodape-marca">
 <a class="logo" href="/"><img src={logoClaro} alt="Tradosondas Sondagem"></a>
-<span>Tradosondas Sondagens · Sondagem de solo e geotecnia no Vale do Paraíba e em todo o Sudeste.</span>
-<a href="/portfolio-vale-do-paraiba">Portfólio</a><a href="/areas-de-atendimento">Áreas de atendimento</a><a href="https://wa.me/5512997107670">WhatsApp</a>
-</div></footer>
+<p>Sondagem de solo e geotecnia no Vale do Paraíba e em todo o Sudeste.</p>
+</div>
+<nav class="rodape-links">
+<a href="/">Página inicial</a>
+<a href="/#servicos">Serviços</a>
+<a href="/portfolio-vale-do-paraiba">Portfólio</a>
+<a href="/areas-de-atendimento">Áreas de atendimento</a>
+<a href="https://wa.me/5512997107670">WhatsApp</a>
+</nav>
+</div>
+<div class="wrap rodape-base">Tradosondas Sondagens · Sondagem SPT, rotativa, mista e a trado, poço de monitoramento e piezômetro.</div>
+</footer>
 <script>
 var faixa=document.getElementById("menuFaixa"),menu=document.getElementById("menuPrincipal");
 faixa.addEventListener("click",function(){var aberto=menu.classList.toggle("aberto");faixa.setAttribute("aria-expanded",aberto);faixa.textContent=aberto?"Fechar menu":"Menu";});
