@@ -91,3 +91,15 @@ section{padding:36px 0}
 .cidades{grid-template-columns:1fr 1fr}
 .cidades a{min-width:0;overflow-wrap:anywhere}
 }
+
+.cidades a::before{content:none}
+.bloco{border-radius:0}
+@media(max-width:900px){
+.hero-bg .hero{padding:18px 0 30px}
+.lead{font-size:16px;line-height:1.5}
+.bloco{padding:30px 18px;margin:0 -20px}
+.card{border-radius:12px}
+.cidades{gap:6px}
+.cidades a{font-size:13px;padding:9px 8px;white-space:nowrap;overflow:hidden}
+.cidades a::after{font-size:12px}
+}
