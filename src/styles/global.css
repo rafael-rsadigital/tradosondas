@@ -228,3 +228,6 @@ section{padding:44px 0}
 .cta-artigo h2{color:#fff;margin-top:0}
 .cta-artigo p{color:#dbe5ef}
 @media(max-width:900px){.artigo h1{font-size:30px}.artigo{padding:30px 0}}
+
+a.btn{color:#fff!important}
+a.btn.amarelo{color:#12202e!important}
