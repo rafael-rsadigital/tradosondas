@@ -11,6 +11,7 @@ const posts = (await getCollection("blog")).sort((a, b) => b.data.pubDate.valueO
 <p class="kicker">Blog</p>
 <h1 style="font-size:38px">Sondagem de solo: guias práticos para a sua obra</h1>
 <p class="sub">Respostas diretas para as dúvidas mais comuns antes de contratar a investigação geotécnica, escritas pela equipe que executa o serviço em campo no Vale do Paraíba e em todo o Sudeste.</p>
+<p><a href="/novidades/" style="color:#f26a1b;font-weight:800">Atualizações mais recentes da empresa ›</a></p>
 <div class="grid">
 {posts.map((post) => (
 <article class="card">
