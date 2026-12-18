@@ -1,6 +1,8 @@
 ---
 import Layout from "../../layouts/Layout.astro";
 import { getCollection, render } from "astro:content";
+import { fotos } from "../../data/fotos";
+const capas: Record<string, typeof fotos.g21> = { "quanto-custa-sondagem-de-solo-spt": fotos.g21, "quantos-furos-de-sondagem-sao-necessarios": fotos.g34, "sondagem-spt-rotativa-trado-diferenca": fotos.g38, "poco-de-monitoramento-e-piezometro": fotos.g39 };
 
 export async function getStaticPaths() {
   const posts = await getCollection("blog");
@@ -9,6 +11,7 @@ export async function getStaticPaths() {
 
 const { post } = Astro.props;
 const { Content } = await render(post);
+const capa = capas[post.id];
 const url = `https://www.tradosondas.com.br/blog/${post.id}`;
 const schemaArticle = {
   "@context": "https://schema.org",
@@ -18,6 +21,7 @@ const schemaArticle = {
   datePublished: post.data.pubDate.toISOString(),
   author: { "@type": "Organization", name: "Tradosondas Sondagens", taxID: "69.641.327/0001-49" },
   publisher: { "@type": "Organization", name: "Tradosondas Sondagens" },
+  image: capa?.src,
   mainEntityOfPage: url
 };
 const schemaFaq = post.data.faq.length ? {
@@ -30,13 +34,14 @@ const schemaFaq = post.data.faq.length ? {
   }))
 } : null;
 ---
-<Layout title={post.data.title} description={post.data.description} canonical={url}>
+<Layout title={post.data.title} description={post.data.description} canonical={url} ogImage={capa?.src}>
 <script type="application/ld+json" slot="head" set:html={JSON.stringify(schemaArticle)} />
 {schemaFaq && <script type="application/ld+json" slot="head" set:html={JSON.stringify(schemaFaq)} />}
 <main class="wrap">
 <article class="artigo">
 <p class="kicker">Blog · {post.data.pubDate.toLocaleDateString("pt-BR", { day: "2-digit", month: "long", year: "numeric" })}</p>
 <h1>{post.data.h1}</h1>
+{capa && <img loading="lazy" src={capa.src} alt={capa.alt} style="width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:18px;margin:18px 0">}
 <Content />
 {post.data.faq.length > 0 && (
 <section class="artigo-faq">

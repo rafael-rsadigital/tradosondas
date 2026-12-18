@@ -1,4 +1,6 @@
 ---
+import { fotos } from "../data/fotos";
+const extras = [fotos.g09, fotos.g15, fotos.g36, fotos.g45];
 import Layout from "../layouts/Layout.astro";
 ---
 <Layout title="Sondagem Rotativa em MG e RJ: Projetos Especiais e Logística Interestadual | Tradosondas" description="Portfólio de sondagem SPT, rotativa e a trado em Minas Gerais, Rio de Janeiro e todo o Sudeste, com logística interestadual e mobilização própria." canonical="https://www.tradosondas.com.br/portfolio-outras-regioes">
@@ -11,6 +13,7 @@ import Layout from "../layouts/Layout.astro";
 <figure><img loading="lazy" src="https://www.tradosondas.com.br/rio-claro-sp.jpg" alt="Serviço de SPT em Rio Claro, SP"><figcaption>Serviço de SPT em Rio Claro, SP</figcaption></figure>
 <figure><img loading="lazy" src="https://www.tradosondas.com.br/sao-lourenco.jpg" alt="Sondagem de solo em São Lourenço, Minas Gerais"><figcaption>Sondagem de solo em São Lourenço, Minas Gerais</figcaption></figure>
 <figure><img loading="lazy" src="https://www.tradosondas.com.br/sansuy-industria-de-plastico.jpg" alt="Sondagem em área industrial"><figcaption>Sondagem em área industrial</figcaption></figure>
+{extras.map((foto) => (<figure><img loading="lazy" src={foto.src} alt={foto.alt}><figcaption>{foto.alt}</figcaption></figure>))}
 </div>
 <p style="margin-top:28px"><a class="btn laranja" href="https://wa.me/5512997107670?text=Ol%C3%A1%2C%20Tradosondas!%20Preciso%20de%20or%C3%A7amento%20para%20sondagem%20de%20solo.">Solicitar orçamento</a></p>
 </section></main>

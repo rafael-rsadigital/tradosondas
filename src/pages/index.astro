@@ -2,6 +2,8 @@
 import Layout from "../layouts/Layout.astro";
 import { cidades } from "../data/cidades";
 import { depoimentos } from "../data/depoimentos";
+import { fotos } from "../data/fotos";
+const projetosHome = [fotos.g02, fotos.g05, fotos.g08, fotos.g25, fotos.g29, fotos.g37, fotos.g40, fotos.g42];
 const servicos = [
   ["Sondagem SPT", "O ensaio mais exigido na construção civil: resistência do solo metro a metro, perfil das camadas e posição do lençol freático.", "sondagem SPT"],
   ["Sondagem rotativa e mista", "Para obras que atingem rocha, com extração de testemunhos e análise do maciço rochoso em projetos de maior porte.", "sondagem rotativa ou mista"],
@@ -38,10 +40,7 @@ const schema = {"@context":"https://schema.org","@type":"LocalBusiness","name":"
 <p class="kicker">Projetos</p><h2>Sondagem na prática, em campo</h2>
 <p class="sub">Registros reais de serviços executados pela equipe em obras residenciais, loteamentos, indústrias e monitoramento ambiental.</p>
 <div class="fotos">
-<figure><img loading="lazy" src="https://www.tradosondas.com.br/queluz.jpg" alt="Sondagem SPT em terreno residencial em Queluz, SP"><figcaption>SPT em área residencial · Queluz, SP</figcaption></figure>
-<figure><img loading="lazy" src="https://www.tradosondas.com.br/urbanova-sjc.jpg" alt="Sondagem de solo em condomínio no Urbanova, São José dos Campos"><figcaption>Sondagem em condomínio · São José dos Campos, SP</figcaption></figure>
-<figure><img loading="lazy" src="https://www.tradosondas.com.br/santoandre.jpg" alt="Instalação de poço de monitoramento em Santo André, ABC Paulista"><figcaption>Monitoramento ambiental · Santo André, SP</figcaption></figure>
-<figure><img loading="lazy" src="https://www.tradosondas.com.br/paraty-rio-de-janeiro.jpg" alt="Sondagem de solo executada em Paraty, Rio de Janeiro"><figcaption>Sondagem de solo · Paraty, RJ</figcaption></figure>
+{projetosHome.map((foto) => (<figure><img loading="lazy" src={foto.src} alt={foto.alt}><figcaption>{foto.alt}</figcaption></figure>))}
 </div>
 <p style="margin-top:24px"><a class="btn laranja" href="/portfolio-vale-do-paraiba">Ver portfólio completo</a></p>
 </div></section>

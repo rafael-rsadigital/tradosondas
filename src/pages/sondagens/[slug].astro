@@ -1,10 +1,12 @@
 ---
 import Layout from "../../layouts/Layout.astro";
 import { cidades } from "../../data/cidades";
+import { fotosAprovadas } from "../../data/fotos";
 export function getStaticPaths() {
   return cidades.map((cidade) => ({ params: { slug: `sondagem-de-solo-em-${cidade.slug}` }, props: { cidade } }));
 }
 const { cidade } = Astro.props;
+const fotoCidade = fotosAprovadas[cidades.findIndex((c) => c.slug === cidade.slug) % fotosAprovadas.length];
 const outras = cidades.filter((c) => c.region === cidade.region && c.slug !== cidade.slug);
 const schema = {"@context":"https://schema.org","@graph":[
 {"@type":"Service","name":`Sondagem geotécnica em ${cidade.name}`,"serviceType":"Sondagem SPT; Sondagem rotativa; Sondagem a trado; Poço de monitoramento; Piezômetro","provider":{"@type":"Organization","name":"Tradosondas Sondagens"},"areaServed":{"@type":"City","name":cidade.name}},
@@ -18,7 +20,7 @@ const schema = {"@context":"https://schema.org","@graph":[
 <p class="kicker">Sondagem de solo · {cidade.region}</p>
 <h1>Sondagem de solo em <span style="color:#f26a1b">{cidade.name}</span>: SPT, rotativa, trado e poço de monitoramento</h1>
 <p>Vai construir ou regularizar uma obra em {cidade.name}? A <strong>Tradosondas</strong> executa <strong>sondagem de solo SPT, rotativa, mista e a trado</strong>, instala <strong>poço de monitoramento e piezômetro</strong> e realiza ensaios de solo, com laudo técnico conforme a ABNT NBR 6484.</p>
-<img loading="lazy" src="https://www.tradosondas.com.br/sondagem-de-solo-sao-jose-dos-campos-1.jpg" alt={`Equipe de sondagem de solo em campo atendendo ${cidade.name} e região`}>
+<img loading="lazy" src={fotoCidade.src} alt={`${fotoCidade.alt}, atendimento de sondagem de solo em ${cidade.name} e região`}>
 <h2>Por que investigar o solo em {cidade.name}</h2>
 <p>Em {cidade.name}, no contexto de {cidade.region}, é comum encontrar {cidade.soil}. Sem investigação, o projeto de fundação trabalha no escuro: a sondagem mostra a resistência do terreno metro a metro, as camadas do subsolo e a posição do lençol freático.</p>
 <h2>Serviços executados em {cidade.name}</h2>
