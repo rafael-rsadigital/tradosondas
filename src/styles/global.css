@@ -130,3 +130,11 @@ section.cinza{background:#e8edf3}
 .bloco{margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw);padding-left:max(20px,calc(50vw - 570px));padding-right:max(20px,calc(50vw - 570px));border-radius:0}
 
 .lightbox-fechar{position:absolute;top:16px;right:16px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.14);color:#fff;font-size:20px;cursor:pointer;z-index:2}
+
+@media(max-width:900px){
+footer{padding-top:28px}
+.rodape-topo{gap:18px;align-items:center;text-align:center}
+.rodape-menu{justify-content:center;gap:14px;font-size:14px}
+.rodape-contato{justify-content:center;text-align:center;gap:14px;margin-top:20px;padding-top:18px}
+.rodape-base{text-align:center;margin-top:18px}
+}
