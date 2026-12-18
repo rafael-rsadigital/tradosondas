@@ -181,3 +181,11 @@ footer{background:#12202e!important}
 h1{font-size:42px}
 section{padding:44px 0}
 }
+
+.btn.amarelo{background:#fbbc04;color:#12202e}
+.hero-botoes{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+@media(min-width:901px){
+.hero-bg .wrap{width:100%}
+.hero-bg .hero{max-width:900px;margin:0}
+.provas{display:flex;gap:26px;flex-wrap:wrap}
+}
