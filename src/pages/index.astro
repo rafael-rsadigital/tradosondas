@@ -55,11 +55,14 @@ const schema = {"@context":"https://schema.org","@type":"LocalBusiness","name":"
 </section>
 <section id="depoimentos" class="bloco azul">
 <p class="kicker">Depoimentos</p><h2>Clientes que avaliaram no Google</h2>
-<div class="grid">
-{depoimentos.slice(0,3).map((d) => (
-<article class="card depoimento"><p class="estrelas">★★★★★</p><p>“{d.texto}”</p><p class="depoimento-nome">{d.nome}</p></article>
+<div class="carrossel-wrap"><button class="car-btn" data-dir="-1" aria-label="Anterior">‹</button><div class="carrossel">
+{depoimentos.slice(0,9).map((d) => (
+<article class="card depoimento">
+<div class="dep-topo"><span class="dep-avatar">{d.nome.charAt(0)}</span><span><strong>{d.nome}</strong><small>Avaliação no Google · {new Date(d.data + "T12:00:00").toLocaleDateString("pt-BR", { month: "short", year: "numeric" })}</small></span></div>
+<p class="estrelas">★★★★★</p><p>“{d.texto}”</p>
+</article>
 ))}
-</div>
+</div><button class="car-btn" data-dir="1" aria-label="Próximo">›</button></div>
 <p style="margin-top:24px"><a class="btn laranja" href="/depoimentos">Ver todos os depoimentos</a></p>
 </section>
 <section id="duvidas" class="bloco azul">

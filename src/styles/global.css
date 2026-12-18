@@ -113,3 +113,16 @@ section.cinza{background:#e8edf3}
 
 .estrelas{color:#f5a623;letter-spacing:3px;margin:0 0 10px}
 .depoimento-nome{font-weight:800;color:#12202e;margin-bottom:0}
+
+.carrossel-wrap{display:flex;align-items:center;gap:10px;margin-top:26px}
+.carrossel{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:14px;flex:1;scrollbar-width:thin;scrollbar-color:#f26a1b #e6ebf0}
+.carrossel::-webkit-scrollbar{height:6px}
+.carrossel::-webkit-scrollbar-thumb{background:#f26a1b;border-radius:99px}
+.carrossel::-webkit-scrollbar-track{background:#e6ebf0;border-radius:99px}
+.carrossel .depoimento{flex:0 0 min(340px,85%);scroll-snap-align:start}
+.car-btn{flex:0 0 auto;width:42px;height:42px;border-radius:50%;border:1px solid #dbe3ec;background:#fff;font-size:24px;cursor:pointer;color:#12202e}
+.car-btn:hover{border-color:#f26a1b;color:#f26a1b}
+.dep-topo{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+.dep-avatar{width:44px;height:44px;border-radius:50%;background:#f26a1b;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:19px;flex:0 0 auto}
+.dep-topo small{display:block;color:#66788c}
+@media(max-width:640px){.car-btn{display:none}}

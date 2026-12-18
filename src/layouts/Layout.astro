@@ -55,5 +55,12 @@ var lb=document.getElementById("lightbox"),lbImg=lb.querySelector("img");
 document.querySelectorAll(".fotos img").forEach(function(img){img.style.cursor="zoom-in";img.addEventListener("click",function(){lbImg.src=img.src;lb.classList.add("aberto");});});
 lb.addEventListener("click",function(){lb.classList.remove("aberto");});
 </script>
+<script>
+document.querySelectorAll(".carrossel-wrap").forEach(function(wrap){
+var car=wrap.querySelector(".carrossel");
+wrap.querySelectorAll(".car-btn").forEach(function(btn){btn.addEventListener("click",function(){car.scrollBy({left:Number(btn.dataset.dir)*car.clientWidth*0.85,behavior:"smooth"});});});
+setInterval(function(){if(car.matches(":hover"))return;var fim=car.scrollLeft+car.clientWidth>=car.scrollWidth-10;car.scrollTo({left:fim?0:car.scrollLeft+car.clientWidth*0.85,behavior:"smooth"});},4500);
+});
+</script>
 </body>
 </html>

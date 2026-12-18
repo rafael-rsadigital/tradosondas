@@ -8,15 +8,14 @@ import { depoimentos } from "../data/depoimentos";
 <p class="kicker">Depoimentos</p>
 <h1 style="font-size:38px">Quem contratou a sondagem de solo da Tradosondas</h1>
 <p class="sub">Avaliações reais publicadas por clientes no perfil da Tradosondas no Google, com nome e texto originais.</p>
-<div class="grid">
+<div class="carrossel-wrap"><button class="car-btn" data-dir="-1" aria-label="Anterior">‹</button><div class="carrossel">
 {depoimentos.map((d) => (
 <article class="card depoimento">
-<p class="estrelas" aria-label="5 de 5 estrelas">★★★★★</p>
-<p>“{d.texto}”</p>
-<p class="depoimento-nome">{d.nome}</p>
+<div class="dep-topo"><span class="dep-avatar">{d.nome.charAt(0)}</span><span><strong>{d.nome}</strong><small>Avaliação no Google · {new Date(d.data + "T12:00:00").toLocaleDateString("pt-BR", { month: "short", year: "numeric" })}</small></span></div>
+<p class="estrelas">★★★★★</p><p>“{d.texto}”</p>
 </article>
 ))}
-</div>
+</div><button class="car-btn" data-dir="1" aria-label="Próximo">›</button></div>
 <p style="margin-top:30px"><a class="btn laranja" href="https://wa.me/5512997107670?text=Ol%C3%A1%2C%20Tradosondas!%20Preciso%20de%20or%C3%A7amento%20para%20sondagem%20de%20solo.">Pedir orçamento da sondagem</a></p>
 </section>
 </main>
