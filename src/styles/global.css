@@ -297,3 +297,6 @@ a.btn.amarelo{color:#12202e!important}
 @media(max-width:900px){
 .hero-botoes .btn:last-child{color:#fff !important}
 }
+@media(max-width:900px){
+.artigo{padding:30px 20px}
+}
