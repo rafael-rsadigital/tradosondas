@@ -4,7 +4,7 @@ import { cidades } from "../data/cidades";
 import { depoimentos } from "../data/depoimentos";
 import { fotos, fotosAprovadas } from "../data/fotos";
 import { novidades } from "../data/novidades";
-const ultimasNovidades = novidades.slice(0, 3);
+const ultimasNovidades = novidades.slice(0, 6);
 const fmtData = (d: string) => new Date(d + "T12:00:00").toLocaleDateString("pt-BR", { day: "2-digit", month: "long", year: "numeric" });
 const projetosHome = [fotos.g02, fotos.g05, fotos.g08, fotos.g25, fotos.g29, fotos.g37, fotos.g40, fotos.g42];
 const servicos = [
@@ -69,8 +69,8 @@ const schema = {"@context":"https://schema.org","@type":"LocalBusiness","@id":"h
 </section>
 <section id="novidades" class="bloco">
 <p class="kicker">Novidades</p><h2>Atualizações mais recentes da empresa</h2>
-<p class="sub">Registros de campo e orientações publicados pela Tradosondas no Perfil da Empresa no Google.</p>
-<div class="grid">
+<p class="sub">Registros de campo e orientações da equipe Tradosondas sobre sondagem de solo e geotecnia.</p>
+<div class="novidades-rolagem">
 {ultimasNovidades.map((n, i) => (
 <article class="card card-com-faixas">
 <a href={`/novidades/${n.slug}/`}><img loading="lazy" src={fotosAprovadas[i % fotosAprovadas.length].src} alt={fotosAprovadas[i % fotosAprovadas.length].alt} style="width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px;margin-bottom:14px"></a>

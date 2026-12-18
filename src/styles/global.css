@@ -311,3 +311,15 @@ a.btn.amarelo{color:#12202e!important}
 .card-com-faixas{display:flex;flex-direction:column}
 .card-com-faixas .card-faixas{margin-top:auto}
 .card-com-faixas>p:last-of-type{margin-bottom:18px}
+
+/* Faixas finas e translúcidas */
+.card-faixas a{padding:6px 14px;font-size:14px;line-height:1.35}
+.faixa-amarela{background:rgba(245,197,66,.38);color:#111 !important}
+.faixa-amarela:hover{background:rgba(245,197,66,.62)}
+.faixa-verde{background:rgba(31,170,85,.34);color:#0d3d20 !important}
+.faixa-verde:hover{background:rgba(31,170,85,.55)}
+/* Atualizações da home em rolagem lateral */
+.novidades-rolagem{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 14px;scrollbar-width:thin;scrollbar-color:rgba(242,106,27,.55) transparent}
+.novidades-rolagem::-webkit-scrollbar{height:6px}
+.novidades-rolagem::-webkit-scrollbar-thumb{background:rgba(242,106,27,.45);border-radius:999px}
+.novidades-rolagem .card{flex:0 0 min(320px,84vw);scroll-snap-align:start}
