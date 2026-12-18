@@ -3,6 +3,6 @@ import sitemap from "@astrojs/sitemap";
 
 export default defineConfig({
   site: "https://www.tradosondas.com.br",
-  trailingSlash: "ignore",
+  trailingSlash: "always",
   integrations: [sitemap()]
 });

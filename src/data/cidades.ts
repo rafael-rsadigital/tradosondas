@@ -7,8 +7,8 @@ export const cidades: Cidade[] = [
     "region": "Vale do Paraíba",
     "soil": "solos de várzea e terraços do Rio Paraíba, com variação de resistência entre camadas",
     "uses": "loteamentos, condomínios e obras residenciais e industriais",
-    "title": "Sondagem de Solo em Caçapava: 5 Motivos para Contratar a Tradosondas Geotecnia",
-    "description": "Especialistas em Sondagem SPT, Rotativa e a Trado em Caçapava. Logística rápida para projetos na Av. Brasil e bairros em expansão. Laudos NBR 6484."
+    "title": "Sondagem de Solo em Caçapava | Tradosondas",
+    "description": "Sondagem de solo SPT, rotativa e a trado em Caçapava e região, com laudo conforme a ABNT NBR 6484. Solicite orçamento com a Tradosondas."
   },
   {
     "slug": "caraguatatuba",
@@ -16,8 +16,8 @@ export const cidades: Cidade[] = [
     "region": "Litoral Norte de São Paulo",
     "soil": "terrenos próximos ao mar, com lençol freático raso e solos arenosos de planície costeira",
     "uses": "condomínios, casas de veraneio, comércios e empreendimentos turísticos",
-    "title": "Procurando Sondagem de Solo em Caraguatatuba? 5 Motivos para Contratar a Empresa Tradosondas",
-    "description": "Especialistas em Sondagem SPT, Rotativa e a Trado em Caraguatatuba. Expertise na Litoral Norte de São Paulo, com investigação geotécnica para condomínios, casas de veraneio, comércios e empreendimentos turísticos. Laudos NBR 6484."
+    "title": "Sondagem de Solo em Caraguatatuba | Tradosondas",
+    "description": "Sondagem de solo SPT, rotativa e a trado em Caraguatatuba e região, com laudo conforme a ABNT NBR 6484. Solicite orçamento com a Tradosondas."
   },
   {
     "slug": "cruzeiro",
@@ -25,8 +25,8 @@ export const cidades: Cidade[] = [
     "region": "Vale do Paraíba",
     "soil": "áreas de várzea do Rio Paraíba e terrenos em expansão urbana e industrial",
     "uses": "galpões, loteamentos, obras residenciais e comerciais",
-    "title": "Procurando Sondagem de Solo em Cruzeiro? 5 Motivos para Contratar a Empresa Tradosondas",
-    "description": "Especialistas em Sondagem SPT, Rotativa e a Trado em Cruzeiro. Expertise na Vale do Paraíba, divisa com o sul do Rio de Janeiro, com investigação geotécnica para galpões, loteamentos, obras residenciais e comerciais. Laudos NBR 6484."
+    "title": "Sondagem de Solo em Cruzeiro | Tradosondas",
+    "description": "Sondagem de solo SPT, rotativa e a trado em Cruzeiro e região, com laudo conforme a ABNT NBR 6484. Solicite orçamento com a Tradosondas."
   },
   {
     "slug": "guaratingueta",
@@ -34,8 +34,8 @@ export const cidades: Cidade[] = [
     "region": "Vale do Paraíba",
     "soil": "solos de várzea e terraços do Rio Paraíba",
     "uses": "obras residenciais, comerciais, industriais e de infraestrutura",
-    "title": "Procurando Sondagem de Solo em Guaratinguetá? 5 Motivos para Contratar a Empresa Tradosondas",
-    "description": "Especialistas em Sondagem SPT, Rotativa e a Trado em Guaratinguetá. Expertise na Vale do Paraíba, com investigação geotécnica para obras residenciais, comerciais, industriais e de infraestrutura. Laudos NBR 6484."
+    "title": "Sondagem de Solo em Guaratinguetá | Tradosondas",
+    "description": "Sondagem de solo SPT, rotativa e a trado em Guaratinguetá e região, com laudo conforme a ABNT NBR 6484. Solicite orçamento com a Tradosondas."
   },
   {
     "slug": "guarulhos",
@@ -43,8 +43,8 @@ export const cidades: Cidade[] = [
     "region": "Região Metropolitana de São Paulo",
     "soil": "terrenos urbanos, áreas industriais e logísticas com acesso restrito",
     "uses": "galpões logísticos, indústrias, edifícios e comércios",
-    "title": "Procurando Sondagem de Solo em Guarulhos? 5 Motivos para Contratar a Tradosondas",
-    "description": "Especialistas em Sondagem SPT, Rotativa e a Trado em Guarulhos (SP). Logística rápida para obras industriais, galpões e residenciais. Laudos NBR 6484 da Tradosondas."
+    "title": "Sondagem de Solo em Guarulhos | Tradosondas",
+    "description": "Sondagem de solo SPT, rotativa e a trado em Guarulhos e região, com laudo conforme a ABNT NBR 6484. Solicite orçamento com a Tradosondas."
   },
   {
     "slug": "ilhabela",
@@ -52,8 +52,8 @@ export const cidades: Cidade[] = [
     "region": "Litoral Norte de São Paulo",
     "soil": "terrenos em encosta, solos residuais e proximidade com o lençol freático",
     "uses": "residências de alto padrão, pousadas, comércios e obras em encosta",
-    "title": "Procurando Sondagem de Solo em Ilhabela? 5 Motivos para Contratar a Empresa Tradosondas",
-    "description": "Especialistas em Sondagem SPT, Rotativa e a Trado em Ilhabela. Expertise na Litoral Norte de São Paulo, com investigação geotécnica para residências de alto padrão, pousadas, comércios e obras em encosta. Laudos NBR 6484."
+    "title": "Sondagem de Solo em Ilhabela | Tradosondas",
+    "description": "Sondagem de solo SPT, rotativa e a trado em Ilhabela e região, com laudo conforme a ABNT NBR 6484. Solicite orçamento com a Tradosondas."
   },
   {
     "slug": "itajuba",
@@ -61,8 +61,8 @@ export const cidades: Cidade[] = [
     "region": "sul de Minas Gerais",
     "soil": "solos residuais e áreas de várzea do Rio Sapucaí",
     "uses": "obras residenciais, comerciais, industriais e institucionais",
-    "title": "Procurando Sondagem de Solo em Itajubá? 5 Motivos para Contratar a Empresa Tradosondas",
-    "description": "Especialistas em Sondagem SPT, Rotativa e a Trado em Itajubá. Expertise na sul de Minas Gerais, com investigação geotécnica para obras residenciais, comerciais, industriais e institucionais. Laudos NBR 6484."
+    "title": "Sondagem de Solo em Itajubá | Tradosondas",
+    "description": "Sondagem de solo SPT, rotativa e a trado em Itajubá e região, com laudo conforme a ABNT NBR 6484. Solicite orçamento com a Tradosondas."
   },
   {
     "slug": "jacarei",
@@ -70,8 +70,8 @@ export const cidades: Cidade[] = [
     "region": "Vale do Paraíba",
     "soil": "áreas de várzea, loteamentos e terrenos industriais em expansão",
     "uses": "loteamentos, galpões, comércios e obras residenciais",
-    "title": "Procurando Sondagem de Solo em Jacareí? 5 Motivos para Contratar a Empresa Tradosondas",
-    "description": "Especialistas em Sondagem SPT, Rotativa e a Trado em Jacareí. Expertise no Distrito Industrial, áreas de várzea e laudos para fundações seguras (NBR 6484)."
+    "title": "Sondagem de Solo em Jacareí | Tradosondas",
+    "description": "Sondagem de solo SPT, rotativa e a trado em Jacareí e região, com laudo conforme a ABNT NBR 6484. Solicite orçamento com a Tradosondas."
   },
   {
     "slug": "lorena",
@@ -79,8 +79,8 @@ export const cidades: Cidade[] = [
     "region": "Vale do Paraíba",
     "soil": "áreas planas de várzea e terrenos em crescimento urbano",
     "uses": "loteamentos, galpões, comércios e obras residenciais",
-    "title": "Procurando Sondagem de Solo em Lorena? 5 Motivos para Contratar a Empresa Tradosondas",
-    "description": "Especialistas em Sondagem SPT, Rotativa e a Trado em Lorena. Expertise na Vale do Paraíba, com investigação geotécnica para loteamentos, galpões, comércios e obras residenciais. Laudos NBR 6484."
+    "title": "Sondagem de Solo em Lorena | Tradosondas",
+    "description": "Sondagem de solo SPT, rotativa e a trado em Lorena e região, com laudo conforme a ABNT NBR 6484. Solicite orçamento com a Tradosondas."
   },
   {
     "slug": "osasco",
@@ -88,8 +88,8 @@ export const cidades: Cidade[] = [
     "region": "Região Metropolitana de São Paulo",
     "soil": "terrenos urbanos adensados, aterros antigos e acesso restrito",
     "uses": "edifícios, galpões logísticos, comércios e obras industriais",
-    "title": "Procurando Sondagem de Solo em Osasco? 5 Motivos para Contratar a Empresa Tradosondas",
-    "description": "Especialistas em Sondagem SPT, Rotativa e a Trado em Osasco. Expertise na Região Metropolitana de São Paulo, com investigação geotécnica para edifícios, galpões logísticos, comércios e obras industriais. Laudos NBR 6484."
+    "title": "Sondagem de Solo em Osasco | Tradosondas",
+    "description": "Sondagem de solo SPT, rotativa e a trado em Osasco e região, com laudo conforme a ABNT NBR 6484. Solicite orçamento com a Tradosondas."
   },
   {
     "slug": "pindamonhangaba",
@@ -97,8 +97,8 @@ export const cidades: Cidade[] = [
     "region": "Vale do Paraíba",
     "soil": "solos de várzea e áreas industriais ao longo da Via Dutra",
     "uses": "indústrias, galpões, loteamentos e obras residenciais",
-    "title": "Sondagem de Solo em Pindamonhangaba: 5 Motivos para Escolher a Tradosondas",
-    "description": "Especialistas em Sondagem SPT, Rotativa e a Trado em Pindamonhangaba. Logística rápida para projetos na Zona Industrial, Rodovia Dutra e bairros centrais. Laudos NBR 6484."
+    "title": "Sondagem de Solo em Pindamonhangaba | Tradosondas",
+    "description": "Sondagem de solo SPT, rotativa e a trado em Pindamonhangaba e região, com laudo conforme a ABNT NBR 6484. Solicite orçamento com a Tradosondas."
   },
   {
     "slug": "pouso-alegre",
@@ -106,8 +106,8 @@ export const cidades: Cidade[] = [
     "region": "sul de Minas Gerais",
     "soil": "solos de várzea e áreas industriais em expansão",
     "uses": "indústrias, centros de distribuição, loteamentos e obras comerciais",
-    "title": "Procurando Sondagem de Solo em Pouso Alegre? 5 Motivos para Contratar a Empresa Tradosondas",
-    "description": "Especialistas em Sondagem SPT, Rotativa e a Trado em Pouso Alegre. Expertise na sul de Minas Gerais, com investigação geotécnica para indústrias, centros de distribuição, loteamentos e obras comerciais. Laudos NBR 6484."
+    "title": "Sondagem de Solo em Pouso Alegre | Tradosondas",
+    "description": "Sondagem de solo SPT, rotativa e a trado em Pouso Alegre e região, com laudo conforme a ABNT NBR 6484. Solicite orçamento com a Tradosondas."
   },
   {
     "slug": "resende",
@@ -115,8 +115,8 @@ export const cidades: Cidade[] = [
     "region": "sul do Rio de Janeiro",
     "soil": "áreas industriais, várzeas e terrenos próximos a rodovias e plantas fabris",
     "uses": "indústrias, galpões, loteamentos e obras de infraestrutura",
-    "title": "Procurando Sondagem de Solo em Resende? 5 Motivos para Contratar a Empresa Tradosondas",
-    "description": "Especialistas em Sondagem SPT, Rotativa e a Trado em Resende. Expertise na sul do Rio de Janeiro, Vale do Paraíba fluminense, com investigação geotécnica para indústrias, galpões, loteamentos e obras de infraestrutura. Laudos NBR 6484."
+    "title": "Sondagem de Solo em Resende | Tradosondas",
+    "description": "Sondagem de solo SPT, rotativa e a trado em Resende e região, com laudo conforme a ABNT NBR 6484. Solicite orçamento com a Tradosondas."
   },
   {
     "slug": "santo-andre",
@@ -124,8 +124,8 @@ export const cidades: Cidade[] = [
     "region": "ABC Paulista",
     "soil": "terrenos industriais antigos, aterros e áreas com exigência de monitoramento ambiental",
     "uses": "indústrias, galpões, edifícios e áreas em remediação ambiental",
-    "title": "Procurando Sondagem de Solo em Santo André? 5 Motivos para Contratar a Empresa Tradosondas",
-    "description": "Especialistas em Sondagem SPT, Rotativa e a Trado em Santo André. Expertise na ABC Paulista, com investigação geotécnica para indústrias, galpões, edifícios e áreas em remediação ambiental. Laudos NBR 6484."
+    "title": "Sondagem de Solo em Santo André | Tradosondas",
+    "description": "Sondagem de solo SPT, rotativa e a trado em Santo André e região, com laudo conforme a ABNT NBR 6484. Solicite orçamento com a Tradosondas."
   },
   {
     "slug": "sao-bernardo-do-campo",
@@ -133,8 +133,8 @@ export const cidades: Cidade[] = [
     "region": "ABC Paulista",
     "soil": "áreas industriais consolidadas e terrenos com acesso urbano restrito",
     "uses": "indústrias, centros logísticos, edifícios e comércios",
-    "title": "Procurando Sondagem de Solo em São Bernardo do Campo? 5 Motivos para Contratar a Empresa Tradosondas",
-    "description": "Especialistas em Sondagem SPT, Rotativa e a Trado em São Bernardo do Campo. Expertise na ABC Paulista, com investigação geotécnica para indústrias, centros logísticos, edifícios e comércios. Laudos NBR 6484."
+    "title": "Sondagem de Solo em São Bernardo do Campo | Tradosondas",
+    "description": "Sondagem de solo SPT, rotativa e a trado em São Bernardo do Campo e região, com laudo conforme a ABNT NBR 6484. Solicite orçamento com a Tradosondas."
   },
   {
     "slug": "sao-jose-dos-campos",
@@ -142,8 +142,8 @@ export const cidades: Cidade[] = [
     "region": "Vale do Paraíba",
     "soil": "grande variabilidade de solos, da várzea do Paraíba aos bairros em expansão",
     "uses": "edifícios, condomínios, indústrias, galpões e obras comerciais",
-    "title": "Procurando Sondagem de Solo em São José dos Campos? 5 Motivos para Contratar a Empresa Tradosondas",
-    "description": "Especialistas em Sondagem SPT, Rotativa e a Trado em São José dos Campos (SJC). Logística rápida para obras no Urbanova, Embraer e região. Laudos NBR 6484 da Empresa Tradosondas."
+    "title": "Sondagem de Solo em São José dos Campos | Tradosondas",
+    "description": "Sondagem de solo SPT, rotativa e a trado em São José dos Campos e região, com laudo conforme a ABNT NBR 6484. Solicite orçamento com a Tradosondas."
   },
   {
     "slug": "sao-paulo",
@@ -151,8 +151,8 @@ export const cidades: Cidade[] = [
     "region": "capital paulista",
     "soil": "grande variabilidade de solos, aterros, áreas de várzea e terrenos com acesso restrito",
     "uses": "edifícios, galpões, obras comerciais, industriais e de infraestrutura",
-    "title": "Procurando Sondagem de Solo em São Paulo? 5 Motivos para Contratar a Empresa Tradosondas",
-    "description": "Especialistas em Sondagem SPT, Rotativa e a Trado em São Paulo. Expertise na capital paulista, com investigação geotécnica para edifícios, galpões, obras comerciais, industriais e de infraestrutura. Laudos NBR 6484."
+    "title": "Sondagem de Solo em São Paulo | Tradosondas",
+    "description": "Sondagem de solo SPT, rotativa e a trado em São Paulo e região, com laudo conforme a ABNT NBR 6484. Solicite orçamento com a Tradosondas."
   },
   {
     "slug": "sao-sebastiao",
@@ -160,8 +160,8 @@ export const cidades: Cidade[] = [
     "region": "Litoral Norte de São Paulo",
     "soil": "planície costeira, lençol freático raso e terrenos próximos a áreas portuárias e de encosta",
     "uses": "residências, comércios, instalações portuárias e obras turísticas",
-    "title": "Procurando Sondagem de Solo em São Sebastião? 5 Motivos para Contratar a Empresa Tradosondas",
-    "description": "Especialistas em Sondagem SPT, Rotativa e a Trado em São Sebastião. Expertise na Litoral Norte de São Paulo, com investigação geotécnica para residências, comércios, instalações portuárias e obras turísticas. Laudos NBR 6484."
+    "title": "Sondagem de Solo em São Sebastião | Tradosondas",
+    "description": "Sondagem de solo SPT, rotativa e a trado em São Sebastião e região, com laudo conforme a ABNT NBR 6484. Solicite orçamento com a Tradosondas."
   },
   {
     "slug": "taubate",
@@ -169,8 +169,8 @@ export const cidades: Cidade[] = [
     "region": "Vale do Paraíba",
     "soil": "Bacia Sedimentar de Taubaté, com argilas siltosas, solos compressíveis e lençol freático em áreas de várzea",
     "uses": "obras residenciais, comerciais e industriais",
-    "title": "Procurando Sondagem de Solo em Taubaté? 5 Motivos para Contratar a Empresa Tradosondas",
-    "description": "Especialistas em Sondagem SPT, Rotativa e a Trado em Taubaté (Tau). Expertise na Bacia Sedimentar, áreas industriais e residenciais de alto padrão. Laudos NBR 6484."
+    "title": "Sondagem de Solo em Taubaté | Tradosondas",
+    "description": "Sondagem de solo SPT, rotativa e a trado em Taubaté e região, com laudo conforme a ABNT NBR 6484. Solicite orçamento com a Tradosondas."
   },
   {
     "slug": "ubatuba",
@@ -178,8 +178,8 @@ export const cidades: Cidade[] = [
     "region": "Litoral Norte de São Paulo",
     "soil": "solos arenosos de planície costeira e lençol freático próximo à superfície",
     "uses": "casas, pousadas, condomínios e comércios",
-    "title": "Procurando Sondagem de Solo em Ubatuba? 5 Motivos para Contratar a Empresa Tradosondas",
-    "description": "Especialistas em Sondagem SPT, Rotativa e a Trado em Ubatuba. Expertise na Litoral Norte de São Paulo, com investigação geotécnica para casas, pousadas, condomínios e comércios. Laudos NBR 6484."
+    "title": "Sondagem de Solo em Ubatuba | Tradosondas",
+    "description": "Sondagem de solo SPT, rotativa e a trado em Ubatuba e região, com laudo conforme a ABNT NBR 6484. Solicite orçamento com a Tradosondas."
   },
   {
     "slug": "volta-redonda",
@@ -187,7 +187,7 @@ export const cidades: Cidade[] = [
     "region": "sul do Rio de Janeiro",
     "soil": "áreas industriais e de várzea do Rio Paraíba, com demanda de investigação ambiental",
     "uses": "indústrias, galpões, obras comerciais e de infraestrutura",
-    "title": "Procurando Sondagem de Solo em Volta Redonda? 5 Motivos para Contratar a Empresa Tradosondas",
-    "description": "Especialistas em Sondagem SPT, Rotativa e a Trado em Volta Redonda. Expertise na sul do Rio de Janeiro, com investigação geotécnica para indústrias, galpões, obras comerciais e de infraestrutura. Laudos NBR 6484."
+    "title": "Sondagem de Solo em Volta Redonda | Tradosondas",
+    "description": "Sondagem de solo SPT, rotativa e a trado em Volta Redonda e região, com laudo conforme a ABNT NBR 6484. Solicite orçamento com a Tradosondas."
   }
 ];
