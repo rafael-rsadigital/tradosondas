@@ -15,7 +15,7 @@ const servicos = [
   ["Ensaio de solo", "Ensaios e caracterização do solo para subsidiar projeto de fundação, contenção, pavimentação e terraplenagem.", "ensaio de solo", "/servicos/ensaio-de-solo/"],
   ["Relatório de sondagem", "Laudo técnico com perfil geológico, índices de resistência e nível de água, pronto para o cálculo estrutural e para aprovação.", "relatório de sondagem", "/servicos/relatorio-de-sondagem/"]
 ];
-const schema = {"@context":"https://schema.org","@type":"LocalBusiness","@id":"https://www.tradosondas.com.br/#empresa","name":"Tradosondas Sondagens","description":"Sondagem de solo SPT, rotativa, mista e a trado, poço de monitoramento, piezômetro e ensaios de solo.","url":"https://www.tradosondas.com.br/","taxID":"69.641.327/0001-49","email":"contato@tradosondas.com.br","logo":"https://www.tradosondas.com.br/logotipo-tradosondas.png","sameAs":["https://www.instagram.com/tradosondassondagem/"],"address":{"@type":"PostalAddress","streetAddress":"Rua Culiacan, 215, Jardim das Paineiras II","addressLocality":"São José dos Campos","addressRegion":"SP","postalCode":"12226-114","addressCountry":"BR"},"telephone":"+55 12 99710-7670","areaServed":["Vale do Paraíba","Litoral Norte de São Paulo","Grande São Paulo","Sul de Minas Gerais","Rio de Janeiro"],"priceRange":"R$ 1.500 - R$ 15.000"};
+const schema = {"@context":"https://schema.org","@type":"LocalBusiness","@id":"https://www.tradosondas.com.br/#empresa","name":"Tradosondas Sondagens","description":"Sondagem de solo SPT, rotativa, mista e a trado, poço de monitoramento, piezômetro e ensaios de solo.","url":"https://www.tradosondas.com.br/","taxID":"69.641.327/0001-49","email":"contato@tradosondas.com.br","logo":"https://www.tradosondas.com.br/logotipo-tradosondas.png","sameAs":["https://www.instagram.com/tradosondassondagem/","https://www.facebook.com/profile.php?id=61576679035185"],"address":{"@type":"PostalAddress","streetAddress":"Rua Culiacan, 215, Jardim das Paineiras II","addressLocality":"São José dos Campos","addressRegion":"SP","postalCode":"12226-114","addressCountry":"BR"},"telephone":"+55 12 99710-7670","areaServed":["Vale do Paraíba","Litoral Norte de São Paulo","Grande São Paulo","Sul de Minas Gerais","Rio de Janeiro"],"priceRange":"R$ 1.500 - R$ 15.000"};
 ---
 <Layout title="Sondagem de Solo SPT, Rotativa e a Trado | Tradosondas Geotecnia" description="Sondagem de solo SPT, rotativa, mista e a trado, poço de monitoramento e piezômetro no Vale do Paraíba, Litoral Norte, Grande São Paulo, sul de Minas, Rio de Janeiro e todo o Sudeste. Laudos conforme a ABNT NBR 6484." canonical="https://www.tradosondas.com.br/">
 <script type="application/ld+json" slot="head" set:html={JSON.stringify(schema)} />
@@ -34,7 +34,7 @@ const schema = {"@context":"https://schema.org","@type":"LocalBusiness","@id":"h
 <p class="sub">Cada terreno e cada projeto pedem um método. A Tradosondas executa a investigação completa e entrega o relatório que o projetista de fundações precisa.</p>
 <div class="grid">
 {servicos.map(([nome, texto, busca, link]) => (
-<article class="card card-com-faixas"><h3><a href={link}>{nome}</a></h3><p>{texto}</p><div class="card-faixas"><a class="faixa-amarela" href={link}>Conhecer Serviço</a><a class="faixa-verde" href={`https://wa.me/5512997107670?text=${encodeURIComponent("Olá! Preciso de orçamento para " + busca + ".")}`}>Solicitar orçamento</a></div></article>
+<article class="card card-com-faixas"><h3><a href={link}>{nome}</a></h3><p>{texto}</p><div class="card-faixas"><a class="faixa-amarela" href={link}>Conhecer Serviço ↗</a><a class="faixa-verde" href={`https://wa.me/5512997107670?text=${encodeURIComponent("Olá! Preciso de orçamento para " + busca + ".")}`}>Solicitar orçamento ↗</a></div></article>
 ))}
 </div>
 </section>
@@ -59,7 +59,7 @@ const schema = {"@context":"https://schema.org","@type":"LocalBusiness","@id":"h
 <h2 class="dep-titulo">Depoimentos de quem confiou na Tradosondas</h2>
 <div class="dep-selo"><p class="dep-excelente">EXCELENTE</p><p class="dep-estrelas-grandes" aria-label="5 estrelas">★★★★★</p><p class="dep-base">Com base em 67 avaliações</p><p class="dep-google" aria-label="Google"><span style="color:#4285F4">G</span><span style="color:#EA4335">o</span><span style="color:#FBBC05">o</span><span style="color:#4285F4">g</span><span style="color:#34A853">l</span><span style="color:#EA4335">e</span></p></div>
 <div class="carrossel-wrap"><button class="car-btn" data-dir="-1" aria-label="Anterior">‹</button><div class="carrossel">
-{depoimentos.slice(0,9).map((d, i) => (
+{depoimentos.map((d, i) => (
 <article class="card depoimento dep-google-card">
 <div class="dep-topo"><span class="dep-avatar" style={`background:${["#7B1FA2","#00897B","#5E35B1","#C2185B","#1976D2","#E64A19","#388E3C","#F57C00","#455A64"][i % 9]}`}>{d.nome.charAt(0)}</span><span class="dep-quem"><strong>{d.nome}</strong><small>{new Date(d.data + "T12:00:00").toLocaleDateString("pt-BR", { month: "short", year: "numeric" })}</small></span><span class="dep-g" aria-label="Google"><span style="color:#4285F4">G</span></span></div>
 <p class="estrelas">★★★★★ <span class="dep-verificado" title="Avaliação no Google">✓</span></p><p class="dep-texto">{d.texto}</p>

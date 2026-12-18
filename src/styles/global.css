@@ -362,3 +362,7 @@ a.btn.amarelo{color:#12202e!important}
 .dep-google-card .estrelas{color:#FBBC04;font-size:20px;letter-spacing:2px;margin:10px 0 8px}
 .dep-verificado{display:inline-flex;align-items:center;justify-content:center;width:18px;height:18px;border-radius:50%;background:#1a73e8;color:#fff;font-size:11px;letter-spacing:0;vertical-align:2px}
 .dep-texto{color:#202124;font-size:16px;line-height:1.55;white-space:pre-line}
+.contato-item{display:flex;align-items:center;gap:9px}
+.icone-contato{width:18px;height:18px;flex:0 0 18px;color:#f5a25d}
+.rodape-col{text-align:left}
+@media(max-width:900px){.rodape-col{text-align:left;align-items:flex-start}.rodape-col a,.rodape-col span{justify-content:flex-start}}
