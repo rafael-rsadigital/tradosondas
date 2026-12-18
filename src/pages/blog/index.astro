@@ -9,8 +9,8 @@ const posts = (await getCollection("blog")).sort((a, b) => b.data.pubDate.valueO
 <main class="wrap">
 <section>
 <p class="kicker">Blog</p>
-<h1 style="font-size:38px">Blog de sondagem de solo e geotecnia</h1>
-<p class="sub">Quanto custa a sondagem SPT, quantos furos a obra exige, diferença entre SPT, rotativa e trado, poço de monitoramento e piezômetro: guias diretos de quem executa sondagem de solo no Vale do Paraíba e em todo o Sudeste.</p>
+<h1 style="font-size:38px">Sondagem de solo e geotecnia: informação para cada etapa da obra</h1>
+<p class="sub">Entenda os métodos de investigação do solo, as aplicações da sondagem SPT, os critérios para definição da quantidade de furos e outros aspectos importantes para o planejamento e a segurança das obras.</p>
 <div class="grid">
 {posts.map((post) => (
 <article class="card card-com-faixas">
@@ -22,6 +22,7 @@ const posts = (await getCollection("blog")).sort((a, b) => b.data.pubDate.valueO
 </article>
 ))}
 </div>
+<p style="margin-top:28px"><a href="/novidades/" style="color:#f26a1b;font-weight:800">Atualizações mais recentes da empresa ›</a></p>
 </section>
 </main>
 </Layout>
