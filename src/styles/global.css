@@ -366,3 +366,11 @@ a.btn.amarelo{color:#12202e!important}
 .icone-contato{width:18px;height:18px;flex:0 0 18px;color:#f5a25d}
 .rodape-col{text-align:left}
 @media(max-width:900px){.rodape-col{text-align:left;align-items:flex-start}.rodape-col a,.rodape-col span{justify-content:flex-start}}
+@media(max-width:900px){
+.rodape-col:nth-child(2){justify-items:start;text-align:left}
+.rodape-col:nth-child(3){justify-items:start;text-align:left}
+.rodape-col:nth-child(3) h3{text-align:left}
+.rodape-col:nth-child(4){display:grid;grid-template-columns:1fr 1fr;justify-items:start;text-align:left;column-gap:18px}
+.rodape-col:nth-child(4) h3{grid-column:1/-1;text-align:left}
+.rodape-base,.credito-rsa{text-align:left}
+}
