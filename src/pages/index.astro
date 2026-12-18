@@ -55,8 +55,9 @@ const schema = {"@context":"https://schema.org","@type":"LocalBusiness","@id":"h
 {cidades.map((c) => <a href={`/sondagens/sondagem-de-solo-em-${c.slug}`}>{c.name}</a>)}
 </div>
 </section>
-<section id="depoimentos" class="bloco escura">
-<p class="kicker">Depoimentos</p><h2>Clientes que avaliaram no Google</h2>
+<section id="depoimentos" class="bloco dep-secao">
+<h2 class="dep-titulo">Depoimentos de quem confiou na Tradosondas</h2>
+<div class="dep-selo"><p class="dep-excelente">EXCELENTE</p><p class="dep-estrelas-grandes" aria-label="5 estrelas">★★★★★</p><p class="dep-base">Avaliações de clientes no Google</p><p class="dep-google" aria-label="Google"><span style="color:#4285F4">G</span><span style="color:#EA4335">o</span><span style="color:#FBBC05">o</span><span style="color:#4285F4">g</span><span style="color:#34A853">l</span><span style="color:#EA4335">e</span></p></div>
 <div class="carrossel-wrap"><button class="car-btn" data-dir="-1" aria-label="Anterior">‹</button><div class="carrossel">
 {depoimentos.slice(0,9).map((d) => (
 <article class="card depoimento">

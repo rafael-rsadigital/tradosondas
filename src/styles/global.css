@@ -341,3 +341,14 @@ a.btn.amarelo{color:#12202e!important}
 }
 .hero-botoes .btn{background:rgba(232,110,26,.28) !important;border:1px solid rgba(255,170,110,.7) !important;color:#fff !important}
 .hero-botoes .btn:last-child{background:rgba(245,197,66,.26) !important;border-color:rgba(255,226,140,.75) !important;color:#fff !important}
+.dep-secao{background:#fff}
+.dep-titulo{text-align:center;font-size:34px;line-height:1.2;max-width:640px;margin:0 auto}
+.dep-selo{text-align:center;margin:26px 0 8px}
+.dep-excelente{font-size:30px;font-weight:900;letter-spacing:.04em;color:#12202e;margin:0}
+.dep-estrelas-grandes{font-size:44px;line-height:1.1;color:#FBBC04;margin:6px 0;letter-spacing:4px}
+.dep-base{font-size:17px;color:#33465c;margin:4px 0}
+.dep-google{font-size:34px;font-weight:700;margin:8px 0 0;letter-spacing:-1px}
+.dep-secao .depoimento{background:#f4f6f8;border:0;border-radius:22px;padding:26px;box-shadow:none}
+.dep-secao .dep-avatar{width:52px;height:52px;font-size:22px}
+.dep-secao .estrelas{color:#FBBC04;font-size:20px;letter-spacing:3px}
+@media(max-width:900px){.dep-titulo{font-size:27px}.dep-excelente{font-size:25px}.dep-estrelas-grandes{font-size:36px}}

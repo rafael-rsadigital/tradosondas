@@ -4,10 +4,10 @@ import { depoimentos } from "../data/depoimentos";
 ---
 <Layout title="Depoimentos de Clientes | Sondagem de Solo | Tradosondas" description="Avaliações reais de clientes da Tradosondas no Google sobre sondagem de solo SPT, poço de monitoramento e geotecnia no Vale do Paraíba e em todo o Sudeste.">
 <main class="wrap">
-<section>
-<p class="kicker">Depoimentos</p>
-<h1 style="font-size:38px">Quem contratou a sondagem de solo da Tradosondas</h1>
-<p class="sub">Avaliações reais publicadas por clientes no perfil da Tradosondas no Google, com nome e texto originais.</p>
+<section class="dep-secao">
+<h1 class="dep-titulo">Depoimentos de quem confiou na Tradosondas</h1>
+<div class="dep-selo"><p class="dep-excelente">EXCELENTE</p><p class="dep-estrelas-grandes" aria-label="5 estrelas">★★★★★</p><p class="dep-base">Avaliações de clientes no Google</p><p class="dep-google" aria-label="Google"><span style="color:#4285F4">G</span><span style="color:#EA4335">o</span><span style="color:#FBBC05">o</span><span style="color:#4285F4">g</span><span style="color:#34A853">l</span><span style="color:#EA4335">e</span></p></div>
+<p class="sub" style="text-align:center">Avaliações reais publicadas por clientes no perfil da Tradosondas no Google, com nome e texto originais.</p>
 <div class="carrossel-wrap"><button class="car-btn" data-dir="-1" aria-label="Anterior">‹</button><div class="carrossel">
 {depoimentos.map((d) => (
 <article class="card depoimento">
