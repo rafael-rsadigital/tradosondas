@@ -1,4 +1,4 @@
-export interface Cidade { slug: string; name: string; region: string; soil: string; uses: string; title: string; description: string; }
+export interface Cidade { slug: string; name: string; region: string; soil: string; uses: string; title: string; description: string; bairros: string; polos: string; desafio: string; faqPergunta: string; faqResposta: string; }
 
 export const cidades: Cidade[] = [
   {
@@ -8,7 +8,12 @@ export const cidades: Cidade[] = [
     "soil": "solos de várzea e terraços do Rio Paraíba, com variação de resistência entre camadas",
     "uses": "loteamentos, condomínios e obras residenciais e industriais",
     "title": "Sondagem de Solo em Caçapava | Tradosondas",
-    "description": "Sondagem de solo SPT, rotativa e a trado em Caçapava e região, com laudo conforme a ABNT NBR 6484. Solicite orçamento com a Tradosondas."
+    "description": "Sondagem de solo SPT, rotativa e a trado em Caçapava e região, com laudo conforme a ABNT NBR 6484. Solicite orçamento com a Tradosondas.",
+    "bairros": "Centro, Vila Santos, Jardim Rafael, Piedade e Nova Caçapava",
+    "polos": "indústrias e galpões no eixo da Via Dutra, loteamentos e condomínios residenciais",
+    "desafio": "a proximidade do Rio Paraíba cria faixas de várzea com argilas moles e lençol freático raso, enquanto os terraços mais altos têm solos mais resistentes; dois lotes vizinhos podem exigir fundações bem diferentes",
+    "faqPergunta": "Meu lote em Caçapava fica perto do Rio Paraíba. A sondagem é ainda mais importante?",
+    "faqResposta": "Sim. Em áreas de várzea é comum encontrar camada mole superficial e água perto da superfície. A sondagem SPT mostra a espessura dessa camada e a profundidade em que o solo ganha resistência, o que define se a fundação pode ser rasa ou precisa ser profunda."
   },
   {
     "slug": "caraguatatuba",
@@ -17,7 +22,12 @@ export const cidades: Cidade[] = [
     "soil": "terrenos próximos ao mar, com lençol freático raso e solos arenosos de planície costeira",
     "uses": "condomínios, casas de veraneio, comércios e empreendimentos turísticos",
     "title": "Sondagem de Solo em Caraguatatuba | Tradosondas",
-    "description": "Sondagem de solo SPT, rotativa e a trado em Caraguatatuba e região, com laudo conforme a ABNT NBR 6484. Solicite orçamento com a Tradosondas."
+    "description": "Sondagem de solo SPT, rotativa e a trado em Caraguatatuba e região, com laudo conforme a ABNT NBR 6484. Solicite orçamento com a Tradosondas.",
+    "bairros": "Centro, Indaiá, Martim de Sá, Massaguaçu e Porto Novo",
+    "polos": "condomínios, casas de veraneio, hotéis e comércios voltados ao turismo do Litoral Norte",
+    "desafio": "a planície costeira tem solos arenosos e lençol freático raso, e a maresia exige cuidado extra com a durabilidade das fundações e das armaduras",
+    "faqPergunta": "Terreno perto da praia em Caraguatatuba precisa de sondagem mesmo para casa térrea?",
+    "faqResposta": "Precisa. Na planície costeira o lençol freático costuma estar próximo da superfície e a areia pode ter resistência variável. A sondagem indica a profundidade segura de apoio e se há necessidade de rebaixamento de água durante a obra."
   },
   {
     "slug": "cruzeiro",
@@ -26,7 +36,12 @@ export const cidades: Cidade[] = [
     "soil": "áreas de várzea do Rio Paraíba e terrenos em expansão urbana e industrial",
     "uses": "galpões, loteamentos, obras residenciais e comerciais",
     "title": "Sondagem de Solo em Cruzeiro | Tradosondas",
-    "description": "Sondagem de solo SPT, rotativa e a trado em Cruzeiro e região, com laudo conforme a ABNT NBR 6484. Solicite orçamento com a Tradosondas."
+    "description": "Sondagem de solo SPT, rotativa e a trado em Cruzeiro e região, com laudo conforme a ABNT NBR 6484. Solicite orçamento com a Tradosondas.",
+    "bairros": "Centro, Vila Loyelo, Itagaçaba, Lagoa Dourada e Vila Romana",
+    "polos": "indústrias, galpões e loteamentos no eixo da Via Dutra, no extremo leste do Vale do Paraíba",
+    "desafio": "as áreas planas próximas ao Rio Paraíba têm solos de várzea compressíveis, e a expansão urbana avança sobre terrenos que antes eram rurais, sem histórico de investigação",
+    "faqPergunta": "Vou construir um galpão em Cruzeiro perto da Dutra. Quantos furos de sondagem são indicados?",
+    "faqResposta": "Depende da área construída e da carga da estrutura. Para galpões, a boa prática pede furos distribuídos pela projeção da obra, com profundidade suficiente para atravessar as camadas moles de várzea. Envie as medidas do terreno para dimensionarmos."
   },
   {
     "slug": "guaratingueta",
@@ -35,7 +50,12 @@ export const cidades: Cidade[] = [
     "soil": "solos de várzea e terraços do Rio Paraíba",
     "uses": "obras residenciais, comerciais, industriais e de infraestrutura",
     "title": "Sondagem de Solo em Guaratinguetá | Tradosondas",
-    "description": "Sondagem de solo SPT, rotativa e a trado em Guaratinguetá e região, com laudo conforme a ABNT NBR 6484. Solicite orçamento com a Tradosondas."
+    "description": "Sondagem de solo SPT, rotativa e a trado em Guaratinguetá e região, com laudo conforme a ABNT NBR 6484. Solicite orçamento com a Tradosondas.",
+    "bairros": "Centro, Pedregulho, Campo do Galvão, Vila Paraíba e Beira Rio",
+    "polos": "comércio regional, serviços, a Escola de Especialistas de Aeronáutica e o fluxo do turismo religioso de Aparecida",
+    "desafio": "o Rio Paraíba corta a cidade e deixa faixas de várzea com solos moles, enquanto os bairros mais altos assentam sobre terraços mais firmes",
+    "faqPergunta": "A sondagem em Guaratinguetá muda conforme o bairro?",
+    "faqResposta": "Muda. Bairros próximos ao Rio Paraíba tendem a ter lençol freático raso e camadas compressíveis, já as áreas de terraço costumam apresentar resistência maior em menor profundidade. Por isso a investigação é feita no lote, e não estimada pelo bairro vizinho."
   },
   {
     "slug": "guarulhos",
@@ -44,7 +64,12 @@ export const cidades: Cidade[] = [
     "soil": "terrenos urbanos, áreas industriais e logísticas com acesso restrito",
     "uses": "galpões logísticos, indústrias, edifícios e comércios",
     "title": "Sondagem de Solo em Guarulhos | Tradosondas",
-    "description": "Sondagem de solo SPT, rotativa e a trado em Guarulhos e região, com laudo conforme a ABNT NBR 6484. Solicite orçamento com a Tradosondas."
+    "description": "Sondagem de solo SPT, rotativa e a trado em Guarulhos e região, com laudo conforme a ABNT NBR 6484. Solicite orçamento com a Tradosondas.",
+    "bairros": "Centro, Vila Galvão, Cumbica, Bonsucesso e Pimentas",
+    "polos": "o Aeroporto Internacional, centros logísticos e indústrias nos eixos da Via Dutra e da Rodovia Ayrton Senna",
+    "desafio": "terrenos urbanos e industriais frequentemente têm aterros antigos, entulho enterrado e acesso restrito para o equipamento, o que pede planejamento da mobilização",
+    "faqPergunta": "Vocês fazem sondagem para galpão logístico em Cumbica ou Bonsucesso?",
+    "faqResposta": "Fazemos. Galpões logísticos exigem furos distribuídos pela área do piso e das fundações dos pilares, porque a carga é concentrada e o piso não pode recalcar de forma desigual. Atendemos toda a região do aeroporto e dos eixos rodoviários de Guarulhos."
   },
   {
     "slug": "ilhabela",
@@ -53,7 +78,12 @@ export const cidades: Cidade[] = [
     "soil": "terrenos em encosta, solos residuais e proximidade com o lençol freático",
     "uses": "residências de alto padrão, pousadas, comércios e obras em encosta",
     "title": "Sondagem de Solo em Ilhabela | Tradosondas",
-    "description": "Sondagem de solo SPT, rotativa e a trado em Ilhabela e região, com laudo conforme a ABNT NBR 6484. Solicite orçamento com a Tradosondas."
+    "description": "Sondagem de solo SPT, rotativa e a trado em Ilhabela e região, com laudo conforme a ABNT NBR 6484. Solicite orçamento com a Tradosondas.",
+    "bairros": "Vila, Perequê, Barra Velha, Itaquanduba e Curral",
+    "polos": "residências de alto padrão, pousadas e comércios, com forte restrição ambiental e de ocupação",
+    "desafio": "muitos terrenos ficam em encosta da Serra do Mar, com solo residual raso sobre rocha, e a logística depende da balsa, o que exige programar equipe e equipamento",
+    "faqPergunta": "Terreno em encosta em Ilhabela pode precisar de sondagem rotativa?",
+    "faqResposta": "Pode. Em encostas é comum o solo ser raso e a rocha aparecer em pouca profundidade. A sondagem mista ou rotativa confirma a qualidade da rocha e ajuda a projetar fundações e contenções com segurança."
   },
   {
     "slug": "itajuba",
@@ -62,7 +92,12 @@ export const cidades: Cidade[] = [
     "soil": "solos residuais e áreas de várzea do Rio Sapucaí",
     "uses": "obras residenciais, comerciais, industriais e institucionais",
     "title": "Sondagem de Solo em Itajubá | Tradosondas",
-    "description": "Sondagem de solo SPT, rotativa e a trado em Itajubá e região, com laudo conforme a ABNT NBR 6484. Solicite orçamento com a Tradosondas."
+    "description": "Sondagem de solo SPT, rotativa e a trado em Itajubá e região, com laudo conforme a ABNT NBR 6484. Solicite orçamento com a Tradosondas.",
+    "bairros": "Centro, Avenida, Medicina, BPS e Pinheirinho",
+    "polos": "a Universidade Federal de Itajubá, indústrias e serviços que atendem o sul de Minas",
+    "desafio": "o Rio Sapucaí forma áreas de várzea com solos compressíveis, enquanto os bairros em encosta têm solos residuais de comportamento bem diferente",
+    "faqPergunta": "Em Itajubá, a sondagem é diferente na várzea do Sapucaí e nos bairros altos?",
+    "faqResposta": "É. Na várzea predominam sedimentos moles e lençol freático raso; nas encostas, solos residuais que podem variar muito em poucos metros. A sondagem no local mostra qual situação é a do seu terreno."
   },
   {
     "slug": "jacarei",
@@ -71,7 +106,12 @@ export const cidades: Cidade[] = [
     "soil": "áreas de várzea, loteamentos e terrenos industriais em expansão",
     "uses": "loteamentos, galpões, comércios e obras residenciais",
     "title": "Sondagem de Solo em Jacareí | Tradosondas",
-    "description": "Sondagem de solo SPT, rotativa e a trado em Jacareí e região, com laudo conforme a ABNT NBR 6484. Solicite orçamento com a Tradosondas."
+    "description": "Sondagem de solo SPT, rotativa e a trado em Jacareí e região, com laudo conforme a ABNT NBR 6484. Solicite orçamento com a Tradosondas.",
+    "bairros": "Centro, Jardim Santa Maria, Villa Branca, Cidade Salvador e Parque dos Príncipes",
+    "polos": "loteamentos e condomínios em expansão, indústrias e galpões no eixo da Via Dutra",
+    "desafio": "a cidade cresceu sobre áreas de várzea do Rio Paraíba e antigos terrenos rurais, com camadas moles e variação de resistência entre loteamentos vizinhos",
+    "faqPergunta": "Comprei um lote em loteamento novo em Jacareí. Preciso sondar antes de projetar?",
+    "faqResposta": "Precisa. Loteamentos novos costumam estar sobre áreas de várzea ou de terraplenagem recente. Sondar antes do projeto evita fundação subdimensionada e o custo de corrigir recalques depois da obra pronta."
   },
   {
     "slug": "lorena",
@@ -80,7 +120,12 @@ export const cidades: Cidade[] = [
     "soil": "áreas planas de várzea e terrenos em crescimento urbano",
     "uses": "loteamentos, galpões, comércios e obras residenciais",
     "title": "Sondagem de Solo em Lorena | Tradosondas",
-    "description": "Sondagem de solo SPT, rotativa e a trado em Lorena e região, com laudo conforme a ABNT NBR 6484. Solicite orçamento com a Tradosondas."
+    "description": "Sondagem de solo SPT, rotativa e a trado em Lorena e região, com laudo conforme a ABNT NBR 6484. Solicite orçamento com a Tradosondas.",
+    "bairros": "Centro, Vila Hepacaré, Santo Antônio, Industrial e Vila Nunes",
+    "polos": "a Escola de Engenharia de Lorena da USP, indústrias e o comércio que atende o trecho final do Vale do Paraíba",
+    "desafio": "o relevo plano de várzea esconde solos compressíveis e lençol freático raso, combinação que afeta fundações rasas e pisos de galpões",
+    "faqPergunta": "Solo plano em Lorena significa fundação simples?",
+    "faqResposta": "Não necessariamente. Terreno plano de várzea pode ter argila mole em profundidade e água perto da superfície. A sondagem SPT revela a resistência metro a metro e orienta o tipo de fundação adequado."
   },
   {
     "slug": "osasco",
@@ -89,7 +134,12 @@ export const cidades: Cidade[] = [
     "soil": "terrenos urbanos adensados, aterros antigos e acesso restrito",
     "uses": "edifícios, galpões logísticos, comércios e obras industriais",
     "title": "Sondagem de Solo em Osasco | Tradosondas",
-    "description": "Sondagem de solo SPT, rotativa e a trado em Osasco e região, com laudo conforme a ABNT NBR 6484. Solicite orçamento com a Tradosondas."
+    "description": "Sondagem de solo SPT, rotativa e a trado em Osasco e região, com laudo conforme a ABNT NBR 6484. Solicite orçamento com a Tradosondas.",
+    "bairros": "Centro, Vila Yara, Presidente Altino, Jaguaribe e Quitaúna",
+    "polos": "edifícios residenciais e comerciais, galpões logísticos no eixo da Rodovia Castello Branco e indústrias",
+    "desafio": "a ocupação antiga deixou aterros, fundações enterradas e solos alterados, além de lotes estreitos entre construções vizinhas",
+    "faqPergunta": "Dá para sondar um lote estreito entre prédios em Osasco?",
+    "faqResposta": "Dá. Trabalhamos com equipamentos que acessam terrenos restritos e planejamos a posição dos furos para não interferir nas construções vizinhas. Envie fotos e medidas do lote para avaliarmos o acesso."
   },
   {
     "slug": "pindamonhangaba",
@@ -98,7 +148,12 @@ export const cidades: Cidade[] = [
     "soil": "solos de várzea e áreas industriais ao longo da Via Dutra",
     "uses": "indústrias, galpões, loteamentos e obras residenciais",
     "title": "Sondagem de Solo em Pindamonhangaba | Tradosondas",
-    "description": "Sondagem de solo SPT, rotativa e a trado em Pindamonhangaba e região, com laudo conforme a ABNT NBR 6484. Solicite orçamento com a Tradosondas."
+    "description": "Sondagem de solo SPT, rotativa e a trado em Pindamonhangaba e região, com laudo conforme a ABNT NBR 6484. Solicite orçamento com a Tradosondas.",
+    "bairros": "Centro, Moreira César, Araretama, Cidade Nova e Feital",
+    "polos": "indústrias metalúrgicas e galpões ao longo da Via Dutra, além de loteamentos residenciais",
+    "desafio": "as áreas industriais e de várzea do Rio Paraíba combinam solos compressíveis com demanda de pisos e fundações para cargas pesadas",
+    "faqPergunta": "Vocês atendem indústrias e galpões em Moreira César?",
+    "faqResposta": "Atendemos. Em Pindamonhangaba executamos sondagem para ampliações industriais, novos galpões e loteamentos, com furos posicionados conforme a projeção da estrutura e relatório para o projeto de fundações."
   },
   {
     "slug": "pouso-alegre",
@@ -107,7 +162,12 @@ export const cidades: Cidade[] = [
     "soil": "solos de várzea e áreas industriais em expansão",
     "uses": "indústrias, centros de distribuição, loteamentos e obras comerciais",
     "title": "Sondagem de Solo em Pouso Alegre | Tradosondas",
-    "description": "Sondagem de solo SPT, rotativa e a trado em Pouso Alegre e região, com laudo conforme a ABNT NBR 6484. Solicite orçamento com a Tradosondas."
+    "description": "Sondagem de solo SPT, rotativa e a trado em Pouso Alegre e região, com laudo conforme a ABNT NBR 6484. Solicite orçamento com a Tradosondas.",
+    "bairros": "Centro, Fátima, São Cristóvão, Medicina e Distrito Industrial",
+    "polos": "indústrias, centros de distribuição e serviços no entroncamento da Rodovia Fernão Dias",
+    "desafio": "as várzeas dos rios Sapucaí-Mirim e Mandu têm solos moles, e os distritos industriais ocupam áreas que exigem controle de recalque de pisos logísticos",
+    "faqPergunta": "Centro de distribuição em Pouso Alegre precisa de sondagem especial?",
+    "faqResposta": "Precisa de furos bem distribuídos, porque o piso logístico recebe cargas pesadas e não admite recalque diferencial. A sondagem define a resistência das camadas e a necessidade de tratamento do solo ou fundação profunda."
   },
   {
     "slug": "resende",
@@ -116,7 +176,12 @@ export const cidades: Cidade[] = [
     "soil": "áreas industriais, várzeas e terrenos próximos a rodovias e plantas fabris",
     "uses": "indústrias, galpões, loteamentos e obras de infraestrutura",
     "title": "Sondagem de Solo em Resende | Tradosondas",
-    "description": "Sondagem de solo SPT, rotativa e a trado em Resende e região, com laudo conforme a ABNT NBR 6484. Solicite orçamento com a Tradosondas."
+    "description": "Sondagem de solo SPT, rotativa e a trado em Resende e região, com laudo conforme a ABNT NBR 6484. Solicite orçamento com a Tradosondas.",
+    "bairros": "Centro, Campos Elíseos, Manejo, Itapuca e Polo Industrial",
+    "polos": "o polo automotivo e industrial no eixo da Via Dutra, com plantas fabris e fornecedores",
+    "desafio": "as áreas industriais próximas ao Rio Paraíba têm várzeas com solos compressíveis e obras de grande porte que exigem investigação em profundidade",
+    "faqPergunta": "Vocês fazem sondagem para ampliação de planta industrial em Resende?",
+    "faqResposta": "Fazemos, inclusive em áreas fabris em operação, com planejamento de acesso e segurança. A investigação orienta fundações de novos galpões, bases de equipamentos e ampliações."
   },
   {
     "slug": "santo-andre",
@@ -125,7 +190,12 @@ export const cidades: Cidade[] = [
     "soil": "terrenos industriais antigos, aterros e áreas com exigência de monitoramento ambiental",
     "uses": "indústrias, galpões, edifícios e áreas em remediação ambiental",
     "title": "Sondagem de Solo em Santo André | Tradosondas",
-    "description": "Sondagem de solo SPT, rotativa e a trado em Santo André e região, com laudo conforme a ABNT NBR 6484. Solicite orçamento com a Tradosondas."
+    "description": "Sondagem de solo SPT, rotativa e a trado em Santo André e região, com laudo conforme a ABNT NBR 6484. Solicite orçamento com a Tradosondas.",
+    "bairros": "Centro, Vila Assunção, Parque das Nações, Capuava e Jardim",
+    "polos": "o polo petroquímico de Capuava, indústrias, galpões e edifícios do ABC Paulista",
+    "desafio": "áreas industriais antigas podem ter solo e água subterrânea impactados, o que soma à sondagem a necessidade de poços de monitoramento ambiental",
+    "faqPergunta": "Quando um terreno em Santo André precisa de poço de monitoramento?",
+    "faqResposta": "Quando há histórico industrial ou exigência do órgão ambiental para acompanhar a qualidade da água subterrânea. Instalamos poços de monitoramento e piezômetros conforme o plano de investigação da área."
   },
   {
     "slug": "sao-bernardo-do-campo",
@@ -134,7 +204,12 @@ export const cidades: Cidade[] = [
     "soil": "áreas industriais consolidadas e terrenos com acesso urbano restrito",
     "uses": "indústrias, centros logísticos, edifícios e comércios",
     "title": "Sondagem de Solo em São Bernardo do Campo | Tradosondas",
-    "description": "Sondagem de solo SPT, rotativa e a trado em São Bernardo do Campo e região, com laudo conforme a ABNT NBR 6484. Solicite orçamento com a Tradosondas."
+    "description": "Sondagem de solo SPT, rotativa e a trado em São Bernardo do Campo e região, com laudo conforme a ABNT NBR 6484. Solicite orçamento com a Tradosondas.",
+    "bairros": "Centro, Rudge Ramos, Paulicéia, Demarchi e Alvarenga",
+    "polos": "montadoras e autopeças no eixo da Rodovia Anchieta, centros logísticos e edifícios",
+    "desafio": "terrenos industriais consolidados têm aterros antigos, interferências enterradas e acesso urbano restrito para mobilização",
+    "faqPergunta": "Vocês sondam áreas industriais no eixo da Anchieta?",
+    "faqResposta": "Sondamos. Atendemos galpões, ampliações e novos empreendimentos em São Bernardo do Campo, planejando a mobilização para áreas com acesso controlado e operação em andamento."
   },
   {
     "slug": "sao-jose-dos-campos",
@@ -143,7 +218,12 @@ export const cidades: Cidade[] = [
     "soil": "grande variabilidade de solos, da várzea do Paraíba aos bairros em expansão",
     "uses": "edifícios, condomínios, indústrias, galpões e obras comerciais",
     "title": "Sondagem de Solo em São José dos Campos | Tradosondas",
-    "description": "Sondagem de solo SPT, rotativa e a trado em São José dos Campos e região, com laudo conforme a ABNT NBR 6484. Solicite orçamento com a Tradosondas."
+    "description": "Sondagem de solo SPT, rotativa e a trado em São José dos Campos e região, com laudo conforme a ABNT NBR 6484. Solicite orçamento com a Tradosondas.",
+    "bairros": "Centro, Jardim Aquarius, Urbanova, Bosque dos Eucaliptos e Eugênio de Melo",
+    "polos": "o polo aeroespacial e tecnológico, condomínios de alto padrão, edifícios e indústrias",
+    "desafio": "a cidade mistura várzea do Rio Paraíba, colinas com solos residuais e bairros em expansão sobre antigos terrenos rurais, com comportamento geotécnico muito variado",
+    "faqPergunta": "No Urbanova ou no Aquarius, a sondagem costuma encontrar o quê?",
+    "faqResposta": "Varia por lote: há áreas de terraço com boa resistência e faixas próximas a córregos com solos moles e água rasa. Como a base da Tradosondas fica em São José dos Campos, a mobilização para esses bairros é rápida."
   },
   {
     "slug": "sao-paulo",
@@ -152,7 +232,12 @@ export const cidades: Cidade[] = [
     "soil": "grande variabilidade de solos, aterros, áreas de várzea e terrenos com acesso restrito",
     "uses": "edifícios, galpões, obras comerciais, industriais e de infraestrutura",
     "title": "Sondagem de Solo em São Paulo | Tradosondas",
-    "description": "Sondagem de solo SPT, rotativa e a trado em São Paulo e região, com laudo conforme a ABNT NBR 6484. Solicite orçamento com a Tradosondas."
+    "description": "Sondagem de solo SPT, rotativa e a trado em São Paulo e região, com laudo conforme a ABNT NBR 6484. Solicite orçamento com a Tradosondas.",
+    "bairros": "Zona Leste, Zona Sul, Zona Oeste, Zona Norte e região da Marginal Tietê",
+    "polos": "edifícios, galpões, obras comerciais, industriais e de infraestrutura em toda a capital",
+    "desafio": "a capital concentra aterros antigos, várzeas do Tietê e do Pinheiros, solos residuais e lotes com acesso muito restrito entre vizinhos",
+    "faqPergunta": "Vocês atendem obras na capital paulista?",
+    "faqResposta": "Atendemos. Mobilizamos equipe e equipamentos para São Paulo para sondagem SPT, rotativa, mista e a trado, além de poços de monitoramento em áreas com exigência ambiental."
   },
   {
     "slug": "sao-sebastiao",
@@ -161,7 +246,12 @@ export const cidades: Cidade[] = [
     "soil": "planície costeira, lençol freático raso e terrenos próximos a áreas portuárias e de encosta",
     "uses": "residências, comércios, instalações portuárias e obras turísticas",
     "title": "Sondagem de Solo em São Sebastião | Tradosondas",
-    "description": "Sondagem de solo SPT, rotativa e a trado em São Sebastião e região, com laudo conforme a ABNT NBR 6484. Solicite orçamento com a Tradosondas."
+    "description": "Sondagem de solo SPT, rotativa e a trado em São Sebastião e região, com laudo conforme a ABNT NBR 6484. Solicite orçamento com a Tradosondas.",
+    "bairros": "Centro, São Francisco, Maresias, Boiçucanga e Juquehy",
+    "polos": "o porto e o terminal petrolífero, além de residências e comércios do turismo de praia",
+    "desafio": "a faixa entre a Serra do Mar e o oceano é estreita: planície costeira com lençol freático raso de um lado, encostas com solo residual e rocha do outro",
+    "faqPergunta": "Casa em Maresias ou Juquehy precisa de sondagem?",
+    "faqResposta": "Precisa. Na planície costeira o lençol freático é raso e o solo arenoso varia de resistência; perto da serra, a rocha pode estar a poucos metros. A sondagem mostra em qual situação está o seu lote."
   },
   {
     "slug": "taubate",
@@ -170,7 +260,12 @@ export const cidades: Cidade[] = [
     "soil": "Bacia Sedimentar de Taubaté, com argilas siltosas, solos compressíveis e lençol freático em áreas de várzea",
     "uses": "obras residenciais, comerciais e industriais",
     "title": "Sondagem de Solo em Taubaté | Tradosondas",
-    "description": "Sondagem de solo SPT, rotativa e a trado em Taubaté e região, com laudo conforme a ABNT NBR 6484. Solicite orçamento com a Tradosondas."
+    "description": "Sondagem de solo SPT, rotativa e a trado em Taubaté e região, com laudo conforme a ABNT NBR 6484. Solicite orçamento com a Tradosondas.",
+    "bairros": "Centro, Jardim das Nações, Quiririm, Independência e Chácara Silvestre",
+    "polos": "indústrias no eixo da Via Dutra, condomínios, loteamentos e o comércio regional do Vale do Paraíba",
+    "desafio": "a Bacia Sedimentar de Taubaté tem argilas siltosas compressíveis que podem causar recalques lentos se a fundação for mal dimensionada",
+    "faqPergunta": "Por que o solo de Taubaté exige atenção especial na fundação?",
+    "faqResposta": "Porque a bacia sedimentar local tem argilas compressíveis: a obra pode assentar aos poucos ao longo dos anos. A sondagem SPT com leitura do nível de água permite ao projetista escolher fundação e profundidade que evitam esse recalque."
   },
   {
     "slug": "ubatuba",
@@ -179,7 +274,12 @@ export const cidades: Cidade[] = [
     "soil": "solos arenosos de planície costeira e lençol freático próximo à superfície",
     "uses": "casas, pousadas, condomínios e comércios",
     "title": "Sondagem de Solo em Ubatuba | Tradosondas",
-    "description": "Sondagem de solo SPT, rotativa e a trado em Ubatuba e região, com laudo conforme a ABNT NBR 6484. Solicite orçamento com a Tradosondas."
+    "description": "Sondagem de solo SPT, rotativa e a trado em Ubatuba e região, com laudo conforme a ABNT NBR 6484. Solicite orçamento com a Tradosondas.",
+    "bairros": "Centro, Itaguá, Perequê-Açu, Maranduba e Lagoinha",
+    "polos": "casas de veraneio, pousadas, condomínios e comércios das praias do Litoral Norte",
+    "desafio": "solos arenosos de planície costeira, lençol freático próximo à superfície e chuvas intensas típicas da região afetam escavações e fundações",
+    "faqPergunta": "O lençol freático raso em Ubatuba interfere na obra?",
+    "faqResposta": "Interfere. Água perto da superfície afeta escavação, concretagem e durabilidade da fundação. A sondagem mede o nível de água e a resistência das camadas para o projeto prever essas condições."
   },
   {
     "slug": "volta-redonda",
@@ -188,6 +288,11 @@ export const cidades: Cidade[] = [
     "soil": "áreas industriais e de várzea do Rio Paraíba, com demanda de investigação ambiental",
     "uses": "indústrias, galpões, obras comerciais e de infraestrutura",
     "title": "Sondagem de Solo em Volta Redonda | Tradosondas",
-    "description": "Sondagem de solo SPT, rotativa e a trado em Volta Redonda e região, com laudo conforme a ABNT NBR 6484. Solicite orçamento com a Tradosondas."
+    "description": "Sondagem de solo SPT, rotativa e a trado em Volta Redonda e região, com laudo conforme a ABNT NBR 6484. Solicite orçamento com a Tradosondas.",
+    "bairros": "Centro, Aterrado, Vila Santa Cecília, Santo Agostinho e Três Poços",
+    "polos": "a siderurgia e a cadeia metalmecânica, galpões e obras de infraestrutura no sul do Rio de Janeiro",
+    "desafio": "áreas industriais e de várzea do Rio Paraíba combinam solos compressíveis com demanda frequente de investigação e monitoramento ambiental",
+    "faqPergunta": "Vocês instalam poços de monitoramento em áreas industriais de Volta Redonda?",
+    "faqResposta": "Instalamos. Além da sondagem geotécnica, executamos poços de monitoramento e piezômetros para acompanhamento da água subterrânea em áreas industriais e em processo de licenciamento."
   }
 ];

@@ -9,9 +9,10 @@ const { cidade } = Astro.props;
 const fotoCidade = fotosAprovadas[cidades.findIndex((c) => c.slug === cidade.slug) % fotosAprovadas.length];
 const outras = cidades.filter((c) => c.region === cidade.region && c.slug !== cidade.slug);
 const schema = {"@context":"https://schema.org","@graph":[
-{"@type":"Service","name":`Sondagem geotécnica em ${cidade.name}`,"serviceType":"Sondagem SPT; Sondagem rotativa; Sondagem a trado; Poço de monitoramento; Piezômetro","provider":{"@type":"Organization","name":"Tradosondas Sondagens"},"areaServed":{"@type":"City","name":cidade.name}},
+{"@type":"Service","name":`Sondagem geotécnica em ${cidade.name}`,"serviceType":"Sondagem SPT; Sondagem rotativa; Sondagem a trado; Poço de monitoramento; Piezômetro","provider":{"@type":"Organization","@id":"https://www.tradosondas.com.br/#empresa","name":"Tradosondas Sondagens","url":"https://www.tradosondas.com.br/"},"areaServed":{"@type":"City","name":cidade.name}},
 {"@type":"FAQPage","mainEntity":[
 {"@type":"Question","name":`Quanto custa uma sondagem de solo em ${cidade.name}?`,"acceptedAnswer":{"@type":"Answer","text":`O valor depende do número de furos, da profundidade e do acesso ao terreno em ${cidade.name}. Envie a localização e o tipo de obra pelo WhatsApp para receber a avaliação.`}},
+{"@type":"Question","name":cidade.faqPergunta,"acceptedAnswer":{"@type":"Answer","text":cidade.faqResposta}},
 {"@type":"Question","name":`A Tradosondas atende ${cidade.name} e região?`,"acceptedAnswer":{"@type":"Answer","text":`Sim. Com base no Vale do Paraíba, a Tradosondas mobiliza equipe e equipamentos para ${cidade.name} e todo o Sudeste.`}}]}]};
 ---
 <Layout title={cidade.title} description={cidade.description} canonical={`https://www.tradosondas.com.br/sondagens/sondagem-de-solo-em-${cidade.slug}`}>
@@ -20,9 +21,13 @@ const schema = {"@context":"https://schema.org","@graph":[
 <p class="kicker">Sondagem de solo · {cidade.region}</p>
 <h1>Sondagem de solo em <span style="color:#f26a1b">{cidade.name}</span>: SPT, rotativa, trado e poço de monitoramento</h1>
 <p>Vai construir ou regularizar uma obra em {cidade.name}? A <strong>Tradosondas</strong> executa <strong>sondagem de solo SPT, rotativa, mista e a trado</strong>, instala <strong>poço de monitoramento e piezômetro</strong> e realiza ensaios de solo, com laudo técnico conforme a ABNT NBR 6484.</p>
-<img loading="lazy" src={fotoCidade.src} alt={`${fotoCidade.alt}, atendimento de sondagem de solo em ${cidade.name} e região`}>
+<img loading="lazy" src={fotoCidade.src} alt={fotoCidade.alt}>
 <h2>Por que investigar o solo em {cidade.name}</h2>
 <p>Em {cidade.name}, no contexto de {cidade.region}, é comum encontrar {cidade.soil}. Sem investigação, o projeto de fundação trabalha no escuro: a sondagem mostra a resistência do terreno metro a metro, as camadas do subsolo e a posição do lençol freático.</p>
+<h2>Onde atendemos em {cidade.name}</h2>
+<p>Atendemos terrenos e obras em bairros e zonas como {cidade.bairros}, além de toda a região de {cidade.name}. A demanda local se concentra em {cidade.polos}.</p>
+<h2>O desafio do terreno em {cidade.name}</h2>
+<p>Em {cidade.name}, {cidade.desafio}. É exatamente esse tipo de variação que a sondagem revela antes do projeto, evitando fundação superdimensionada ou, pior, insuficiente.</p>
 <h2>Serviços executados em {cidade.name}</h2>
 <ul>
 <li><strong>Sondagem SPT:</strong> resistência do solo, perfil das camadas e nível de água.</li>
@@ -35,6 +40,7 @@ const schema = {"@context":"https://schema.org","@graph":[
 <p><a class="btn laranja" href={`https://wa.me/5512997107670?text=${encodeURIComponent("Olá, Tradosondas! Preciso de orçamento para sondagem de solo em " + cidade.name + ".")}`}>Solicitar orçamento em {cidade.name}</a></p>
 <h2>Perguntas frequentes</h2>
 <details><summary>Quanto custa uma sondagem de solo em {cidade.name}?</summary><p>O valor depende do número de furos, da profundidade e do acesso ao terreno. Envie a localização e o tipo de obra pelo WhatsApp para receber a avaliação.</p></details>
+<details><summary>{cidade.faqPergunta}</summary><p>{cidade.faqResposta}</p></details>
 <details><summary>A Tradosondas atende {cidade.name} e região?</summary><p>Sim. Com base no Vale do Paraíba, mobilizamos equipe e equipamentos para {cidade.name} e todo o Sudeste.</p></details>
 {outras.length > 0 && (<><h2>Também atendemos na região</h2><div class="cidades">{outras.map((c) => <a href={`/sondagens/sondagem-de-solo-em-${c.slug}`}>{c.name}</a>)}</div></>)}
 </main>
