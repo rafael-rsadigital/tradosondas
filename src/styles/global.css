@@ -25,8 +25,11 @@ h2{font-size:34px;margin:8px 0 12px;color:#12202e}.sub{color:#43536a;max-width:7
 .fotos{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:28px}
 .fotos figure{margin:0}.fotos img{width:100%;height:230px;object-fit:cover;border-radius:16px;display:block}
 .fotos figcaption{font-size:14px;color:#43536a;margin-top:8px}
-.cidades{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:8px;margin-top:22px}
-.cidades a{background:#fff;border:1px solid #dbe3ec;border-left:3px solid #f26a1b;border-radius:6px;padding:11px 14px;font-weight:700}
+.cidades{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:8px;margin-top:22px}
+.cidades a{background:#fff;border:1px solid #e3e8ef;border-radius:10px;padding:10px 14px;font-weight:700;display:flex;align-items:center;gap:8px}
+.cidades a::before{content:"◎";color:#f26a1b;font-size:15px}
+.cidades a::after{content:"→";margin-left:auto;color:#98a6b5;font-weight:400}
+@media(max-width:640px){.cidades{grid-template-columns:1fr 1fr;gap:7px}.cidades a{padding:9px 11px;font-size:14px}}
 .cidades a:hover{border-color:#f26a1b;color:#f26a1b}
 details{background:#fff;border:1px solid #e6ebf0;border-radius:14px;padding:16px 20px;margin-top:12px}
 summary{font-weight:800;cursor:pointer}
