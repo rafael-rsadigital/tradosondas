@@ -289,3 +289,7 @@ a.btn.amarelo{color:#12202e!important}
 .hero-botoes .btn:last-child{background:rgba(245,197,66,.20);color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.55)}
 .hero-bg{background-attachment:fixed}
 }
+@media(max-width:900px){
+.hero-botoes .btn:first-child{background:rgba(232,110,26,.10);border-color:rgba(255,170,110,.55)}
+.hero-botoes .btn:last-child{background:rgba(245,197,66,.09);border-color:rgba(255,226,140,.6);color:#fff}
+}
