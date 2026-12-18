@@ -126,3 +126,5 @@ section.cinza{background:#e8edf3}
 .dep-avatar{width:44px;height:44px;border-radius:50%;background:#f26a1b;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:19px;flex:0 0 auto}
 .dep-topo small{display:block;color:#66788c}
 @media(max-width:640px){.car-btn{display:none}}
+
+.bloco{margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw);padding-left:max(20px,calc(50vw - 570px));padding-right:max(20px,calc(50vw - 570px));border-radius:0}
