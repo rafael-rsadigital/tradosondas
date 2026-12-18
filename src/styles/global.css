@@ -339,3 +339,5 @@ a.btn.amarelo{color:#12202e!important}
 .hero-botoes .btn:hover{background:rgba(232,110,26,.92)}
 .hero-botoes .btn:last-child:hover{background:rgba(245,197,66,.92);color:#12202e}
 }
+.hero-botoes .btn{background:rgba(232,110,26,.28) !important;border:1px solid rgba(255,170,110,.7) !important;color:#fff !important}
+.hero-botoes .btn:last-child{background:rgba(245,197,66,.26) !important;border-color:rgba(255,226,140,.75) !important;color:#fff !important}
