@@ -9,17 +9,16 @@ const posts = (await getCollection("blog")).sort((a, b) => b.data.pubDate.valueO
 <main class="wrap">
 <section>
 <p class="kicker">Blog</p>
-<h1 style="font-size:38px">Sondagem de solo: guias práticos para a sua obra</h1>
-<p class="sub">Respostas diretas para as dúvidas mais comuns antes de contratar a investigação geotécnica, escritas pela equipe que executa o serviço em campo no Vale do Paraíba e em todo o Sudeste.</p>
-<p><a href="/novidades/" style="color:#f26a1b;font-weight:800">Atualizações mais recentes da empresa ›</a></p>
+<h1 style="font-size:38px">Blog de sondagem de solo e geotecnia</h1>
+<p class="sub">Quanto custa a sondagem SPT, quantos furos a obra exige, diferença entre SPT, rotativa e trado, poço de monitoramento e piezômetro: guias diretos de quem executa sondagem de solo no Vale do Paraíba e em todo o Sudeste.</p>
 <div class="grid">
 {posts.map((post) => (
-<article class="card">
+<article class="card card-com-faixas">
 {capas[post.id] && <a href={`/blog/${post.id}`}><img loading="lazy" src={capas[post.id].src} alt={capas[post.id].alt} style="width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px;margin-bottom:14px"></a>}
 <p class="kicker">{post.data.pubDate.toLocaleDateString("pt-BR", { day: "2-digit", month: "short", year: "numeric" })}</p>
 <h2 style="font-size:23px"><a href={`/blog/${post.id}`}>{post.data.h1}</a></h2>
 <p>{post.data.description}</p>
-<a href={`/blog/${post.id}`} style="color:#f26a1b;font-weight:800">Ler o artigo ›</a>
+<div class="card-faixas"><a class="faixa-amarela" href={`/blog/${post.id}`}>Ler artigo</a></div>
 </article>
 ))}
 </div>

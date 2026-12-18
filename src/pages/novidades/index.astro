@@ -11,12 +11,12 @@ const fmt = (d: string) => new Date(d + "T12:00:00").toLocaleDateString("pt-BR",
 <p>Atualizações publicadas pela Tradosondas no Perfil da Empresa no Google, com fotos reais de campo e orientações sobre sondagem de solo no Vale do Paraíba, litoral norte, Serra da Mantiqueira e todo o Sudeste.</p>
 <div class="novidades-grade">
 {novidades.map((n, i) => (
-<article class="card">
+<article class="card card-com-faixas">
 <img loading="lazy" src={fotosAprovadas[i % fotosAprovadas.length].src} alt={fotosAprovadas[i % fotosAprovadas.length].alt}>
 <p class="kicker">{fmt(n.date)}</p>
 <h2 style="font-size:20px;margin:6px 0"><a href={`/novidades/${n.slug}/`}>{n.title}</a></h2>
 <p>{n.text.slice(0, 160)}...</p>
-<p><a href={`/novidades/${n.slug}/`}>Ler atualização</a></p>
+<div class="card-faixas"><a class="faixa-amarela" href={`/novidades/${n.slug}/`}>Ler atualização</a></div>
 </article>
 ))}
 </div>
