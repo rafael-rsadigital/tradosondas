@@ -39,7 +39,7 @@ const url = canonical ?? new URL(Astro.url.pathname, "https://tradosondas.com.br
 <div class="rodape-contato">
 <a class="btn" href="https://wa.me/5512997107670?text=Ol%C3%A1%2C%20Tradosondas!%20Preciso%20de%20or%C3%A7amento%20para%20sondagem%20de%20solo.">Solicitar orçamento</a>
 <span><a href="https://wa.me/5512997107670">(12) 99710-7670</a></span>
-<span><a href="https://www.instagram.com/tradosondassondagem/">@tradosondassondagem</a></span>
+<span><a href="https://www.instagram.com/tradosondassondagem/" aria-label="Instagram da Tradosondas"><svg class="icone-insta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.6" cy="6.4" r="1.1" fill="currentColor" stroke="none"/></svg></a></span>
 <span>Vale do Paraíba e todo o Sudeste</span>
 </div>
 <div class="rodape-base">© Tradosondas Sondagens · CNPJ 69.641.327/0001-49 · Sondagem de solo e geotecnia</div>
@@ -76,6 +76,30 @@ window.addEventListener("scroll",alternarWhats,{passive:true});alternarWhats();
 <script>
 var rodape=document.querySelector("footer"),whats2=document.querySelector(".whats-flutuante");
 new IntersectionObserver(function(e){whats2.classList.toggle("no-rodape",e[0].isIntersecting);},{threshold:.08}).observe(rodape);
+</script>
+<div class="modal-orcamento" id="modalOrcamento" role="dialog" aria-modal="true">
+<div class="modal-card">
+<button class="modal-fechar" aria-label="Fechar">✕</button>
+<h2>Solicitar orçamento</h2>
+<p>Preencha e a mensagem chega formatada no WhatsApp da Tradosondas.</p>
+<form id="formModal">
+<input id="mCidade" placeholder="Cidade do terreno" required>
+<select id="mObra"><option>Residência</option><option>Edifício</option><option>Galpão ou indústria</option><option>Loteamento</option><option>Monitoramento ambiental</option><option>Outro</option></select>
+<select id="mServico"><option>Sondagem SPT</option><option>Sondagem rotativa ou mista</option><option>Sondagem a trado</option><option>Poço de monitoramento ou piezômetro</option><option>Ensaio de solo</option><option>Não sei qual preciso</option></select>
+<button class="btn" type="submit">Enviar pelo WhatsApp</button>
+</form>
+</div>
+</div>
+<script>
+var modal=document.getElementById("modalOrcamento");
+function abrirModal(){modal.classList.add("aberto");history.pushState({modal:true},"");}
+function fecharModal(){modal.classList.remove("aberto");}
+document.querySelectorAll('a[href*="wa.me/5512997107670"]').forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();abrirModal();});});
+modal.addEventListener("click",function(e){if(e.target===modal||e.target.closest(".modal-fechar")){if(history.state&&history.state.modal){history.back();}else{fecharModal();}}});
+window.addEventListener("popstate",fecharModal);
+document.getElementById("formModal").addEventListener("submit",function(e){e.preventDefault();
+var msg="Olá, Tradosondas! Preciso de orçamento para "+document.getElementById("mServico").value+" em "+document.getElementById("mCidade").value+". Tipo de obra: "+document.getElementById("mObra").value+".";
+window.open("https://wa.me/5512997107670?text="+encodeURIComponent(msg),"_blank");});
 </script>
 </body>
 </html>

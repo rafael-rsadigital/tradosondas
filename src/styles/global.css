@@ -189,3 +189,17 @@ section{padding:44px 0}
 .hero-bg .hero{max-width:900px;margin:0}
 .provas{display:flex;gap:26px;flex-wrap:wrap}
 }
+
+.texto-mobile{display:none}
+.icone-insta{width:26px;height:26px;vertical-align:middle}
+.modal-orcamento{display:none;position:fixed;inset:0;background:rgba(8,14,20,.72);z-index:90;align-items:center;justify-content:center;padding:18px}
+.modal-orcamento.aberto{display:flex}
+.modal-card{position:relative;background:#fff;border-radius:20px;padding:30px;max-width:440px;width:100%;color:#1c2733}
+.modal-card h2{margin-top:0}
+.modal-card form{display:grid;gap:12px}
+.modal-fechar{position:absolute;top:14px;right:14px;width:40px;height:40px;border-radius:50%;border:0;background:#eef1f5;font-size:17px;cursor:pointer}
+@media(max-width:900px){
+.texto-web{display:none}.texto-mobile{display:inline}
+.hero-botoes{flex-direction:column;align-items:stretch}
+.hero-botoes .btn{text-align:center;white-space:nowrap}
+}
