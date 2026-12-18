@@ -73,7 +73,7 @@ const schema = {"@context":"https://schema.org","@type":"LocalBusiness","@id":"h
 <div class="novidades-rolagem">
 {ultimasNovidades.map((n, i) => (
 <article class="card card-com-faixas">
-<a href={`/novidades/${n.slug}/`}><img loading="lazy" src={fotosAprovadas[i % fotosAprovadas.length].src} alt={fotosAprovadas[i % fotosAprovadas.length].alt} style="width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px;margin-bottom:14px"></a>
+<a href={`/novidades/${n.slug}/`}><img loading="lazy" width="640" height="360" decoding="async" src={fotosAprovadas[i % fotosAprovadas.length].src} alt={fotosAprovadas[i % fotosAprovadas.length].alt} style="width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px;margin-bottom:14px"></a>
 <p class="kicker">{fmtData(n.date)}</p>
 <h3><a href={`/novidades/${n.slug}/`}>{n.title}</a></h3>
 <p>{n.text.slice(0, 160)}...</p>

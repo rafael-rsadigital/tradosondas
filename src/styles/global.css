@@ -323,3 +323,10 @@ a.btn.amarelo{color:#12202e!important}
 .novidades-rolagem::-webkit-scrollbar{height:6px}
 .novidades-rolagem::-webkit-scrollbar-thumb{background:rgba(242,106,27,.45);border-radius:999px}
 .novidades-rolagem .card{flex:0 0 min(320px,84vw);scroll-snap-align:start}
+
+/* Rolagem suave dos carrosséis */
+.carrossel,.novidades-rolagem{scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain;will-change:scroll-position;transform:translateZ(0)}
+.carrossel .card,.novidades-rolagem .card{transform:translateZ(0)}
+.carrossel.rolando .card,.novidades-rolagem.rolando .card{box-shadow:none}
+.carrossel .reveal,.novidades-rolagem .reveal{opacity:1;transform:none;transition:none}
+.novidades-rolagem img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
