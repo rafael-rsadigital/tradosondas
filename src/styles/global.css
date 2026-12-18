@@ -203,3 +203,10 @@ section{padding:44px 0}
 .hero-botoes{flex-direction:column;align-items:stretch}
 .hero-botoes .btn{text-align:center;white-space:nowrap}
 }
+
+@media(min-width:901px){
+.rodape-topo{justify-content:space-between}
+.rodape-menu{margin-left:0}
+.rodape-contato{justify-content:space-between}
+.rodape-base{text-align:center}
+}

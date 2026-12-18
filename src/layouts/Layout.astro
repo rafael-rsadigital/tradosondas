@@ -3,7 +3,7 @@ import "../styles/global.css";
 import { logoClaro, logoRodape } from "../data/logo";
 interface Props { title: string; description: string; canonical?: string; ogImage?: string; }
 const { title, description, canonical, ogImage = "https://www.tradosondas.com.br/sondagem-de-solo-sao-jose-dos-campos-1.jpg" } = Astro.props;
-const url = canonical ?? new URL(Astro.url.pathname, "https://tradosondas.com.br").href;
+const url = canonical ?? new URL(Astro.url.pathname, "https://www.tradosondas.com.br").href;
 ---
 <!DOCTYPE html>
 <html lang="pt-BR">

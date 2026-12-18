@@ -12,7 +12,7 @@ const schema = {"@context":"https://schema.org","@graph":[
 {"@type":"Question","name":`Quanto custa uma sondagem de solo em ${cidade.name}?`,"acceptedAnswer":{"@type":"Answer","text":`O valor depende do número de furos, da profundidade e do acesso ao terreno em ${cidade.name}. Envie a localização e o tipo de obra pelo WhatsApp para receber a avaliação.`}},
 {"@type":"Question","name":`A Tradosondas atende ${cidade.name} e região?`,"acceptedAnswer":{"@type":"Answer","text":`Sim. Com base no Vale do Paraíba, a Tradosondas mobiliza equipe e equipamentos para ${cidade.name} e todo o Sudeste.`}}]}]};
 ---
-<Layout title={cidade.title} description={cidade.description} canonical={`https://tradosondas.com.br/sondagens/sondagem-de-solo-em-${cidade.slug}`}>
+<Layout title={cidade.title} description={cidade.description} canonical={`https://www.tradosondas.com.br/sondagens/sondagem-de-solo-em-${cidade.slug}`}>
 <script type="application/ld+json" slot="head" set:html={JSON.stringify(schema)} />
 <main class="artigo">
 <p class="kicker">Sondagem de solo · {cidade.region}</p>
