@@ -286,5 +286,44 @@ export const servicos: Servico[] = [
       { href: "/blog/quantos-furos-de-sondagem-sao-necessarios/", titulo: "Quantos furos de sondagem de solo são necessários para uma obra" },
       { href: "/blog/quanto-custa-sondagem-de-solo-spt/", titulo: "Quanto custa uma sondagem de solo SPT e o que influencia o preço" }
     ]
+  },
+  {
+    slug: "ensaio-de-solo",
+    nome: "Ensaio de solo",
+    title: "Ensaio de Solo e Caracterização Geotécnica | Tradosondas",
+    description: "Ensaios e caracterização do solo para projeto de fundação, contenção, pavimentação e terraplenagem, no Vale do Paraíba e em todo o Sudeste.",
+    h1: "Ensaio de solo: caracterização para fundação, contenção e terraplenagem",
+    foto: "g14",
+    resumo: "Ensaios e caracterização do solo para subsidiar projeto de fundação, contenção, pavimentação e terraplenagem.",
+    oQueE: [
+      "O ensaio de solo reúne as análises que caracterizam o material encontrado no terreno: tipo de solo, granulometria, umidade, limites de consistência e comportamento quando compactado. São esses dados que transformam a amostra coletada em campo em informação de projeto.",
+      "Combinado à sondagem, o ensaio mostra não apenas onde estão as camadas e qual a resistência de cada uma, mas também como o solo se comporta sob carga, em contato com a água e quando usado como aterro ou base de pavimentação."
+    ],
+    quando: [
+      "Quando o projetista de fundações ou contenções precisa de parâmetros do solo além do índice de resistência da sondagem.",
+      "Em obras de terraplenagem e pavimentação, para verificar se o material do terreno ou da jazida atende ao especificado em projeto.",
+      "No controle tecnológico de aterros compactados, conferindo umidade e grau de compactação das camadas executadas.",
+      "Em loteamentos e obras de infraestrutura, na caracterização dos solos das áreas de corte e aterro."
+    ],
+    como: [
+      "As amostras são coletadas em campo durante a sondagem ou por coleta específica nos pontos definidos para a obra, identificadas por local e profundidade.",
+      "Em laboratório, executam-se os ensaios de caracterização solicitados, como granulometria, limites de liquidez e plasticidade, umidade natural e compactação, conforme a necessidade do projeto.",
+      "Os resultados são organizados em relatório, relacionando cada amostra ao ponto e à profundidade de origem, para uso direto pelo projetista."
+    ],
+    entregue: [
+      "Relatório com os resultados dos ensaios executados, por amostra e profundidade.",
+      "Classificação e caracterização do solo encontrado em cada ponto coletado.",
+      "Parâmetros de compactação e umidade para orientação da terraplenagem, quando solicitados.",
+      "Dados complementares ao relatório de sondagem para o projeto de fundação, contenção ou pavimentação."
+    ],
+    faq: [
+      { pergunta: "Ensaio de solo substitui a sondagem?", resposta: "Não. A sondagem investiga o perfil do terreno e a resistência das camadas em profundidade. O ensaio de solo caracteriza o material coletado. Os dois se complementam: a sondagem mostra onde está cada camada e o ensaio detalha como esse solo se comporta." },
+      { pergunta: "Quais ensaios de solo são mais pedidos?", resposta: "Os mais comuns são granulometria, limites de liquidez e plasticidade, umidade natural e ensaio de compactação. A escolha depende da finalidade: fundação, contenção, pavimentação ou controle de aterro. A equipe orienta conforme o projeto." },
+      { pergunta: "As amostras precisam ser coletadas pela Tradosondas?", resposta: "O ideal é que a coleta seja feita com identificação de ponto e profundidade, o que pode ocorrer durante a própria sondagem. Se você já tem amostras coletadas, envie as informações de origem para avaliação do que é possível ensaiar." }
+    ],
+    blog: [
+      { href: "/blog/sondagem-spt-rotativa-trado-diferenca/", titulo: "Sondagem de solo SPT, rotativa ou a trado: qual a diferença" },
+      { href: "/blog/quantos-furos-de-sondagem-sao-necessarios/", titulo: "Quantos furos de sondagem de solo são necessários para uma obra" }
+    ]
   }
 ];
