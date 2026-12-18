@@ -33,7 +33,7 @@ summary{font-weight:800;cursor:pointer}
 .cta{background:#12202e;color:#fff;border-radius:24px;padding:40px;display:grid;grid-template-columns:1.1fr .9fr;gap:32px;align-items:center}
 .cta h2{color:#fff}.cta p{color:#c7d2df}
 form{display:grid;gap:12px}input,select{padding:13px 14px;border-radius:11px;border:1px solid #dbe3ec;font:inherit;width:100%}
-footer{background:#eef1f5;border-top:1px solid #dde4ec;padding:44px 0 0;color:#43536a;margin-top:20px}
+footer{background:#10161d;color:#c7d2df;padding:42px 0 0;margin-top:24px}
 .rodape{display:grid;grid-template-columns:1.2fr .8fr;gap:36px;align-items:start}
 .rodape-marca p{margin:14px 0 0;max-width:420px}
 .rodape-links{display:grid;gap:10px;justify-items:start;font-weight:700}
@@ -56,3 +56,11 @@ nav{display:none;flex-direction:column;gap:0;margin:0;width:100%;padding-bottom:
 nav.aberto{display:flex}
 nav a{padding:12px 4px;border-bottom:1px solid #e6ebf0}
 }
+
+.rodape-topo{display:flex;align-items:center;gap:36px;flex-wrap:wrap}
+.rodape-menu{display:flex;gap:22px;flex-wrap:wrap;margin-left:auto;font-weight:700;color:#fff}
+.rodape-menu a:hover{color:#f26a1b}
+.rodape-contato{display:flex;align-items:center;gap:26px;flex-wrap:wrap;border-top:1px solid #26313d;margin-top:30px;padding-top:24px}
+.rodape-contato a:hover{color:#f26a1b}
+.rodape-base{border-top:1px solid #26313d;margin-top:26px;padding:18px 0 22px;font-size:14px;color:#8fa1b3}
+@media(max-width:900px){.rodape-topo{flex-direction:column;align-items:flex-start}.rodape-menu{margin:0}}
