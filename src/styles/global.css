@@ -210,3 +210,10 @@ section{padding:44px 0}
 .rodape-contato{justify-content:space-between}
 .rodape-base{text-align:center}
 }
+
+.rodape-colunas{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px;align-items:start}
+.rodape-col{display:grid;gap:11px;justify-items:start}
+.rodape-col h3{color:#f26a1b;margin:0 0 4px;font-size:17px}
+.rodape-col.marca p{margin:6px 0 10px;max-width:340px}
+.rodape-col a:hover{color:#f26a1b}
+@media(max-width:900px){.rodape-colunas{grid-template-columns:1fr 1fr;gap:28px}.rodape-col.marca{grid-column:1/-1;justify-items:center;text-align:center}.rodape-col.marca p{margin-left:auto;margin-right:auto}}
