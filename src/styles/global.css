@@ -293,3 +293,7 @@ a.btn.amarelo{color:#12202e!important}
 .hero-botoes .btn:first-child{background:rgba(232,110,26,.10);border-color:rgba(255,170,110,.55)}
 .hero-botoes .btn:last-child{background:rgba(245,197,66,.09);border-color:rgba(255,226,140,.6);color:#fff}
 }
+.hero-bg{background-image:linear-gradient(90deg,rgba(10,16,22,.88) 0%,rgba(10,16,22,.72) 52%,rgba(10,16,22,.28) 100%),url("/sondagem-de-solo-galeria-google-05.webp")}
+@media(max-width:900px){
+.hero-botoes .btn:last-child{color:#fff !important}
+}
