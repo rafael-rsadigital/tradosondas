@@ -103,3 +103,10 @@ section{padding:36px 0}
 .cidades a{font-size:13px;padding:9px 8px;white-space:nowrap;overflow:hidden}
 .cidades a::after{font-size:12px}
 }
+
+@media(min-width:901px){
+.bloco.azul{background:#e8edf3}
+.bloco.quente{background:#dde5ee}
+section.cinza{background:#e8edf3}
+.card{box-shadow:0 2px 10px rgba(18,32,46,.06)}
+}
