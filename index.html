@@ -1,706 +1,153 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sondagem de Solo SPT, Rotativa e a Trado | Tradosondas Geotecnia</title>
-    <!-- Canonical -->
-    <link rel="canonical" href="https://tradosondas.com.br/">
-
-    <!-- Meta Otimizada para SEO e Negócio -->
-    <meta name="description" content="Especialistas em sondagem de solo SPT, Rotativa e a Trado no Vale do Paraíba, Litoral Norte, Grande São Paulo (ABC e Capital) e projetos em MG/RJ. Laudos geotécnicos conforme ABNT.">
-    
-    <!-- Schema JSON-LD -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@graph": [
-        {
-          "@type": "ProfessionalService",
-          "name": "Tradosondas Sondagens",
-          "url": "https://tradosondas.com.br",
-          "telephone": "+55 12 99710-7670",
-          "image": "https://tradosondas.com.br/sondagem-de-solo-capa.jpg",
-          "description": "Especialistas em sondagem de solo SPT, Rotativa, a Trado e Poço de Monitoramento no Vale do Paraíba, Litoral Norte, Grande São Paulo, MG, RJ e em todo o Sudeste.",
-          "priceRange": "R$ 1.500 - R$ 15.000",
-          "areaServed": [
-            {"@type": "Place", "name": "Vale do Paraíba e Litoral Norte"},
-            {"@type": "Place", "name": "Grande São Paulo e ABC"},
-            {"@type": "Place", "name": "Minas Gerais"},
-            {"@type": "Place", "name": "Rio de Janeiro"},
-            {"@type": "Place", "name": "Todo o Sudeste"}
-          ],
-          "serviceType": [
-            "Sondagem SPT (Standard Penetration Test)",
-            "Sondagem Rotativa e Mista",
-            "Sondagem a Trado e Ambiental",
-            "Poço de Monitoramento"
-          ],
-          "sameAs": [
-            "https://www.instagram.com/tradosondassondagem/"
-          ]
-        },
-        {
-          "@type": "ImageObject",
-          "url": "https://tradosondas.com.br/sondagem-de-solo-capa.jpg",
-          "caption": "Sondagem de solo SPT em terreno residencial no Vale do Paraíba, realizada pela Tradosondas.",
-          "author": {
-            "@type": "Organization",
-            "name": "Tradosondas Sondagens"
-          },
-          "contentUrl": "https://tradosondas.com.br/sondagem-de-solo-capa.jpg"
-        },
-        {
-          "@context": "https://schema.org",
-          "@type": "BreadcrumbList",
-          "itemListElement": [
-            {
-              "@type": "ListItem",
-              "position": 1,
-              "name": "Início",
-              "item": "https://tradosondas.com.br/index.html"
-            }
-          ]
-        }
-      ]
-    }
-    </script>
-
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-    <style>
-        /* Estilos e Cores Personalizadas */
-        body {
-            font-family: 'Inter', sans-serif;
-            scroll-behavior: smooth;
-        }
-        .bg-trados-dark { background-color: #1a1a1a; }
-        .bg-trados-light { background-color: #262626; }
-        .text-trados-orange { color: #ff6600; }
-        .bg-trados-orange { background-color: #ff6600; }
-        .border-trados-orange { border-color: #ff6600; }
-        .hover-bg-trados-orange:hover { background-color: #e65c00; }
-        .hover-text-trados-orange:hover { color: #ff6600; transition: color 0.2s; }
-        
-        /* CSS para ocultar/exibir o FAQ e os Artigos */
-        .accordion-content {
-            max-height: 0;
-            overflow: hidden;
-            transition: max-height 0.3s ease-out;
-        }
-        .accordion-content.active {
-            max-height: 1000px;  
-            transition: max-height 0.7s ease-in;
-        }
-        
-        /* Estilos do Widget Flutuante */
-        #whatsapp-widget-container {
-            position: fixed;
-            bottom: 20px;
-            right: 20px;
-            z-index: 1000;
-        }
-        #whatsapp-chat-panel {
-            transition: opacity 0.3s ease-in-out, transform 0.3s ease-in-out;
-            transform-origin: bottom right;
-        }
-        .whatsapp-icon {
-            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
-        }
-        
-        /* BANNER PRINCIPAL COM IMAGEM DE FUNDO */
-        #home { 
-            background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('sondagem-de-solo-capa.jpg');
-            background-size: cover;
-            background-position: center;
-            background-repeat: no-repeat;
-        }
-
-        /* Estilos para Carrossel */
-        .carousel-container {
-            position: relative;
-            overflow: hidden;
-            max-width: 900px; 
-            margin: 0 auto;
-        }
-        .carousel-slides {
-            display: flex;
-            transition: transform 0.5s ease-in-out;
-        }
-        .carousel-slide {
-            flex: 0 0 100%; 
-            padding: 0 1rem;
-        }
-        .carousel-button {
-            position: absolute;
-            top: 50%;
-            transform: translateY(-50%);
-            background-color: rgba(0, 0, 0, 0.5);
-            color: white;
-            padding: 0.5rem;
-            border-radius: 50%;
-            z-index: 10;
-            cursor: pointer;
-            transition: background-color 0.3s;
-        }
-        .carousel-button:hover {
-            background-color: #ff6600;
-        }
-        #prev-slide { left: 10px; }
-        #next-slide { right: 10px; }
-
-        /* Estilos para o Menu Hamburger */
-        #mobile-menu {
-            transition: max-height 0.3s ease-out, opacity 0.3s ease-out;
-            max-height: 0;
-            overflow: hidden;
-            opacity: 0;
-            /* CORREÇÕES ESSENCIAIS PARA ROLAGEM */
-            overflow-y: auto; 
-            max-height: 80vh !important; 
-        }
-        #mobile-menu.open {
-            max-height: 500px; 
-            opacity: 1;
-        }
-    </style>
-<style id="tema-claro">
-body{background:#fff!important;color:#1c2733!important}
-.bg-trados-dark,.bg-gray-800,.bg-gray-900,.bg-black{background:#f7f9fb!important}
-.text-white{color:#12202e!important}
-a.bg-trados-orange,.bg-trados-orange{color:#fff!important}
-.text-gray-300,.text-gray-400{color:#43536a!important}
-.text-gray-500{color:#66788c!important}
-.border-gray-700,.border-gray-800{border-color:#e6ebf0!important}
-header,footer{background:#fff!important}
-.toc,.regiao{background:#f7f9fb!important;border-color:#e6ebf0!important}
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sondagem de Solo SPT, Rotativa e a Trado | Tradosondas Geotecnia</title>
+<link rel="canonical" href="https://tradosondas.com.br/">
+<meta name="description" content="Sondagem de solo SPT, rotativa, mista e a trado, poço de monitoramento e piezômetro no Vale do Paraíba, Litoral Norte, Grande São Paulo, sul de Minas, Rio de Janeiro e todo o Sudeste. Laudos conforme a ABNT NBR 6484.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Sondagem de Solo SPT, Rotativa e a Trado | Tradosondas Geotecnia">
+<meta property="og:description" content="Investigação geotécnica com equipe própria, laudo técnico e atendimento no Vale do Paraíba e em todo o Sudeste.">
+<meta property="og:image" content="https://tradosondas.com.br/sondagem-de-solo-sao-jose-dos-campos-1.jpg">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"LocalBusiness","name":"Tradosondas Sondagens","description":"Sondagem de solo SPT, rotativa, mista e a trado, poço de monitoramento, piezômetro e ensaios de solo.","url":"https://tradosondas.com.br/","telephone":"+55 12 99710-7670","areaServed":["Vale do Paraíba","Litoral Norte de São Paulo","Grande São Paulo","Sul de Minas Gerais","Rio de Janeiro"],"priceRange":"R$ 1.500 - R$ 15.000"}
+</script>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:#1c2733;background:#fff;line-height:1.55}
+a{color:inherit;text-decoration:none}
+.top{position:sticky;top:0;background:#fff;border-bottom:1px solid #e6ebf0;z-index:10}
+.top-in{max-width:1180px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:28px}
+.logo{background:#000;border-radius:12px;padding:4px 10px;display:flex;align-items:center}
+.logo img{height:52px;display:block}
+nav{display:flex;gap:22px;margin-left:auto;font-weight:600;font-size:15px}
+nav a{padding:8px 2px;border-bottom:3px solid transparent}
+nav a:hover,nav a.ativo{border-color:#f26a1b}
+.btn{display:inline-block;background:#1faa55;color:#fff;font-weight:800;padding:13px 22px;border-radius:12px}
+.btn.laranja{background:#f26a1b}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center;padding:56px 0 48px}
+.kicker{color:#f26a1b;font-weight:900;letter-spacing:.14em;font-size:13px;text-transform:uppercase}
+h1{font-size:46px;line-height:1.08;margin:12px 0 16px;color:#12202e}
+h1 span{color:#f26a1b}
+.lead{font-size:19px;color:#43536a}
+.hero img{width:100%;height:440px;object-fit:cover;border-radius:22px}
+.provas{display:flex;gap:14px;flex-wrap:wrap;margin-top:26px}
+.prova{background:#f4f7fa;border:1px solid #e6ebf0;border-radius:14px;padding:12px 16px;font-weight:700}
+section{padding:54px 0}
+section.cinza{background:#f7f9fb}
+h2{font-size:34px;margin:8px 0 12px;color:#12202e}
+.sub{color:#43536a;max-width:760px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px;margin-top:28px}
+.card{background:#fff;border:1px solid #e6ebf0;border-radius:18px;padding:24px}
+.card h3{margin:0 0 8px;font-size:20px}
+.card p{color:#43536a}
+.card a{color:#f26a1b;font-weight:800}
+.fotos{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:28px}
+.fotos figure{margin:0}
+.fotos img{width:100%;height:230px;object-fit:cover;border-radius:16px;display:block}
+.fotos figcaption{font-size:14px;color:#43536a;margin-top:8px}
+.cidades{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.cidades a{background:#fff;border:1px solid #dbe3ec;border-radius:999px;padding:9px 16px;font-weight:700}
+.cidades a:hover{border-color:#f26a1b;color:#f26a1b}
+details{background:#fff;border:1px solid #e6ebf0;border-radius:14px;padding:16px 20px;margin-top:12px}
+summary{font-weight:800;cursor:pointer}
+.cta{background:#12202e;color:#fff;border-radius:24px;padding:40px;display:grid;grid-template-columns:1.1fr .9fr;gap:32px;align-items:center}
+.cta h2{color:#fff}
+.cta p{color:#c7d2df}
+form{display:grid;gap:12px}
+input,select,textarea{padding:13px 14px;border-radius:11px;border:1px solid #dbe3ec;font:inherit;width:100%}
+footer{border-top:1px solid #e6ebf0;padding:34px 0;color:#43536a}
+footer .wrap{display:flex;gap:24px;align-items:center;flex-wrap:wrap}
+@media(max-width:900px){nav{display:none}.hero,.cta{grid-template-columns:1fr}h1{font-size:36px}.hero img{height:300px}}
 </style>
 </head>
-<body class="bg-trados-dark text-white">
+<body>
+<header class="top"><div class="top-in">
+<a class="logo" href="/"><img src="tradosondas-logotipo.jpg" alt="Tradosondas Sondagem"></a>
+<nav>
+<a class="ativo" href="/">Página inicial</a><a href="#servicos">Serviços</a><a href="#projetos">Projetos</a><a href="#atendimento">Atendemos</a><a href="#duvidas">Dúvidas</a><a href="#orcamento">Contato</a>
+</nav>
+<a class="btn" href="https://wa.me/5512997107670?text=Ol%C3%A1%2C%20Tradosondas!%20Preciso%20de%20or%C3%A7amento%20para%20sondagem%20de%20solo.">Solicitar orçamento</a>
+</div></header>
 
-    <!-- Header & Navegação Hamburger -->
-    <header class="bg-trados-light sticky top-0 z-50 shadow-lg">
-        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
-            <div class="flex items-center">
-                <img src="https://placehold.co/150x50/1a1a1a/ff6600?text=TRADOSONDAS" alt="Logotipo da Tradosondas" class="h-10">
-            </div>
-            
-            <!-- Botão Hamburger -->
-            <button id="hamburger-btn" class="text-white text-2xl p-2 rounded-lg bg-trados-orange hover:bg-e65c00 transition-colors">
-                <i class="fas fa-bars"></i>
-            </button>
-        </div>
-        
-        <!-- Menu Hamburger (Conteúdo Escondido) - NOVO MENU COMPLETO -->
-        <div id="mobile-menu" class="hidden container mx-auto px-4 pb-4 bg-trados-light">
-            <nav class="flex flex-col space-y-3 pt-2">
-                
-                <a href="index.html" class="text-white font-bold p-2 rounded-lg bg-gray-700 hover:bg-gray-600 transition-colors">
-                    <i class="fa-solid fa-house-chimney mr-2"></i> Início
-                </a>
+<main class="wrap">
+<div class="hero">
+<div>
+<p class="kicker">Geotecnia · Sondagem · Investigação do subsolo</p>
+<h1>Sondagem de solo no <span>Vale do Paraíba</span> e em todo o Sudeste</h1>
+<p class="lead">Sondagem SPT, rotativa, mista e a trado, poço de monitoramento, piezômetro e ensaios de solo com equipe própria e laudo técnico conforme a ABNT NBR 6484, para você projetar a fundação com dados reais do terreno.</p>
+<p><a class="btn laranja" href="#orcamento">Pedir orçamento da sondagem</a></p>
+<div class="provas"><span class="prova">Equipe e equipamentos próprios</span><span class="prova">Laudo conforme a NBR 6484</span><span class="prova">Mobilização para todo o Sudeste</span></div>
+</div>
+<img src="sondagem-de-solo-sao-jose-dos-campos-1.jpg" alt="Equipe da Tradosondas executando sondagem de solo SPT em campo">
+</div>
 
-                <div class="flex flex-col space-y-2 px-2 mt-2">
-                    <a href="#servicos" class="text-white hover-text-trados-orange transition-colors">Serviços</a>
-                    <a href="#cobertura" class="text-white hover-text-trados-orange transition-colors">Cobertura Regional</a>
-                    <a href="#trabalhos-em-acao" class="text-white hover-text-trados-orange transition-colors">Portfólio</a>
-                    <a href="#faq" class="text-white hover-text-trados-orange transition-colors">FAQ</a>
-                </div>
+<section id="servicos">
+<p class="kicker">Serviços</p><h2>Tipos de sondagem e investigação geotécnica</h2>
+<p class="sub">Cada terreno e cada projeto pedem um método. A Tradosondas executa a investigação completa e entrega o relatório que o projetista de fundações precisa.</p>
+<div class="grid">
+<article class="card"><h3>Sondagem SPT</h3><p>O ensaio mais exigido na construção civil: resistência do solo metro a metro, perfil das camadas e posição do lençol freático.</p><a href="https://wa.me/5512997107670?text=Ol%C3%A1!%20Preciso%20de%20or%C3%A7amento%20para%20sondagem%20SPT.">Pedir orçamento ›</a></article>
+<article class="card"><h3>Sondagem rotativa e mista</h3><p>Para obras que atingem rocha, com extração de testemunhos e análise do maciço rochoso em projetos de maior porte.</p><a href="https://wa.me/5512997107670?text=Ol%C3%A1!%20Preciso%20de%20or%C3%A7amento%20para%20sondagem%20rotativa%20ou%20mista.">Pedir orçamento ›</a></article>
+<article class="card"><h3>Sondagem a trado</h3><p>Coleta de amostras e investigação inicial em terrenos com acesso restrito, lotes pequenos e áreas já construídas.</p><a href="https://wa.me/5512997107670?text=Ol%C3%A1!%20Preciso%20de%20or%C3%A7amento%20para%20sondagem%20a%20trado.">Pedir orçamento ›</a></article>
+<article class="card"><h3>Poço de monitoramento e piezômetro</h3><p>Instalação para controle ambiental, monitoramento de águas subterrâneas e acompanhamento de nível em obras e indústrias.</p><a href="https://wa.me/5512997107670?text=Ol%C3%A1!%20Preciso%20de%20or%C3%A7amento%20para%20po%C3%A7o%20de%20monitoramento%20ou%20piez%C3%B4metro.">Pedir orçamento ›</a></article>
+<article class="card"><h3>Ensaio de solo</h3><p>Ensaios e caracterização do solo para subsidiar projeto de fundação, contenção, pavimentação e terraplenagem.</p><a href="https://wa.me/5512997107670?text=Ol%C3%A1!%20Preciso%20de%20or%C3%A7amento%20para%20ensaio%20de%20solo.">Pedir orçamento ›</a></article>
+<article class="card"><h3>Relatório de sondagem</h3><p>Laudo técnico com perfil geológico, índices de resistência e nível de água, pronto para o cálculo estrutural e para aprovação.</p><a href="https://wa.me/5512997107670?text=Ol%C3%A1!%20Quero%20entender%20o%20relat%C3%B3rio%20de%20sondagem%20para%20minha%20obra.">Falar com a equipe ›</a></article>
+</div>
+</section>
+</main>
 
-                <!-- Divisor e Título da Seção SEO -->
-                <div class="border-t border-gray-700 pt-3 mt-3">
-                    <p class="text-lg font-bold text-white uppercase tracking-wider mb-2">Páginas Otimizadas (Sondagens)</p>
-                </div>
+<section class="cinza" id="projetos"><div class="wrap">
+<p class="kicker">Projetos</p><h2>Sondagem na prática, em campo</h2>
+<p class="sub">Registros reais de serviços executados pela equipe em obras residenciais, loteamentos, indústrias e monitoramento ambiental.</p>
+<div class="fotos">
+<figure><img src="queluz.jpg" alt="Sondagem SPT em terreno residencial em Queluz, SP"><figcaption>SPT em área residencial · Queluz, SP</figcaption></figure>
+<figure><img src="urbanova-sjc.jpg" alt="Sondagem de solo em condomínio no Urbanova, São José dos Campos"><figcaption>Sondagem em condomínio · São José dos Campos, SP</figcaption></figure>
+<figure><img src="santoandre.jpg" alt="Instalação de poço de monitoramento em Santo André, ABC Paulista"><figcaption>Monitoramento ambiental · Santo André, SP</figcaption></figure>
+<figure><img src="paraty-rio-de-janeiro.jpg" alt="Sondagem de solo executada em Paraty, Rio de Janeiro"><figcaption>Sondagem de solo · Paraty, RJ</figcaption></figure>
+</div>
+<p style="margin-top:24px"><a class="btn laranja" href="portfolio-vale-do-paraiba.html">Ver portfólio completo</a></p>
+</div></section>
 
-                <!-- 1. Vale do Paraíba (SP) -->
-                <p class="text-sm font-semibold text-trados-orange mt-4 mb-1">1. Vale do Paraíba (SP)</p>
-                <a href="sondagens/sondagem-de-solo-em-sao-jose-dos-campos.html" class="text-gray-300 hover:text-trados-orange transition-colors ml-2"><i class="fas fa-map-marker-alt mr-2 text-sm"></i> São José dos Campos</a>
-                <a href="sondagens/sondagem-de-solo-em-taubate.html" class="text-gray-300 hover:text-trados-orange transition-colors ml-2"><i class="fas fa-map-marker-alt mr-2 text-sm"></i> Taubaté</a>
-                <a href="sondagens/sondagem-de-solo-em-jacarei.html" class="text-gray-300 hover:text-trados-orange transition-colors ml-2"><i class="fas fa-map-marker-alt mr-2 text-sm"></i> Jacareí</a>
-                <a href="sondagens/sondagem-de-solo-em-pindamonhangaba.html" class="text-gray-300 hover:text-trados-orange transition-colors ml-2"><i class="fas fa-map-marker-alt mr-2 text-sm"></i> Pindamonhangaba</a>
-                <a href="sondagens/sondagem-de-solo-em-cacapava.html" class="text-gray-300 hover:text-trados-orange transition-colors ml-2"><i class="fas fa-map-marker-alt mr-2 text-sm"></i> Caçapava</a>
-                <a href="sondagens/sondagem-de-solo-em-guaratingueta.html" class="text-gray-300 hover:text-trados-orange transition-colors ml-2"><i class="fas fa-map-marker-alt mr-2 text-sm"></i> Guaratinguetá</a>
-                <a href="sondagens/sondagem-de-solo-em-lorena.html" class="text-gray-300 hover:text-trados-orange transition-colors ml-2"><i class="fas fa-map-marker-alt mr-2 text-sm"></i> Lorena</a>
-                <a href="sondagens/sondagem-de-solo-em-cruzeiro.html" class="text-gray-300 hover:text-trados-orange transition-colors ml-2"><i class="fas fa-map-marker-alt mr-2 text-sm"></i> Cruzeiro</a>
+<main class="wrap">
+<section id="atendimento">
+<p class="kicker">Áreas de atendimento</p><h2>Encontre a Tradosondas na sua cidade</h2>
+<p class="sub">Base no Vale do Paraíba e mobilização para Litoral Norte, Grande São Paulo e ABC, sul de Minas Gerais, Rio de Janeiro e todo o Sudeste. Selecione sua cidade:</p>
+<div class="cidades">
+<a href="sondagens/sondagem-de-solo-em-sao-jose-dos-campos.html">São José dos Campos</a><a href="sondagens/sondagem-de-solo-em-taubate.html">Taubaté</a><a href="sondagens/sondagem-de-solo-em-jacarei.html">Jacareí</a><a href="sondagens/sondagem-de-solo-em-cacapava.html">Caçapava</a><a href="sondagens/sondagem-de-solo-em-pindamonhangaba.html">Pindamonhangaba</a><a href="sondagens/sondagem-de-solo-em-guaratingueta.html">Guaratinguetá</a><a href="sondagens/sondagem-de-solo-em-lorena.html">Lorena</a><a href="sondagens/sondagem-de-solo-em-cruzeiro.html">Cruzeiro</a><a href="sondagens/sondagem-de-solo-em-caraguatatuba.html">Caraguatatuba</a><a href="sondagens/sondagem-de-solo-em-sao-sebastiao.html">São Sebastião</a><a href="sondagens/sondagem-de-solo-em-ilhabela.html">Ilhabela</a><a href="sondagens/sondagem-de-solo-em-ubatuba.html">Ubatuba</a><a href="sondagens/sondagem-de-solo-em-sao-paulo.html">São Paulo</a><a href="sondagens/sondagem-de-solo-em-guarulhos.html">Guarulhos</a><a href="sondagens/sondagem-de-solo-em-osasco.html">Osasco</a><a href="sondagens/sondagem-de-solo-em-santo-andre.html">Santo André</a><a href="sondagens/sondagem-de-solo-em-sao-bernardo-do-campo.html">São Bernardo do Campo</a><a href="sondagens/sondagem-de-solo-em-itajuba.html">Itajubá</a><a href="sondagens/sondagem-de-solo-em-pouso-alegre.html">Pouso Alegre</a><a href="sondagens/sondagem-de-solo-em-resende.html">Resende</a><a href="sondagens/sondagem-de-solo-em-volta-redonda.html">Volta Redonda</a>
+</div>
+</section>
 
-                <!-- 2. Litoral Norte (SP) -->
-                <p class="text-sm font-semibold text-trados-orange mt-4 mb-1">2. Litoral Norte (SP)</p>
-                <a href="sondagens/sondagem-de-solo-em-caraguatatuba.html" class="text-gray-300 hover:text-trados-orange transition-colors ml-2"><i class="fas fa-map-marker-alt mr-2 text-sm"></i> Caraguatatuba</a>
-                <a href="sondagens/sondagem-de-solo-em-ubatuba.html" class="text-gray-300 hover:text-trados-orange transition-colors ml-2"><i class="fas fa-map-marker-alt mr-2 text-sm"></i> Ubatuba</a>
-                <a href="sondagens/sondagem-de-solo-em-sao-sebastiao.html" class="text-gray-300 hover:text-trados-orange transition-colors ml-2"><i class="fas fa-map-marker-alt mr-2 text-sm"></i> São Sebastião</a>
-                <a href="sondagens/sondagem-de-solo-em-ilhabela.html" class="text-gray-300 hover:text-trados-orange transition-colors ml-2"><i class="fas fa-map-marker-alt mr-2 text-sm"></i> Ilhabela</a>
+<section id="duvidas">
+<p class="kicker">Dúvidas frequentes</p><h2>Perguntas sobre sondagem de solo</h2>
+<details><summary>O que é sondagem SPT e por que ela é exigida?</summary><p>O SPT é o método de investigação do solo mais comum e exigido pela ABNT para projetos estruturais. Ele mede a resistência do terreno metro a metro, identifica as camadas do subsolo e a posição do lençol freático, informações que definem o tipo de fundação.</p></details>
+<details><summary>Quando preciso de sondagem rotativa ou mista?</summary><p>Quando a investigação atinge rocha ou quando o projeto é de maior porte, como edifícios, pontes e contenções. A sondagem rotativa extrai testemunhos da rocha para análise, e a mista combina SPT e rotativa no mesmo furo.</p></details>
+<details><summary>A Tradosondas atende fora do Vale do Paraíba?</summary><p>Sim. A base é o Vale do Paraíba, com mobilização para Litoral Norte, Grande São Paulo e ABC, sul de Minas Gerais, Rio de Janeiro, incluindo Paraty e região, e todo o Sudeste.</p></details>
+<details><summary>O que o relatório de sondagem entrega?</summary><p>Perfil geológico do terreno, índices de resistência por profundidade, nível do lençol freático e as informações que o projetista usa para dimensionar a fundação, conforme a ABNT NBR 6484.</p></details>
+</section>
 
-                <!-- 3. Grande São Paulo (SP) -->
-                <p class="text-sm font-semibold text-trados-orange mt-4 mb-1">3. Grande São Paulo (SP)</p>
-                <a href="sondagens/sondagem-de-solo-em-sao-paulo.html" class="text-gray-300 hover:text-trados-orange transition-colors ml-2"><i class="fas fa-map-marker-alt mr-2 text-sm"></i> São Paulo (Capital)</a>
-                <a href="sondagens/sondagem-de-solo-em-guarulhos.html" class="text-gray-300 hover:text-trados-orange transition-colors ml-2"><i class="fas fa-map-marker-alt mr-2 text-sm"></i> Guarulhos</a>
-                <a href="sondagens/sondagem-de-solo-em-osasco.html" class="text-gray-300 hover:text-trados-orange transition-colors ml-2"><i class="fas fa-map-marker-alt mr-2 text-sm"></i> Osasco</a>
-                <a href="sondagens/sondagem-de-solo-em-santo-andre.html" class="text-gray-300 hover:text-trados-orange transition-colors ml-2"><i class="fas fa-map-marker-alt mr-2 text-sm"></i> Santo André</a>
-                <a href="sondagens/sondagem-de-solo-em-sao-bernardo-do-campo.html" class="text-gray-300 hover:text-trados-orange transition-colors ml-2"><i class="fas fa-map-marker-alt mr-2 text-sm"></i> São Bernardo do Campo</a>
+<section id="orcamento">
+<div class="cta">
+<div><p class="kicker">Orçamento</p><h2>O primeiro passo da obra é conhecer o solo</h2><p>Envie a cidade, o tipo de obra e o serviço que você procura. A equipe avalia a necessidade e responde pelo WhatsApp.</p></div>
+<form id="formOrcamento">
+<input id="cidade" placeholder="Cidade do terreno" required>
+<select id="obra"><option>Residência</option><option>Edifício</option><option>Galpão ou indústria</option><option>Loteamento</option><option>Monitoramento ambiental</option><option>Outro</option></select>
+<select id="servico"><option>Sondagem SPT</option><option>Sondagem rotativa ou mista</option><option>Sondagem a trado</option><option>Poço de monitoramento ou piezômetro</option><option>Ensaio de solo</option><option>Não sei qual preciso</option></select>
+<button class="btn" type="submit">Enviar pelo WhatsApp</button>
+</form>
+</div>
+</section>
+</main>
 
-                <!-- 4. Outras Regiões (MG e RJ) -->
-                <p class="text-sm font-semibold text-trados-orange mt-4 mb-1">4. Outras Regiões (MG e RJ)</p>
-                <a href="sondagens/sondagem-de-solo-em-pouso-alegre.html" class="text-gray-300 hover:text-trados-orange transition-colors ml-2"><i class="fas fa-map-marker-alt mr-2 text-sm"></i> Pouso Alegre (MG)</a>
-                <a href="sondagens/sondagem-de-solo-em-itajuba.html" class="text-gray-300 hover:text-trados-orange transition-colors ml-2"><i class="fas fa-map-marker-alt mr-2 text-sm"></i> Itajubá (MG)</a>
-                <a href="sondagens/sondagem-de-solo-em-resende.html" class="text-gray-300 hover:text-trados-orange transition-colors ml-2"><i class="fas fa-map-marker-alt mr-2 text-sm"></i> Resende (RJ)</a>
-                <a href="sondagens/sondagem-de-solo-em-volta-redonda.html" class="text-gray-300 hover:text-trados-orange transition-colors ml-2"><i class="fas fa-map-marker-alt mr-2 text-sm"></i> Volta Redonda (RJ)</a>
-
-            </nav>
-        </div>
-    </header>
-
-    <main>
-        <!-- Banner Principal -->
-        <section id="home" class="py-20 md:py-32 text-center">
-            <div class="container mx-auto px-4 max-w-7xl">
-                <h1 class="text-4xl md:text-6xl font-extrabold leading-tight text-trados-orange mb-4">
-                    Segurança Estrutural Começa com a <span class="text-white"><strong>Sondagem de Solo</strong></span>
-                </h1>
-                <p class="text-lg md:text-xl font-medium text-gray-300 mb-8 max-w-3xl mx-auto">
-                    A Tradosondas é a sua especialista em geotecnia, oferecendo serviços de <strong>Sondagem SPT, Rotativa, a Trado e Poço de Monitoramento</strong> com precisão e logística otimizada para <strong>todo o Sudeste</strong> (São Paulo, Rio de Janeiro e Minas Gerais).
-                </p>
-                
-                <div class="flex flex-col items-center justify-center space-y-4 md:flex-row md:space-y-0 md:space-x-4">
-                    <a href="https://wa.me/5512997107670?text=Ol%C3%A1%2C%20Tradosondas!%20Vim%20pelo%20site%20e%20gostaria%20de%20um%20or%C3%A7amento%20de%20sondagem%20SPT." class="bg-trados-orange text-white px-4 py-2 rounded-full font-bold shadow-lg hover-bg-trados-orange transition-colors text-sm w-full md:w-auto flex items-center justify-center">
-                        Solicitar Orçamento <i class="fa-solid fa-phone ml-2"></i>
-                    </a>
-                    
-                    <div class="flex space-x-2 mt-4 md:mt-0">
-                        <a href="https://g.page/r/CRMr0pv4XmVtEBM/review" target="_blank" class="bg-gray-700 text-white px-4 py-2 rounded-full font-semibold text-sm shadow-md hover:bg-white hover:text-gray-900 transition-colors flex items-center">
-                            <i class="fa-brands fa-google mr-2"></i> Avaliar no Google
-                        </a>
-
-                        <a href="https://www.instagram.com/tradosondassondagem/" target="_blank" class="bg-gray-700 text-white px-4 py-2 rounded-full font-semibold text-sm shadow-md hover:bg-pink-600 transition-colors flex items-center">
-                            <i class="fa-brands fa-instagram mr-2"></i> Siga-nos no Instagram
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Seção de Serviços e Tipos de Sondagem -->
-        <section id="servicos" class="bg-trados-light py-16 md:py-24">
-            <div class="container mx-auto px-4 max-w-7xl">
-                <span class="text-sm font-semibold text-trados-orange text-center block">NOSSOS SERVIÇOS</span>
-                <h2 class="text-3xl md:text-4xl font-extrabold text-white text-center mt-2 mb-12">
-                    Tipos de Sondagem <span class="text-trados-orange">Oferecidos</span>
-                </h2>
-                
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                    
-                    <!-- Serviço 1: Sondagem SPT -->
-                    <div class="bg-trados-dark rounded-xl p-6 shadow-xl border border-gray-700 hover:border-trados-orange transition-colors transform hover:scale-[1.02]">
-                        <div>
-                            <i class="fas fa-hammer text-4xl text-trados-orange mb-4"></i>
-                        </div>
-                        <h3 class="text-xl font-bold text-white mb-3">Sondagem SPT (Standard Penetration Test)</h3>
-                        <p class="text-gray-400 text-sm">O ensaio mais fundamental para a construção civil. Fornece o perfil geológico, a capacidade de carga do solo a cada metro e a posição do lençol freático.</p>
-                        <a href="https://wa.me/5512997107670?text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento%20espec%C3%ADfico%20para%20Sondagem%20SPT." class="mt-4 inline-block text-trados-orange font-semibold text-sm hover:underline">
-                            Saber Mais <i class="fa-solid fa-arrow-right ml-1"></i>
-                        </a>
-                    </div>
-
-                    <!-- Serviço 2: Sondagem Rotativa/Mista -->
-                    <div class="bg-trados-dark rounded-xl p-6 shadow-xl border border-gray-700 hover:border-trados-orange transition-colors transform hover:scale-[1.02]">
-                        <div>
-                            <i class="fas fa-gem text-4xl text-trados-orange mb-4"></i>
-                        </div>
-                        <h3 class="text-xl font-bold text-white mb-3">Sondagem Rotativa e Mista</h3>
-                        <p class="text-gray-400 text-sm">Ideal para projetos de grande porte (edifícios, pontes) que atingem <strong>rocha</strong>. Permite a extração de testemunhos para análise detalhada da maciço rochoso.</p>
-                        <a href="https://wa.me/5512997107670?text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento%20espec%C3%ADfico%20para%20Sondagem%20Rotativa." class="mt-4 inline-block text-trados-orange font-semibold text-sm hover:underline">
-                            Saber Mais <i class="fa-solid fa-arrow-right ml-1"></i>
-                        </a>
-                    </div>
-
-                    <!-- Serviço 3: Sondagem a Trado & Ambiental -->
-                    <div class="bg-trados-dark rounded-xl p-6 shadow-xl border border-gray-700 hover:border-trados-orange transition-colors transform hover:scale-[1.02]">
-                        <div>
-                            <i class="fas fa-mountain text-4xl text-trados-orange mb-4"></i>
-                        </div>
-                        <h3 class="text-xl font-bold text-white mb-3">Sondagem a Trado e Ambiental</h3>
-                        <p class="text-gray-400 text-sm">Usada para coleta de amostras superficiais (trado) e para instalação de <strong>piezômetros</strong> ou <strong>poço de monitoramento</strong> (essencial para controle de contaminação em áreas industriais).</p>
-                        <a href="https://wa.me/5512997107670?text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento%20para%20Sondagem%20a%20Trado%20ou%20Monitoramento%20Ambiental." class="mt-4 inline-block text-trados-orange font-semibold text-sm hover:underline">
-                            Saber Mais <i class="fa-solid fa-arrow-right ml-1"></i>
-                        </a>
-                    </div>
-                </div>
-
-                <div class="text-center mt-16">
-                    <p class="text-lg text-gray-300 mb-6">
-                        Trabalhamos com laudos técnicos que atendem integralmente as normas da <strong>ABNT NBR 6484</strong>.
-                    </p>
-                    <a href="https://wa.me/5512997107670?text=Ol%C3%A1%2C%20Tradosondas!%20Vim%20pelo%20site%20e%20gostaria%20de%20um%20or%C3%A7amento%20completo%20de%20sondagem%20para%20minha%20obra." class="inline-block bg-gray-700 text-white px-6 py-3 rounded-full font-bold shadow-lg hover:bg-gray-600 transition-colors">
-                        Comece seu Projeto com o Laudo Certo <i class="fa-solid fa-file-invoice ml-2"></i>
-                    </a>
-                </div>
-            </div>
-        </section>
-
-        <!-- Seção de Cobertura Regional -->
-        <section id="cobertura" class="bg-trados-dark py-16 md:py-24 text-center">
-            <div class="container mx-auto px-4 max-w-7xl">
-                <span class="text-sm font-semibold text-trados-orange block">ATENDIMENTO ESPECIALIZADO</span>
-                <h2 class="text-3xl md:text-4xl font-extrabold text-white mt-2 mb-12">
-                    Nossa Cobertura e <span class="text-trados-orange">Foco Logístico em Todo o Sudeste</span>
-                </h2>
-
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-                    <!-- Foco 1: Vale do Paraíba & Litoral Norte -->
-                    <div class="bg-trados-light rounded-xl p-6 shadow-xl border border-gray-700 flex flex-col justify-between">
-                        <div>
-                            <i class="fa-solid fa-location-dot text-3xl text-trados-orange mb-3"></i>
-                            <h3 class="text-xl font-bold text-white mb-2">Vale do Paraíba & Litoral Norte</h3>
-                            <p class="text-gray-400 text-sm mb-4">
-                                <strong>Logística otimizada</strong> no Vale do Paraíba, abrangendo <strong>São José dos Campos</strong>, <strong>Taubaté</strong> e todo o <strong>Litoral Norte</strong>.
-                            </p>
-                        </div>
-                        <a href="portfolio-vale-do-paraiba.html" class="mt-auto inline-block text-trados-orange font-semibold text-sm hover:underline">
-                            Ver Projetos <i class="fa-solid fa-arrow-right ml-1"></i>
-                        </a>
-                    </div>
-
-                    <!-- Foco 2: Toda São Paulo (Capital, Grande SP e Litoral) -->
-                    <div class="bg-trados-light rounded-xl p-6 shadow-xl border border-gray-700 flex flex-col justify-between">
-                        <div>
-                            <i class="fa-solid fa-city text-3xl text-trados-orange mb-3"></i>
-                            <h3 class="text-xl font-bold text-white mb-2">Grande São Paulo e ABC</h3>
-                            <p class="text-gray-400 text-sm mb-4">
-                                Logística otimizada para tráfego e espaços confinados na <strong>Capital</strong> e em todo o <strong>ABC Paulista</strong>.
-                            </p>
-                        </div>
-                        <a href="portfolio-grande-sp.html" class="mt-auto inline-block text-trados-orange font-semibold text-sm hover:underline">
-                            Ver Projetos <i class="fa-solid fa-arrow-right ml-1"></i>
-                        </a>
-                    </div>
-
-                    <!-- Foco 3: Projetos em Minas Gerais e Rio de Janeiro -->
-                    <div class="bg-trados-light rounded-xl p-6 shadow-xl border border-gray-700 flex flex-col justify-between">
-                        <div>
-                            <i class="fa-solid fa-globe text-3xl text-trados-orange mb-3"></i>
-                            <h3 class="text-xl font-bold text-white mb-2">Minas Gerais e Rio de Janeiro</h3>
-                            <p class="text-gray-400 text-sm mb-4">
-                                Logística interestadual e <strong>projetos de grande porte</strong> com capacidade de mobilização rápida.
-                            </p>
-                        </div>
-                        <a href="portfolio-outras-regioes.html" class="mt-auto inline-block text-trados-orange font-semibold text-sm hover:underline">
-                            Ver Projetos <i class="fa-solid fa-arrow-right ml-1"></i>
-                        </a>
-                    </div>
-                </div>
-
-                <!-- Links Internos de Cidades (Otimização SEO) -->
-                <div class="mt-12 p-6 bg-trados-light rounded-xl border border-gray-700 text-left max-w-4xl mx-auto">
-                    <h3 class="text-xl font-bold text-trados-orange mb-3 text-center">Estudos de Sondagem por Cidade</h3>
-                    <div class="flex flex-wrap justify-center gap-3 text-sm font-medium">
-                        <a href="sondagens/sondagem-de-solo-em-sao-jose-dos-campos.html" class="text-gray-300 hover:text-white bg-gray-700 px-3 py-1 rounded-full hover:bg-trados-orange transition-colors">São José dos Campos</a>
-                        <a href="sondagens/sondagem-de-solo-em-taubate.html" class="text-gray-300 hover:text-white bg-gray-700 px-3 py-1 rounded-full hover:bg-trados-orange transition-colors">Taubaté</a>
-                        <a href="sondagens/sondagem-de-solo-em-jacarei.html" class="text-gray-300 hover:text-white bg-gray-700 px-3 py-1 rounded-full hover:bg-trados-orange transition-colors">Jacareí</a>
-                        <a href="sondagens/sondagem-de-solo-em-pindamonhangaba.html" class="text-gray-300 hover:text-white bg-gray-700 px-3 py-1 rounded-full hover:bg-trados-orange transition-colors">Pindamonhangaba</a>
-                        <a href="sondagens/sondagem-de-solo-em-cacapava.html" class="text-gray-300 hover:text-white bg-gray-700 px-3 py-1 rounded-full hover:bg-trados-orange transition-colors">Caçapava</a>
-                        <a href="sondagens/sondagem-de-solo-em-guaratingueta.html" class="text-gray-300 hover:text-white bg-gray-700 px-3 py-1 rounded-full hover:bg-trados-orange transition-colors">Guaratinguetá</a>
-                    </div>
-                </div>
-
-                <a href="https://wa.me/5512997107670?text=Ol%C3%A1%2C%20Tradosondas!%20Vim%20pelo%20site%20e%20gostaria%20de%20confirmar%20se%20voc%C3%AA%20atende%20minha%20cidade." class="mt-12 inline-block bg-trados-orange text-white px-6 py-3 rounded-full font-bold shadow-lg hover-bg-trados-orange transition-colors">
-                    <i class="fa-solid fa-map-marked-alt mr-2"></i> Atendem Minha Cidade? Fale Conosco
-                </a>
-            </div>
-        </section>
-
-        <!-- Seção de Portfólio (Trabalhos em Ação) - CARROSSEL -->
-        <section id="trabalhos-em-acao" class="bg-trados-light py-16 md:py-24 text-center">
-            <div class="container mx-auto px-4 max-w-7xl">
-                <span class="text-sm font-semibold text-trados-orange block">PORTFÓLIO E CASES</span>
-                <h2 class="text-3xl md:text-4xl font-extrabold text-white mt-2 mb-12">
-                    Nossos Trabalhos <span class="text-trados-orange">em Ação</span>
-                </h2>
-
-                <div class="carousel-container relative">
-                    <div id="carousel-slides" class="carousel-slides">
-                        
-                        <!-- Slide 1 -->
-                        <div class="carousel-slide">
-                            <div class="bg-trados-dark rounded-xl shadow-xl p-4 border border-gray-700 max-w-lg mx-auto">
-                                <a href="queluz.jpg" target="_blank">
-                                    <img src="queluz.jpg" onerror="this.onerror=null; this.src='https://placehold.co/600x400/1a1a1a/ff6600?text=QUELUZ';" alt="Sondagem SPT em terreno residencial em Queluz, SP" class="w-full h-48 object-cover rounded-lg mb-4 cursor-pointer" loading="lazy">
-                                </a>
-                                <p class="font-semibold text-white">SPT em Área Residencial - Queluz, SP</p>
-                                <p class="text-sm text-gray-400">Análise de solo para projeto unifamiliar. Laudo geotécnico completo.</p>
-                                <span class="inline-block mt-2 text-xs font-bold text-trados-orange">Vale do Paraíba</span>
-                            </div>
-                        </div>
-
-                        <!-- Slide 2 -->
-                        <div class="carousel-slide">
-                            <div class="bg-trados-dark rounded-xl shadow-xl p-4 border border-gray-700 max-w-lg mx-auto">
-                                <a href="caçapava.jpg" target="_blank">
-                                    <img src="caçapava.jpg" onerror="this.onerror=null; this.src='https://placehold.co/600x400/1a1a1a/ff6600?text=CA%C3%87APAVA';" alt="Sondagem para loteamento em Caçapava, SP" class="w-full h-48 object-cover rounded-lg mb-4 cursor-pointer" loading="lazy">
-                                </a>
-                                <p class="font-semibold text-white">Sondagem para Loteamento - Caçapava, SP</p>
-                                <p class="text-sm text-gray-400">Investigação geotécnica de grande área para projeto de condomínio horizontal.</p>
-                                <span class="inline-block mt-2 text-xs font-bold text-trados-orange">Vale do Paraíba</span>
-                            </div>
-                        </div>
-                        
-                        <!-- Slide 3 -->
-                        <div class="carousel-slide">
-                            <div class="bg-trados-dark rounded-xl shadow-xl p-4 border border-gray-700 max-w-lg mx-auto">
-                                <a href="santoandre.jpg" target="_blank">
-                                    <img src="santoandre.jpg" onerror="this.onerror=null; this.src='https://placehold.co/600x400/1a1a1a/ff6600?text=STO+ANDR%C3%89';" alt="Instalação de poço de monitoramento em Santo André, ABC Paulista" class="w-full h-48 object-cover rounded-lg mb-4 cursor-pointer" loading="lazy">
-                                </a>
-                                <p class="font-semibold text-white">Monitoramento Ambiental - Santo André, SP</p>
-                                <p class="text-sm text-gray-400">Instalação de piezômetro para conformidade ambiental em área industrial.</p>
-                                <span class="inline-block mt-2 text-xs font-bold text-white bg-gray-600 px-2 py-0.5 rounded-full">Grande SP / ABC</span>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <button id="prev-slide" class="carousel-button"><i class="fas fa-chevron-left"></i></button>
-                    <button id="next-slide" class="carousel-button"><i class="fas fa-chevron-right"></i></button>
-                </div>
-
-                <div class="mt-12">
-                    <h3 class="text-2xl font-bold text-white mb-6">Veja mais trabalhos nas nossas páginas regionais</h3>
-                    <div class="flex flex-col md:flex-row justify-center space-y-4 md:space-y-0 md:space-x-6 max-w-3xl mx-auto">
-                        <a href="portfolio-grande-sp.html" class="bg-gray-700 text-white px-6 py-3 rounded-full font-bold shadow-lg hover:bg-trados-orange transition-colors text-base md:text-lg uppercase tracking-wider">
-                            <i class="fa-solid fa-city mr-2"></i> Portfólio Grande SP
-                        </a>
-                        <a href="https://www.instagram.com/tradosondassondagem/" target="_blank" class="bg-trados-orange text-white px-6 py-3 rounded-full font-bold shadow-lg hover-bg-trados-orange transition-colors text-base md:text-lg uppercase tracking-wider">
-                            <i class="fa-brands fa-instagram mr-2"></i> Nos Siga no Instagram
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- FAQ (Dúvidas Frequentes) -->
-        <section id="faq" class="bg-trados-dark py-16 md:py-24">
-            <div class="container mx-auto px-4 max-w-7xl text-center">
-                <span class="text-sm font-semibold text-trados-orange block">SUPORTE E DÚVIDAS</span>
-                <h2 class="text-3xl md:text-4xl font-extrabold text-white mt-2 mb-12">
-                    Perguntas Frequentes <span class="text-trados-orange">sobre Sondagem</span>
-                </h2>
-                <div class="max-w-3xl mx-auto space-y-4">
-                    <div class="bg-trados-light rounded-xl p-6 shadow-xl border border-gray-700 accordion-item">
-                        <button class="flex justify-between items-center w-full text-left font-bold text-white text-lg focus:outline-none">
-                            <span>1. O que é a Sondagem SPT e por que ela é obrigatória?</span>
-                            <i class="fas fa-chevron-down text-trados-orange transform transition-transform duration-300"></i>
-                        </button>
-                        <div class="accordion-content transition-all duration-300 ease-out text-gray-300 pt-4">
-                            O <strong>SPT (Standard Penetration Test)</strong> é o método de investigação de solo mais comum e exigido pela <strong>ABNT</strong> para projetos estruturais. Fornece a capacidade de carga do solo e o lençol freático, informações cruciais para a segurança da fundação.
-                        </div>
-                    </div>
-                    <!-- ... Outros itens do FAQ omitidos para brevidade ... -->
-                </div>
-            </div>
-        </section>
-        
-        <!-- ARTIGOS DE BLOG (Cards) -->
-        <section id="artigos-home" class="bg-trados-light py-16 md:py-24">
-            <div class="container mx-auto px-4 max-w-7xl text-center">
-                <span class="text-sm font-semibold text-trados-orange block">CONTEÚDO E INFORMAÇÃO</span>
-                <h2 class="text-3xl md:text-4xl font-extrabold text-white mt-2 mb-12">
-                    Artigos e Estudos Detalhados <span class="text-trados-orange">sobre o Solo Local</span>
-                </h2>
-                
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-5xl mx-auto">
-                    <a href="sondagens/sondagem-de-solo-em-sao-jose-dos-campos.html" class="bg-trados-dark rounded-xl shadow-xl border border-gray-700 p-6 flex flex-col justify-between group hover:border-trados-orange transition-all transform hover:scale-[1.02] text-left">
-                        <div class="flex flex-col">
-                            <i class="fas fa-map-marker-alt text-2xl text-trados-orange mb-3"></i>
-                            <span class="text-sm text-trados-orange font-bold mb-1">FOCO LOCAL: SJC</span>
-                            <h3 class="text-xl font-bold text-white group-hover:text-trados-orange transition-colors">
-                                Sondagem em São José dos Campos: 5 Motivos
-                            </h3>
-                            <p class="text-gray-400 text-sm mt-2">Veja 5 motivos para escolher a Tradosondas em seu projeto no Urbanova e região.</p>
-                        </div>
-                    </a>
-                    
-                    <a href="sondagens/sondagem-de-solo-em-taubate.html" class="bg-trados-dark rounded-xl shadow-xl border border-gray-700 p-6 flex flex-col justify-between group hover:border-trados-orange transition-all transform hover:scale-[1.02] text-left">
-                        <div class="flex flex-col">
-                            <i class="fas fa-map-marker-alt text-2xl text-trados-orange mb-3"></i>
-                            <span class="text-sm text-trados-orange font-bold mb-1">FOCO LOCAL: TAUBATÉ</span>
-                            <h3 class="text-xl font-bold text-white group-hover:text-trados-orange transition-colors">
-                                Sondagem em Taubaté: Logística e Solo Argiloso
-                            </h3>
-                            <p class="text-gray-400 text-sm mt-2">Conheça a especialidade da Tradosondas na região industrial e várzeas de Taubaté.</p>
-                        </div>
-                    </a>
-
-                    <a href="sondagens/sondagem-de-solo-em-jacarei.html" class="bg-trados-dark rounded-xl shadow-xl border border-gray-700 p-6 flex flex-col justify-between group hover:border-trados-orange transition-all transform hover:scale-[1.02] text-left">
-                        <div class="flex flex-col">
-                            <i class="fas fa-map-marker-alt text-2xl text-trados-orange mb-3"></i>
-                            <span class="text-sm text-trados-orange font-bold mb-1">FOCO LOCAL: JACAREÍ</span>
-                            <h3 class="text-xl font-bold text-white group-hover:text-trados-orange transition-colors">
-                                Sondagem em Jacareí: Distrito Industrial e Várzeas
-                            </h3>
-                            <p class="text-gray-400 text-sm mt-2">Entenda a expertise da Tradosondas no solo misto de Jacareí e proximidades do Rio Paraíba.</p>
-                        </div>
-                    </a>
-                </div>
-            </div>
-        </section>
-
-    </main>
-
-    <!-- Footer -->
-    <footer class="bg-trados-dark py-10 md:py-16 text-center border-t border-gray-700">
-        <div class="container mx-auto px-4 max-w-7xl">
-            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 text-gray-400">
-                <div class="md:col-span-1">
-                    <img src="https://placehold.co/150x50/1a1a1a/ff6600?text=TRADOSONDAS" alt="Logotipo Tradosondas" class="h-10 mx-auto mb-4">
-                    <p class="text-sm leading-relaxed">Especialistas em investigação geotécnica e ambiental em todo o Sudeste.</p>
-                </div>
-                <div class="md:col-span-1">
-                    <h4 class="font-bold text-white text-lg mb-4">Entre em Contato</h4>
-                    <ul class="text-sm space-y-2">
-                        <li class="flex items-center justify-center md:justify-start mx-auto"><i class="fa-solid fa-phone mr-3 text-trados-orange"></i> (12) 99710-7670</li>
-                        <li class="flex items-center justify-center md:justify-start mx-auto"><i class="fa-solid fa-envelope mr-3 text-trados-orange"></i> contato@tradosondas.com.br</li>
-                    </ul>
-                </div>
-                <div class="md:col-span-1">
-                    <h4 class="font-bold text-white text-lg mb-4">Links Rápidos</h4>
-                    <ul class="text-sm space-y-2">
-                        <li><a href="#home" class="hover-text-trados-orange">Início</a></li>
-                        <li><a href="#servicos" class="hover-text-trados-orange">Serviços</a></li>
-                        <li><a href="#cobertura" class="hover-text-trados-orange">Cobertura Regional</a></li>
-                    </ul>
-                </div>
-                <div class="md:col-span-1">
-                    <h4 class="font-bold text-white text-lg mb-4">Portfólio Regional</h4>
-                    <ul class="text-sm space-y-2">
-                        <li><a href="portfolio-vale-do-paraiba.html" class="hover-text-trados-orange">Vale do Paraíba / Litoral Norte</a></li>
-                        <li><a href="portfolio-grande-sp.html" class="hover-text-trados-orange">Grande SP e ABC</a></li>
-                        <li><a href="portfolio-outras-regioes.html" class="hover-text-trados-orange">Projetos em MG e RJ</a></li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </footer>
-
-    <!-- Widget Flutuante do WhatsApp -->
-    <div id="whatsapp-widget-container">
-        <div id="whatsapp-chat-panel" class="absolute bottom-0 right-0 mb-4 mr-2 bg-white rounded-lg shadow-2xl p-4 w-72 transform scale-0 opacity-0 transition-all duration-300">
-            <div class="flex items-center justify-between border-b pb-2 mb-3">
-                <p class="font-bold text-gray-900 text-lg">Atendimento Rápido</p>
-                <button id="close-chat-btn" class="text-gray-500 hover:text-red-500 transition-colors">
-                    <i class="fas fa-times"></i>
-                </button>
-            </div>
-            <textarea id="whatsapp-message-input" rows="3" class="w-full p-2 border border-gray-300 rounded-lg focus:ring-trados-orange focus:border-trados-orange resize-none text-gray-900 text-sm" placeholder="Ex: Preciso de orçamento para sondagem SPT..."></textarea>
-            <button id="send-whatsapp-btn" class="w-full mt-3 bg-trados-orange text-white py-2 rounded-lg font-bold hover-bg-trados-orange transition-colors flex items-center justify-center">
-                <i class="fa-brands fa-whatsapp mr-2"></i> Enviar
-            </button>
-        </div>
-        <button id="open-chat-btn" class="whatsapp-icon bg-trados-orange text-white w-14 h-14 rounded-full flex items-center justify-center cursor-pointer hover:bg-trados-orange transition-colors relative">
-            <i class="fa-brands fa-whatsapp text-3xl"></i>
-        </button>
-    </div>
-
-    <script>
-        const WHATSAPP_NUMBER = '5512997107670';
-        const DEFAULT_MESSAGE = 'Olá, Tradosondas! Vim pelo site e gostaria de um orçamento para sondagem na minha região.';
-
-        // Lógica do Menu Hamburger com Rolagem
-        document.getElementById('hamburger-btn').addEventListener('click', function() {
-            const menu = document.getElementById('mobile-menu');
-            if (menu.classList.contains('hidden')) {
-                menu.classList.remove('hidden');
-                setTimeout(() => menu.classList.add('open'), 10);
-            } else {
-                menu.classList.remove('open');
-                setTimeout(() => menu.classList.add('hidden'), 350); 
-            }
-        });
-
-        // Carrossel
-        const slidesContainer = document.getElementById('carousel-slides');
-        const prevButton = document.getElementById('prev-slide');
-        const nextButton = document.getElementById('next-slide');
-        let currentSlide = 0;
-        let slideCount;
-
-        function updateSlideCount() { slideCount = slidesContainer.children.length; }
-        function updateCarousel() {
-            updateSlideCount();
-            if (slideCount > 0) {
-                const offset = -currentSlide * 100;
-                slidesContainer.style.transform = `translateX(${offset}%)`;
-            }
-        }
-        function nextSlide() { updateSlideCount(); currentSlide = (currentSlide + 1) % slideCount; updateCarousel(); }
-        function prevSlide() { updateSlideCount(); currentSlide = (currentSlide - 1 + slideCount) % slideCount; updateCarousel(); }
-        
-        if (slidesContainer && prevButton && nextButton) {
-            updateSlideCount();
-            if (slideCount > 1) {
-                nextButton.addEventListener('click', nextSlide);
-                prevButton.addEventListener('click', prevSlide);
-            } else {
-                nextButton.style.display = 'none'; prevButton.style.display = 'none';
-            }
-        }
-
-        // Lógica do FAQ e Artigos accordion
-        document.querySelectorAll('.accordion-item button').forEach(button => {
-            button.addEventListener('click', () => {
-                const accordionItem = button.parentElement;
-                const content = accordionItem.querySelector('.accordion-content');
-                const icon = button.querySelector('i');
-                if (icon) icon.classList.toggle('rotate-180');
-
-                if (content.classList.contains('active')) {
-                    content.classList.remove('active');
-                } else {
-                    document.querySelectorAll('.accordion-item').forEach(item => {
-                        if (item !== accordionItem) {
-                            const itemContent = item.querySelector('.accordion-content');
-                            if (itemContent) itemContent.classList.remove('active');
-                            const otherIcon = item.querySelector('.fa-chevron-down');
-                            if (otherIcon) otherIcon.classList.remove('rotate-180');
-                        }
-                    });
-                    content.classList.add('active');
-                }
-            });
-        });
-
-        // Widget WhatsApp
-        const chatPanel = document.getElementById('whatsapp-chat-panel');
-        const openBtn = document.getElementById('open-chat-btn');
-        const closeBtn = document.getElementById('close-chat-btn');
-        const sendBtn = document.getElementById('send-whatsapp-btn');
-        const messageInput = document.getElementById('whatsapp-message-input');
-        
-        const CHAT_VISIBLE_CLASSES = ['scale-100', 'opacity-100'];
-        const CHAT_HIDDEN_CLASSES = ['scale-0', 'opacity-0'];
-        chatPanel.classList.add(...CHAT_HIDDEN_CLASSES);
-
-        function toggleChat() {
-            if (chatPanel.classList.contains('scale-100')) {
-                chatPanel.classList.remove(...CHAT_VISIBLE_CLASSES);
-                chatPanel.classList.add(...CHAT_HIDDEN_CLASSES);
-                setTimeout(() => openBtn.style.display = 'flex', 300);
-            } else {
-                chatPanel.classList.remove(...CHAT_HIDDEN_CLASSES);
-                chatPanel.classList.add(...CHAT_VISIBLE_CLASSES);
-                openBtn.style.display = 'none';
-                messageInput.value = DEFAULT_MESSAGE;
-                messageInput.focus();
-            }
-        }
-
-        openBtn.addEventListener('click', toggleChat);
-        closeBtn.addEventListener('click', toggleChat);
-
-        sendBtn.addEventListener('click', () => {
-            let message = messageInput.value.trim();
-            if (message === '' || message === DEFAULT_MESSAGE) message = DEFAULT_MESSAGE;
-            else message = `[Vindo do Site - HOME] ${message}`;
-            window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`, '_blank');
-            toggleChat();
-        });
-    </script>
+<footer><div class="wrap">
+<a class="logo" href="/"><img src="tradosondas-logotipo.jpg" alt="Tradosondas Sondagem"></a>
+<span>Tradosondas Sondagens · Sondagem de solo e geotecnia no Vale do Paraíba e em todo o Sudeste.</span>
+<a href="portfolio-vale-do-paraiba.html">Portfólio</a><a href="#atendimento">Áreas de atendimento</a><a href="https://wa.me/5512997107670">WhatsApp</a>
+</div></footer>
+<script>
+document.getElementById("formOrcamento").addEventListener("submit",function(e){e.preventDefault();
+var msg="Olá, Tradosondas! Preciso de orçamento para "+document.getElementById("servico").value+" em "+document.getElementById("cidade").value+". Tipo de obra: "+document.getElementById("obra").value+".";
+window.open("https://wa.me/5512997107670?text="+encodeURIComponent(msg),"_blank");});
+</script>
 </body>
 </html>
