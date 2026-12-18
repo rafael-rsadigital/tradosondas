@@ -174,3 +174,10 @@ footer{background:#12202e!important}
 .credito-rsa{background:#0b1620;color:#8fa1b3;text-align:center;padding:12px 16px;font-size:13px}
 .credito-rsa a{color:#f26a1b;font-weight:800}
 .whats-flutuante.no-rodape{opacity:0!important;pointer-events:none!important;transform:translateY(14px)}
+
+@media(min-width:901px){
+.hero-bg{min-height:calc(100vh - 82px);display:flex;flex-direction:column;justify-content:center}
+.hero-bg .hero{padding:36px 0 96px}
+h1{font-size:42px}
+section{padding:44px 0}
+}
