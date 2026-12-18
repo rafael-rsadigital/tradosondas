@@ -143,3 +143,9 @@ footer{padding-top:28px}
 .reveal{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s ease}
 .reveal.visivel{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+
+.top{background:#000;border-bottom:0}
+.top nav a{color:#fff}
+.top nav a:hover{border-color:#f26a1b;color:#f26a1b}
+.lead{font-size:17px}
+@media(max-width:900px){.lead{font-size:15px}.menu-faixa{background:#1a1a1a;border-top:1px solid #2b2b2b}}
