@@ -271,3 +271,11 @@ a.btn.amarelo{color:#12202e!important}
 .hero-botoes .btn{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.45);color:#fff;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);transition:background .18s ease,transform .12s ease}
 .hero-botoes .btn:active{background:rgba(255,255,255,.92);color:#12202e;transform:scale(.985)}
 }
+@media(max-width:900px){
+.hero-bg .hero{padding-top:18px;padding-bottom:120px}
+.hero-botoes{margin-top:64px}
+.hero-botoes .btn:first-child{background:rgba(232,110,26,.38);border:1px solid rgba(255,160,90,.75);color:#fff}
+.hero-botoes .btn:first-child:active{background:rgba(232,110,26,.95);color:#fff}
+.hero-botoes .btn:last-child{background:rgba(245,197,66,.34);border:1px solid rgba(255,220,120,.8);color:#fff}
+.hero-botoes .btn:last-child:active{background:rgba(245,197,66,.95);color:#12202e}
+}
