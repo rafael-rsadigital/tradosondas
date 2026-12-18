@@ -263,3 +263,11 @@ a.btn.amarelo{color:#12202e!important}
 .rodape-col:nth-child(3){display:grid;grid-template-columns:repeat(3,1fr);justify-items:center}
 .rodape-col:nth-child(3) h3{grid-column:1/-1}
 }
+@media(max-width:900px){
+.hero-bg .provas{display:none}
+.hero-bg .hero{padding:28px 0 92px}
+.hero-bg .lead{margin-bottom:22px}
+.hero-botoes{gap:10px}
+.hero-botoes .btn{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.45);color:#fff;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);transition:background .18s ease,transform .12s ease}
+.hero-botoes .btn:active{background:rgba(255,255,255,.92);color:#12202e;transform:scale(.985)}
+}
