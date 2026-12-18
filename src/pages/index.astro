@@ -1,6 +1,7 @@
 ---
 import Layout from "../layouts/Layout.astro";
 import { cidades } from "../data/cidades";
+import { depoimentos } from "../data/depoimentos";
 const servicos = [
   ["Sondagem SPT", "O ensaio mais exigido na construção civil: resistência do solo metro a metro, perfil das camadas e posição do lençol freático.", "sondagem SPT"],
   ["Sondagem rotativa e mista", "Para obras que atingem rocha, com extração de testemunhos e análise do maciço rochoso em projetos de maior porte.", "sondagem rotativa ou mista"],
@@ -51,6 +52,15 @@ const schema = {"@context":"https://schema.org","@type":"LocalBusiness","name":"
 <div class="cidades">
 {cidades.map((c) => <a href={`/sondagens/sondagem-de-solo-em-${c.slug}`}>{c.name}</a>)}
 </div>
+</section>
+<section id="depoimentos" class="bloco azul">
+<p class="kicker">Depoimentos</p><h2>Clientes que avaliaram no Google</h2>
+<div class="grid">
+{depoimentos.slice(0,3).map((d) => (
+<article class="card depoimento"><p class="estrelas">★★★★★</p><p>“{d.texto}”</p><p class="depoimento-nome">{d.nome}</p></article>
+))}
+</div>
+<p style="margin-top:24px"><a class="btn laranja" href="/depoimentos">Ver todos os depoimentos</a></p>
 </section>
 <section id="duvidas" class="bloco azul">
 <p class="kicker">Dúvidas frequentes</p><h2>Perguntas sobre sondagem de solo</h2>

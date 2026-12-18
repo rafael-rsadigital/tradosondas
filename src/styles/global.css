@@ -110,3 +110,6 @@ section{padding:36px 0}
 section.cinza{background:#e8edf3}
 .card{box-shadow:0 2px 10px rgba(18,32,46,.06)}
 }
+
+.estrelas{color:#f5a623;letter-spacing:3px;margin:0 0 10px}
+.depoimento-nome{font-weight:800;color:#12202e;margin-bottom:0}
