@@ -36,7 +36,7 @@ summary{font-weight:800;cursor:pointer}
 .cta{background:#12202e;color:#fff;border-radius:24px;padding:40px;display:grid;grid-template-columns:1.1fr .9fr;gap:32px;align-items:center}
 .cta h2{color:#fff}.cta p{color:#c7d2df}
 form{display:grid;gap:12px}input,select{padding:13px 14px;border-radius:11px;border:1px solid #dbe3ec;font:inherit;width:100%}
-footer{background:#000;color:#c7d2df;padding:42px 0 0;margin-top:24px}
+footer{background:#12202e;color:#c7d2df;padding:42px 0 0;margin-top:24px}
 .rodape{display:grid;grid-template-columns:1.2fr .8fr;gap:36px;align-items:start}
 .rodape-marca p{margin:14px 0 0;max-width:420px}
 .rodape-links{display:grid;gap:10px;justify-items:start;font-weight:700}
